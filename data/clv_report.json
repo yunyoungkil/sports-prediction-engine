@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T19:01:17+00:00",
+  "updated_at": "2026-11-28T20:09:06+00:00",
   "rounds": [
     260126,
     260127,
@@ -18,24 +18,24 @@
     260140,
     260141
   ],
-  "matches": 3229,
-  "moved": 1358,
-  "toward_ai": 671,
-  "away_from_ai": 687,
-  "toward_ai_pct": 49.4,
-  "fav_toward_pct": 48.7,
+  "matches": 3262,
+  "moved": 1367,
+  "toward_ai": 674,
+  "away_from_ai": 693,
+  "toward_ai_pct": 49.3,
+  "fav_toward_pct": 48.6,
   "mean_move_pp": {
-    "n": 3229,
-    "mean": -0.10571,
+    "n": 3262,
+    "mean": -0.1082,
     "ci": [
-      -0.20584,
-      -0.01335
+      -0.20607,
+      -0.01643
     ],
     "ci_iid": [
-      -0.2034,
-      -0.01335
+      -0.20131,
+      -0.01643
     ],
-    "clusters": 1259,
+    "clusters": 1268,
     "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
   },
   "by_game_type": {
@@ -106,90 +106,90 @@
       }
     },
     "축구 소수핸디캡": {
-      "matches": 64,
-      "moved": 26,
+      "matches": 67,
+      "moved": 27,
       "toward_ai": 1,
-      "away_from_ai": 25,
-      "toward_ai_pct": 3.8,
-      "fav_toward_pct": 3.8,
+      "away_from_ai": 26,
+      "toward_ai_pct": 3.7,
+      "fav_toward_pct": 3.7,
       "mean_move_pp": {
-        "n": 64,
-        "mean": -1.16461,
+        "n": 67,
+        "mean": -1.1476,
         "ci": [
-          -1.80237,
-          -0.58861
+          -1.75115,
+          -0.60553
         ],
         "ci_iid": [
-          -1.80237,
-          -0.58861
+          -1.70801,
+          -0.60703
         ],
-        "clusters": 64,
+        "clusters": 67,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
     "축구 승무패": {
-      "matches": 900,
-      "moved": 503,
-      "toward_ai": 323,
+      "matches": 909,
+      "moved": 504,
+      "toward_ai": 324,
       "away_from_ai": 180,
-      "toward_ai_pct": 64.2,
-      "fav_toward_pct": 60.2,
+      "toward_ai_pct": 64.3,
+      "fav_toward_pct": 60.3,
       "mean_move_pp": {
-        "n": 900,
-        "mean": 0.37957,
+        "n": 909,
+        "mean": 0.37584,
         "ci": [
-          0.22153,
-          0.54605
+          0.2207,
+          0.53483
         ],
         "ci_iid": [
-          0.22479,
-          0.54213
+          0.22325,
+          0.53137
         ],
-        "clusters": 900,
+        "clusters": 909,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
     "축구 언더오버": {
-      "matches": 807,
-      "moved": 272,
+      "matches": 816,
+      "moved": 275,
       "toward_ai": 121,
-      "away_from_ai": 151,
-      "toward_ai_pct": 44.5,
-      "fav_toward_pct": 44.5,
+      "away_from_ai": 154,
+      "toward_ai_pct": 44.0,
+      "fav_toward_pct": 44.0,
       "mean_move_pp": {
-        "n": 807,
-        "mean": -0.19235,
+        "n": 816,
+        "mean": -0.19836,
         "ci": [
-          -0.33455,
-          -0.05083
+          -0.344,
+          -0.0541
         ],
         "ci_iid": [
-          -0.33455,
-          -0.05083
+          -0.344,
+          -0.06302
         ],
-        "clusters": 807,
+        "clusters": 816,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
     "축구 핸디캡": {
-      "matches": 715,
-      "moved": 391,
-      "toward_ai": 170,
-      "away_from_ai": 221,
+      "matches": 727,
+      "moved": 395,
+      "toward_ai": 172,
+      "away_from_ai": 223,
       "toward_ai_pct": 43.5,
-      "fav_toward_pct": 46.0,
+      "fav_toward_pct": 46.1,
       "mean_move_pp": {
-        "n": 715,
-        "mean": -0.41894,
+        "n": 727,
+        "mean": -0.41566,
         "ci": [
-          -0.71569,
-          -0.13904
+          -0.6946,
+          -0.14855
         ],
         "ci_iid": [
-          -0.69488,
-          -0.16089
+          -0.69063,
+          -0.16849
         ],
-        "clusters": 543,
+        "clusters": 552,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     }
@@ -204,11 +204,11 @@
   },
   "paper_strategies": {
     "B_fav_double": {
-      "n": 24,
-      "mean": 0.1616,
+      "n": 25,
+      "mean": 0.15514,
       "ci": [
-        -1.70922,
-        1.63662
+        -1.4481,
+        1.59233
       ]
     },
     "C_finder_top": {
@@ -220,19 +220,19 @@
       ]
     },
     "D_banker_cover": {
-      "n": 120,
-      "mean": 0.02729,
+      "n": 123,
+      "mean": 0.02662,
       "ci": [
-        -0.75934,
-        0.76725
+        -0.71331,
+        0.74947
       ]
     },
     "E_market_fav": {
-      "n": 541,
-      "mean": 0.70006,
+      "n": 550,
+      "mean": 0.70848,
       "ci": [
-        0.27251,
-        1.14213
+        0.30414,
+        1.15353
       ]
     },
     "G_ai_bettor": {
@@ -268,11 +268,11 @@
       ]
     },
     "I_least_loss": {
-      "n": 21,
-      "mean": 1.3252,
+      "n": 22,
+      "mean": 1.26497,
       "ci": [
-        0.1685,
-        2.64712
+        0.14986,
+        2.52784
       ]
     },
     "J_gemini": {
