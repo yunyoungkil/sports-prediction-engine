@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:05:15+00:00",
+  "updated_at": "2026-11-29T00:42:21+00:00",
   "stake_unit": 1000,
   "strategies": {
     "A_gem_single": {
@@ -198,15 +198,15 @@
     },
     "E_market_fav": {
       "label": "E. 배당 1순위 단일 (기준선)",
-      "bets": 524,
-      "hits": 304,
-      "pending": 68,
-      "staked": 524000,
-      "returned": 497360,
-      "profit": -26640,
-      "roi_pct": -5.08,
-      "roi_ci_low": -13.97,
-      "roi_ci_high": 1.99,
+      "bets": 550,
+      "hits": 322,
+      "pending": 42,
+      "staked": 550000,
+      "returned": 525830,
+      "profit": -24170,
+      "roi_pct": -4.39,
+      "roi_ci_low": -12.74,
+      "roi_ci_high": 2.75,
       "cum_profit": [
         550,
         770,
@@ -731,7 +731,33 @@
         -27570,
         -26440,
         -25640,
-        -26640
+        -26640,
+        -26260,
+        -25870,
+        -26870,
+        -26090,
+        -24910,
+        -24540,
+        -25540,
+        -24980,
+        -24180,
+        -23670,
+        -22770,
+        -23770,
+        -24770,
+        -24410,
+        -25410,
+        -25270,
+        -24370,
+        -24170,
+        -23160,
+        -24160,
+        -23640,
+        -23520,
+        -24520,
+        -25520,
+        -24620,
+        -24170
       ],
       "cum_staked": [
         1000,
@@ -1257,7 +1283,33 @@
         521000,
         522000,
         523000,
-        524000
+        524000,
+        525000,
+        526000,
+        527000,
+        528000,
+        529000,
+        530000,
+        531000,
+        532000,
+        533000,
+        534000,
+        535000,
+        536000,
+        537000,
+        538000,
+        539000,
+        540000,
+        541000,
+        542000,
+        543000,
+        544000,
+        545000,
+        546000,
+        547000,
+        548000,
+        549000,
+        550000
       ],
       "verdict": "수익 미입증"
     },
@@ -1515,15 +1567,15 @@
     },
     "I_least_loss": {
       "label": "I. Claude — 덜 잃기 원칙 (정배 1.15~1.50 단일 2경기 · AI 안 씀 · 월 10만 원)",
-      "bets": 21,
-      "hits": 16,
-      "pending": 1,
-      "staked": 21000,
-      "returned": 19280,
-      "profit": -1720,
-      "roi_pct": -8.19,
-      "roi_ci_low": -34.68,
-      "roi_ci_high": 15.05,
+      "bets": 22,
+      "hits": 17,
+      "pending": 0,
+      "staked": 22000,
+      "returned": 20480,
+      "profit": -1520,
+      "roi_pct": -6.91,
+      "roi_ci_low": -29.73,
+      "roi_ci_high": 14.59,
       "cum_profit": [
         200,
         380,
@@ -1545,7 +1597,8 @@
         20,
         280,
         -720,
-        -1720
+        -1720,
+        -1520
       ],
       "cum_staked": [
         1000,
@@ -1568,13 +1621,14 @@
         18000,
         19000,
         20000,
-        21000
+        21000,
+        22000
       ],
       "verdict": "판단 보류 (표본 부족)",
-      "bankroll": 97280,
+      "bankroll": 98480,
       "total_deposited": 100000,
       "months_funded": 1,
-      "pending_stakes": 1000,
+      "pending_stakes": 0,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -1632,18 +1686,18 @@
     {
       "key": "I_least_loss",
       "name": "Claude (I)",
-      "bets": 21,
-      "pending": 1,
-      "staked": 21000,
-      "profit": -1720,
-      "roi_pct": -8.19,
+      "bets": 22,
+      "pending": 0,
+      "staked": 22000,
+      "profit": -1520,
+      "roi_pct": -6.91,
       "roi_ci": [
-        -34.68,
-        15.05
+        -29.73,
+        14.59
       ],
-      "bankroll": 97280,
-      "pending_stakes": 1000,
-      "total_assets": 98280,
+      "bankroll": 98480,
+      "pending_stakes": 0,
+      "total_assets": 98480,
       "total_deposited": 100000,
       "ready": false,
       "rank": 2
@@ -2256,9 +2310,9 @@
       "odds": 1.45,
       "stake": 1000,
       "kickoff": "2026-11-28T21:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1450,
+      "profit": 450
     },
     {
       "gm_ts": "260141",
@@ -2267,9 +2321,9 @@
       "odds": 1.05,
       "stake": 1000,
       "kickoff": "2026-11-28T20:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260141",
@@ -2278,9 +2332,9 @@
       "odds": 2.03,
       "stake": 1000,
       "kickoff": "2026-11-28T20:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260141",
@@ -2289,9 +2343,9 @@
       "odds": 1.9,
       "stake": 1000,
       "kickoff": "2026-11-28T20:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1900,
+      "profit": 900
     },
     {
       "gm_ts": "260141",
@@ -2300,9 +2354,9 @@
       "odds": 1.2,
       "stake": 1000,
       "kickoff": "2026-11-28T19:45:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1200,
+      "profit": 200
     },
     {
       "gm_ts": "260141",
@@ -2311,9 +2365,9 @@
       "odds": 2.01,
       "stake": 1000,
       "kickoff": "2026-11-28T19:45:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 2010,
+      "profit": 1010
     },
     {
       "gm_ts": "260141",
@@ -2322,9 +2376,9 @@
       "odds": 1.83,
       "stake": 1000,
       "kickoff": "2026-11-28T19:45:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260141",
@@ -2333,9 +2387,9 @@
       "odds": 1.52,
       "stake": 1000,
       "kickoff": "2026-11-28T19:45:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1520,
+      "profit": 520
     },
     {
       "gm_ts": "260141",
@@ -2344,9 +2398,9 @@
       "odds": 1.12,
       "stake": 1000,
       "kickoff": "2026-11-28T19:45:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1120,
+      "profit": 120
     },
     {
       "gm_ts": "260141",
@@ -2355,9 +2409,9 @@
       "odds": 1.2,
       "stake": 1000,
       "kickoff": "2026-11-28T19:45:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1200,
+      "profit": 200
     },
     {
       "gm_ts": "260141",
@@ -2366,9 +2420,9 @@
       "odds": 1.9,
       "stake": 1000,
       "kickoff": "2026-11-28T19:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1900,
+      "profit": 900
     },
     {
       "gm_ts": "260141",
@@ -2377,9 +2431,9 @@
       "odds": 1.14,
       "stake": 1000,
       "kickoff": "2026-11-28T17:45:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1140,
+      "profit": 140
     },
     {
       "gm_ts": "260141",
@@ -2388,9 +2442,9 @@
       "odds": 1.74,
       "stake": 1000,
       "kickoff": "2026-11-28T17:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260141",
@@ -2399,9 +2453,9 @@
       "odds": 2.15,
       "stake": 1000,
       "kickoff": "2026-11-28T17:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260141",
@@ -2410,9 +2464,9 @@
       "odds": 1.36,
       "stake": 1000,
       "kickoff": "2026-11-28T17:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1360,
+      "profit": 360
     },
     {
       "gm_ts": "260141",
@@ -2421,9 +2475,9 @@
       "odds": 1.59,
       "stake": 1000,
       "kickoff": "2026-11-28T17:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260141",
@@ -2432,9 +2486,9 @@
       "odds": 1.9,
       "stake": 1000,
       "kickoff": "2026-11-28T17:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1900,
+      "profit": 900
     },
     {
       "gm_ts": "260141",
@@ -2443,9 +2497,9 @@
       "odds": 1.51,
       "stake": 1000,
       "kickoff": "2026-11-28T16:15:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1510,
+      "profit": 510
     },
     {
       "gm_ts": "260141",
@@ -2454,9 +2508,9 @@
       "odds": 1.8,
       "stake": 1000,
       "kickoff": "2026-11-28T15:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1800,
+      "profit": 800
     },
     {
       "gm_ts": "260141",
@@ -2465,9 +2519,9 @@
       "odds": 1.56,
       "stake": 1000,
       "kickoff": "2026-11-28T15:15:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1560,
+      "profit": 560
     },
     {
       "gm_ts": "260141",
@@ -2476,9 +2530,9 @@
       "odds": 1.37,
       "stake": 1000,
       "kickoff": "2026-11-28T15:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1370,
+      "profit": 370
     },
     {
       "gm_ts": "260141",
@@ -2487,9 +2541,9 @@
       "odds": 1.95,
       "stake": 1000,
       "kickoff": "2026-11-28T15:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260141",
@@ -2498,9 +2552,9 @@
       "odds": 1.39,
       "stake": 1000,
       "kickoff": "2026-11-28T14:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1390,
+      "profit": 390
     },
     {
       "gm_ts": "260141",
@@ -2509,9 +2563,9 @@
       "odds": 1.14,
       "stake": 1000,
       "kickoff": "2026-11-28T14:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260141",
@@ -2520,9 +2574,9 @@
       "odds": 1.78,
       "stake": 1000,
       "kickoff": "2026-11-28T14:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1780,
+      "profit": 780
     },
     {
       "gm_ts": "260141",
@@ -2531,9 +2585,9 @@
       "odds": 2.18,
       "stake": 1000,
       "kickoff": "2026-11-28T14:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 2180,
+      "profit": 1180
     },
     {
       "gm_ts": "260141",
@@ -2542,9 +2596,9 @@
       "odds": 1.38,
       "stake": 1000,
       "kickoff": "2026-11-28T14:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1380,
+      "profit": 380
     },
     {
       "gm_ts": "260141",
