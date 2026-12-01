@@ -1,0 +1,923 @@
+{
+  "gm_ts": "260143",
+  "bets": [
+    {
+      "strategy": "B_fav_double",
+      "legs": [
+        {
+          "seq": "7078",
+          "key": "home_win",
+          "odds": 1.22,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "리버풀",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "리버풀 승"
+        },
+        {
+          "seq": "7118",
+          "key": "home_win",
+          "odds": 1.29,
+          "match_time": "26.12.03 (목) 05:30",
+          "home_team": "바르셀로나",
+          "away_team": "아틀레티코 마드리드",
+          "league": "스페인 라리가",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "바르셀로나 승"
+        }
+      ],
+      "ev_ai": -0.1593,
+      "combined_odds": 1.6,
+      "stake": 1000,
+      "bet_id": "B_fav_double:7078h+7118h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "C_finder_top",
+      "legs": [
+        {
+          "seq": "7061",
+          "key": "away_win",
+          "odds": 1.33,
+          "match_time": "26.12.03 (목) 03:00",
+          "home_team": "레알 소시에다드",
+          "away_team": "레알 마드리드",
+          "league": "스페인 라리가",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "레알 마드리드 승"
+        },
+        {
+          "seq": "7078",
+          "key": "home_win",
+          "odds": 1.22,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "리버풀",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "리버풀 승"
+        }
+      ],
+      "ev_ai": -0.1158,
+      "combined_odds": 1.7,
+      "stake": 1000,
+      "bet_id": "C_finder_top:7061a+7078h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "7078",
+          "key": "home_win",
+          "odds": 1.22,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "리버풀",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "리버풀 승"
+        },
+        {
+          "seq": "7231",
+          "key": "home_win",
+          "odds": 1.23,
+          "match_time": "26.12.04 (금) 05:00",
+          "home_team": "유벤투스",
+          "away_team": "US사수올로",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        },
+        {
+          "seq": "7176",
+          "key": "home_win",
+          "odds": 2.35,
+          "match_time": "26.12.03 (목) 10:30",
+          "home_team": "세인트루이스 시티SC",
+          "away_team": "LAFC",
+          "league": "미국 메이저리그사커",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "세인트루이스 시티SC 승"
+        }
+      ],
+      "combined_odds": 3.6,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:7078h+7231h+7176h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "7078",
+          "key": "home_win",
+          "odds": 1.22,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "리버풀",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "리버풀 승"
+        },
+        {
+          "seq": "7231",
+          "key": "home_win",
+          "odds": 1.23,
+          "match_time": "26.12.04 (금) 05:00",
+          "home_team": "유벤투스",
+          "away_team": "US사수올로",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        },
+        {
+          "seq": "7176",
+          "key": "draw",
+          "odds": 3.5,
+          "match_time": "26.12.03 (목) 10:30",
+          "home_team": "세인트루이스 시티SC",
+          "away_team": "LAFC",
+          "league": "미국 메이저리그사커",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "무승부"
+        }
+      ],
+      "combined_odds": 5.3,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:7078h+7231h+7176d",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "7078",
+          "key": "home_win",
+          "odds": 1.22,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "리버풀",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "리버풀 승"
+        },
+        {
+          "seq": "7231",
+          "key": "home_win",
+          "odds": 1.23,
+          "match_time": "26.12.04 (금) 05:00",
+          "home_team": "유벤투스",
+          "away_team": "US사수올로",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        },
+        {
+          "seq": "7176",
+          "key": "away_win",
+          "odds": 2.21,
+          "match_time": "26.12.03 (목) 10:30",
+          "home_team": "세인트루이스 시티SC",
+          "away_team": "LAFC",
+          "league": "미국 메이저리그사커",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "LAFC 승"
+        }
+      ],
+      "combined_odds": 3.4,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:7078h+7231h+7176a",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7028",
+          "key": "home_win",
+          "odds": 2.02,
+          "match_time": "26.12.02 (수) 19:00",
+          "home_team": "전북 현대모터스",
+          "away_team": "감바 오사카",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "전북 현대모터스 승"
+        }
+      ],
+      "combined_odds": 2.02,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7028h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7032",
+          "key": "home_win",
+          "odds": 1.61,
+          "match_time": "26.12.02 (수) 19:00",
+          "home_team": "서울 이랜드",
+          "away_team": "부산 아이파크",
+          "league": "K리그2",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "서울 이랜드 승"
+        }
+      ],
+      "combined_odds": 1.61,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7032h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7036",
+          "key": "home_win",
+          "odds": 1.66,
+          "match_time": "26.12.02 (수) 19:00",
+          "home_team": "대구FC",
+          "away_team": "화성FC",
+          "league": "K리그2",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "대구FC 승"
+        }
+      ],
+      "combined_odds": 1.66,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7036h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7053",
+          "key": "away_win",
+          "odds": 1.35,
+          "match_time": "26.12.02 (수) 21:15",
+          "home_team": "포트FC",
+          "away_team": "가시마 앤틀러스",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "가시마 앤틀러스 승"
+        }
+      ],
+      "combined_odds": 1.35,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7053a",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7057",
+          "key": "home_win",
+          "odds": 1.8,
+          "match_time": "26.12.03 (목) 02:00",
+          "home_team": "바이어04 레버쿠젠",
+          "away_team": "RB라이프치히",
+          "league": "독일 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "바이어04 레버쿠젠 승"
+        }
+      ],
+      "combined_odds": 1.8,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7057h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7061",
+          "key": "away_win",
+          "odds": 1.33,
+          "match_time": "26.12.03 (목) 03:00",
+          "home_team": "레알 소시에다드",
+          "away_team": "레알 마드리드",
+          "league": "스페인 라리가",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "레알 마드리드 승"
+        }
+      ],
+      "combined_odds": 1.33,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7061a",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7067",
+          "key": "home_win",
+          "odds": 1.46,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "첼시",
+          "away_team": "크리스털 팰리스",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "첼시 승"
+        }
+      ],
+      "combined_odds": 1.46,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7067h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7073",
+          "key": "away_win",
+          "odds": 1.77,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "헐 시티",
+          "away_team": "노팅엄 포리스트",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "노팅엄 포리스트 승"
+        }
+      ],
+      "combined_odds": 1.77,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7073a",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7078",
+          "key": "home_win",
+          "odds": 1.22,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "리버풀",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "리버풀 승"
+        }
+      ],
+      "combined_odds": 1.22,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7078h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7084",
+          "key": "home_win",
+          "odds": 1.52,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "맨체스터 시티",
+          "away_team": "리즈 유나이티드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 시티 승"
+        }
+      ],
+      "combined_odds": 1.52,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7084h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7090",
+          "key": "away_win",
+          "odds": 1.85,
+          "match_time": "26.12.03 (목) 04:45",
+          "home_team": "프랑크푸르트",
+          "away_team": "도르트문트",
+          "league": "독일 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "도르트문트 승"
+        }
+      ],
+      "combined_odds": 1.85,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7090a",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7094",
+          "key": "away_win",
+          "odds": 1.34,
+          "match_time": "26.12.03 (목) 05:00",
+          "home_team": "포르튀나 시타르트",
+          "away_team": "트벤테",
+          "league": "네덜란드 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "트벤테 승"
+        }
+      ],
+      "combined_odds": 1.34,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7094a",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7098",
+          "key": "home_win",
+          "odds": 1.8,
+          "match_time": "26.12.03 (목) 05:15",
+          "home_team": "애스턴 빌라",
+          "away_team": "에버턴",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "애스턴 빌라 승"
+        }
+      ],
+      "combined_odds": 1.8,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7098h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7103",
+          "key": "home_win",
+          "odds": 1.98,
+          "match_time": "26.12.03 (목) 05:15",
+          "home_team": "AFC본머스",
+          "away_team": "브라이턴&호브 앨비언",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "AFC본머스 승"
+        }
+      ],
+      "combined_odds": 1.98,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7103h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7108",
+          "key": "away_win",
+          "odds": 1.77,
+          "match_time": "26.12.03 (목) 05:15",
+          "home_team": "브렌트퍼드",
+          "away_team": "아스널",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "아스널 승"
+        }
+      ],
+      "combined_odds": 1.77,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7108a",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7113",
+          "key": "home_win",
+          "odds": 2.05,
+          "match_time": "26.12.03 (목) 05:15",
+          "home_team": "뉴캐슬 유나이티드",
+          "away_team": "맨체스터 유나이티드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "뉴캐슬 유나이티드 승"
+        }
+      ],
+      "combined_odds": 2.05,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7113h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7118",
+          "key": "home_win",
+          "odds": 1.29,
+          "match_time": "26.12.03 (목) 05:30",
+          "home_team": "바르셀로나",
+          "away_team": "아틀레티코 마드리드",
+          "league": "스페인 라리가",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "바르셀로나 승"
+        }
+      ],
+      "combined_odds": 1.29,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7118h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7124",
+          "key": "away_win",
+          "odds": 2.08,
+          "match_time": "26.12.03 (목) 09:00",
+          "home_team": "뉴잉글랜드 레벌루션",
+          "away_team": "필라델피아 유니언",
+          "league": "미국 메이저리그사커",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "필라델피아 유니언 승"
+        }
+      ],
+      "combined_odds": 2.08,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7124a",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7176",
+          "key": "away_win",
+          "odds": 2.21,
+          "match_time": "26.12.03 (목) 10:30",
+          "home_team": "세인트루이스 시티SC",
+          "away_team": "LAFC",
+          "league": "미국 메이저리그사커",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "LAFC 승"
+        }
+      ],
+      "combined_odds": 2.21,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7176a",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7184",
+          "key": "home_win",
+          "odds": 1.89,
+          "match_time": "26.12.03 (목) 12:00",
+          "home_team": "새너제이 어스퀘이크스",
+          "away_team": "휴스턴 다이너모FC",
+          "league": "미국 메이저리그사커",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "새너제이 어스퀘이크스 승"
+        }
+      ],
+      "combined_odds": 1.89,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7184h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7226",
+          "key": "home_win",
+          "odds": 1.59,
+          "match_time": "26.12.04 (금) 05:00",
+          "home_team": "토트넘 홋스퍼",
+          "away_team": "풀럼",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "토트넘 홋스퍼 승"
+        }
+      ],
+      "combined_odds": 1.59,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7226h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7231",
+          "key": "home_win",
+          "odds": 1.23,
+          "match_time": "26.12.04 (금) 05:00",
+          "home_team": "유벤투스",
+          "away_team": "US사수올로",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        }
+      ],
+      "combined_odds": 1.23,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7231h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7257",
+          "key": "home_win",
+          "odds": 1.57,
+          "match_time": "26.12.04 (금) 18:30",
+          "home_team": "FC도쿄",
+          "away_team": "가와사키 프론탈레",
+          "league": "일본 J1리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "FC도쿄 승"
+        }
+      ],
+      "combined_odds": 1.57,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7257h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "I_least_loss",
+      "legs": [
+        {
+          "seq": "7078",
+          "key": "home_win",
+          "odds": 1.22,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "리버풀",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "리버풀 승"
+        }
+      ],
+      "rule_version": "v1",
+      "combined_odds": 1.22,
+      "stake": 1000,
+      "bet_id": "I_least_loss:7078h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "I_least_loss",
+      "legs": [
+        {
+          "seq": "7231",
+          "key": "home_win",
+          "odds": 1.23,
+          "match_time": "26.12.04 (금) 05:00",
+          "home_team": "유벤투스",
+          "away_team": "US사수올로",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        }
+      ],
+      "rule_version": "v1",
+      "combined_odds": 1.23,
+      "stake": 1000,
+      "bet_id": "I_least_loss:7231h",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "7061",
+          "key": "away_win",
+          "odds": 1.33,
+          "match_time": "26.12.03 (목) 03:00",
+          "home_team": "레알 소시에다드",
+          "away_team": "레알 마드리드",
+          "league": "스페인 라리가"
+        },
+        {
+          "seq": "7078",
+          "key": "home_win",
+          "odds": 1.22,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "리버풀",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그"
+        }
+      ],
+      "combined_odds": 1.7,
+      "stake": 2100,
+      "ev_ai": -0.1158,
+      "p_ai": 0.5201,
+      "edge": 0.0686,
+      "stake_mult": 1.56,
+      "wallet_before": 281980,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:7061a+7078h",
+      "ai_note": "주력 · 이번 달 밑천 70,000원 · 잔고 281,980원 중 2,100원 · 경기당 AI 우위 +6.9% → 판돈 ×1.6 · AI 기대수익 -11.6% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "260143",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "7184",
+          "key": "draw",
+          "odds": 3.4,
+          "match_time": "26.12.03 (목) 12:00",
+          "home_team": "새너제이 어스퀘이크스",
+          "away_team": "휴스턴 다이너모FC",
+          "league": "미국 메이저리그사커"
+        },
+        {
+          "seq": "7176",
+          "key": "away_win",
+          "odds": 2.21,
+          "match_time": "26.12.03 (목) 10:30",
+          "home_team": "세인트루이스 시티SC",
+          "away_team": "LAFC",
+          "league": "미국 메이저리그사커"
+        }
+      ],
+      "combined_odds": 7.6,
+      "stake": 800,
+      "ev_ai": -0.146,
+      "p_ai": 0.1124,
+      "edge": 0.0686,
+      "stake_mult": 1.56,
+      "wallet_before": 281980,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:7184d+7176a",
+      "ai_note": "복권 · 이번 달 밑천 70,000원 · 잔고 281,980원 중 800원 · 경기당 AI 우위 +6.9% → 판돈 ×1.6 · AI 기대수익 -14.6% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "260143",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "7061",
+          "key": "away_win",
+          "odds": 1.33,
+          "match_time": "26.12.03 (목) 03:00",
+          "home_team": "레알 소시에다드",
+          "away_team": "레알 마드리드",
+          "league": "스페인 라리가"
+        },
+        {
+          "seq": "7078",
+          "key": "home_win",
+          "odds": 1.22,
+          "match_time": "26.12.03 (목) 04:30",
+          "home_team": "리버풀",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그"
+        }
+      ],
+      "combined_odds": 1.7,
+      "stake": 3000,
+      "ev_ai": -0.1158,
+      "p_ai": 0.5201,
+      "edge": 0.0686,
+      "stake_mult": 1.56,
+      "wallet_before": 277770,
+      "mode": "normal",
+      "bet_id": "G_instinct:7061a+7078h",
+      "ai_note": "본능: 지난 회차를 이겨서 판돈 ×1.4 · 주력 · 이번 달 밑천 70,000원 · 잔고 277,770원 중 3,000원 · 경기당 AI 우위 +6.9% → 판돈 ×1.6 · AI 기대수익 -11.6% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.4,
+      "instinct": "win_boost",
+      "gm_ts": "260143",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "7184",
+          "key": "draw",
+          "odds": 3.4,
+          "match_time": "26.12.03 (목) 12:00",
+          "home_team": "새너제이 어스퀘이크스",
+          "away_team": "휴스턴 다이너모FC",
+          "league": "미국 메이저리그사커"
+        },
+        {
+          "seq": "7176",
+          "key": "away_win",
+          "odds": 2.21,
+          "match_time": "26.12.03 (목) 10:30",
+          "home_team": "세인트루이스 시티SC",
+          "away_team": "LAFC",
+          "league": "미국 메이저리그사커"
+        }
+      ],
+      "combined_odds": 7.6,
+      "stake": 1200,
+      "ev_ai": -0.146,
+      "p_ai": 0.1124,
+      "edge": 0.0686,
+      "stake_mult": 1.56,
+      "wallet_before": 277770,
+      "mode": "normal",
+      "bet_id": "G_instinct:7184d+7176a",
+      "ai_note": "본능: 지난 회차를 이겨서 판돈 ×1.4 · 복권 · 이번 달 밑천 70,000원 · 잔고 277,770원 중 1,200원 · 경기당 AI 우위 +6.9% → 판돈 ×1.6 · AI 기대수익 -14.6% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.4,
+      "instinct": "win_boost",
+      "gm_ts": "260143",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    },
+    {
+      "strategy": "J_gemini",
+      "legs": [
+        {
+          "seq": "7231",
+          "key": "home_win",
+          "odds": 1.23,
+          "match_time": "26.12.04 (금) 05:00",
+          "home_team": "유벤투스",
+          "away_team": "US사수올로",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        }
+      ],
+      "combined_odds": 1.23,
+      "stake": 3000,
+      "rule_version": "j2",
+      "note": "j2: 유벤투스 홈승 (배당 1.23, Gemini확률 84.3%, Edge +10.7%p)",
+      "bet_id": "J_gemini:7231h:0",
+      "gm_ts": "260143",
+      "created_at": "2026-12-01T23:09:33+00:00"
+    }
+  ],
+  "f_plan": {
+    "games": 5,
+    "candidates": 130,
+    "bets": 0,
+    "bankroll": 100000,
+    "staked": 0,
+    "at": "2026-12-01T23:09:33+00:00"
+  }
+}
