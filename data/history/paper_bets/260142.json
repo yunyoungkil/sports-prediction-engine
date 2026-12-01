@@ -349,6 +349,419 @@
       "stake": 1000,
       "bet_id": "E_market_fav:7036h",
       "created_at": "2026-11-30T09:04:29+00:00"
+    },
+    {
+      "strategy": "B_fav_double",
+      "legs": [
+        {
+          "seq": "6942",
+          "key": "home_win",
+          "odds": 1.09,
+          "match_time": "26.12.01 (화) 19:00",
+          "home_team": "비셀 고베",
+          "away_team": "뉴캐슬 제츠",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "비셀 고베 승"
+        },
+        {
+          "seq": "6982",
+          "key": "home_win",
+          "odds": 1.15,
+          "match_time": "26.12.02 (수) 05:00",
+          "home_team": "인테르나치오날레 밀라노",
+          "away_team": "제노아",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "인테르나치오날레 밀라노 승"
+        }
+      ],
+      "ev_ai": -0.1195,
+      "combined_odds": 1.3,
+      "stake": 1000,
+      "bet_id": "B_fav_double:6942h+6982h",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "C_finder_top",
+      "legs": [
+        {
+          "seq": "6982",
+          "key": "home_win",
+          "odds": 1.15,
+          "match_time": "26.12.02 (수) 05:00",
+          "home_team": "인테르나치오날레 밀라노",
+          "away_team": "제노아",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "인테르나치오날레 밀라노 승"
+        },
+        {
+          "seq": "6964",
+          "key": "home_win",
+          "odds": 1.41,
+          "match_time": "26.12.01 (화) 21:15",
+          "home_team": "조호르 다룰탁짐",
+          "away_team": "대전 하나시티즌",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "조호르 다룰탁짐 승"
+        }
+      ],
+      "ev_ai": -0.1174,
+      "combined_odds": 1.7,
+      "stake": 1000,
+      "bet_id": "C_finder_top:6982h+6964h",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "6942",
+          "key": "home_win",
+          "odds": 1.09,
+          "match_time": "26.12.01 (화) 19:00",
+          "home_team": "비셀 고베",
+          "away_team": "뉴캐슬 제츠",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "비셀 고베 승"
+        },
+        {
+          "seq": "6982",
+          "key": "home_win",
+          "odds": 1.15,
+          "match_time": "26.12.02 (수) 05:00",
+          "home_team": "인테르나치오날레 밀라노",
+          "away_team": "제노아",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "인테르나치오날레 밀라노 승"
+        },
+        {
+          "seq": "6956",
+          "key": "home_win",
+          "odds": 2.35,
+          "match_time": "26.12.01 (화) 21:15",
+          "home_team": "부리람 유나이티드",
+          "away_team": "교토 상가FC",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "부리람 유나이티드 승"
+        }
+      ],
+      "combined_odds": 3.0,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:6942h+6982h+6956h",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "6942",
+          "key": "home_win",
+          "odds": 1.09,
+          "match_time": "26.12.01 (화) 19:00",
+          "home_team": "비셀 고베",
+          "away_team": "뉴캐슬 제츠",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "비셀 고베 승"
+        },
+        {
+          "seq": "6982",
+          "key": "home_win",
+          "odds": 1.15,
+          "match_time": "26.12.02 (수) 05:00",
+          "home_team": "인테르나치오날레 밀라노",
+          "away_team": "제노아",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "인테르나치오날레 밀라노 승"
+        },
+        {
+          "seq": "6956",
+          "key": "draw",
+          "odds": 3.25,
+          "match_time": "26.12.01 (화) 21:15",
+          "home_team": "부리람 유나이티드",
+          "away_team": "교토 상가FC",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "무승부"
+        }
+      ],
+      "combined_odds": 4.1,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:6942h+6982h+6956d",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "6942",
+          "key": "home_win",
+          "odds": 1.09,
+          "match_time": "26.12.01 (화) 19:00",
+          "home_team": "비셀 고베",
+          "away_team": "뉴캐슬 제츠",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "비셀 고베 승"
+        },
+        {
+          "seq": "6982",
+          "key": "home_win",
+          "odds": 1.15,
+          "match_time": "26.12.02 (수) 05:00",
+          "home_team": "인테르나치오날레 밀라노",
+          "away_team": "제노아",
+          "league": "이탈리아 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "인테르나치오날레 밀라노 승"
+        },
+        {
+          "seq": "6956",
+          "key": "away_win",
+          "odds": 2.33,
+          "match_time": "26.12.01 (화) 21:15",
+          "home_team": "부리람 유나이티드",
+          "away_team": "교토 상가FC",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "교토 상가FC 승"
+        }
+      ],
+      "combined_odds": 3.0,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:6942h+6982h+6956a",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "6932",
+          "key": "home_win",
+          "odds": 2.17,
+          "match_time": "26.12.01 (화) 19:00",
+          "home_team": "포항 스틸러스",
+          "away_team": "상하이 하이강",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "포항 스틸러스 승"
+        }
+      ],
+      "combined_odds": 2.17,
+      "stake": 1000,
+      "bet_id": "E_market_fav:6932h",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "6936",
+          "key": "home_win",
+          "odds": 1.18,
+          "match_time": "26.12.01 (화) 19:00",
+          "home_team": "가시와 레이솔",
+          "away_team": "꽁안 하노이",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "가시와 레이솔 승"
+        }
+      ],
+      "combined_odds": 1.18,
+      "stake": 1000,
+      "bet_id": "E_market_fav:6936h",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "6942",
+          "key": "home_win",
+          "odds": 1.09,
+          "match_time": "26.12.01 (화) 19:00",
+          "home_team": "비셀 고베",
+          "away_team": "뉴캐슬 제츠",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "비셀 고베 승"
+        }
+      ],
+      "combined_odds": 1.09,
+      "stake": 1000,
+      "bet_id": "E_market_fav:6942h",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "6956",
+          "key": "away_win",
+          "odds": 2.33,
+          "match_time": "26.12.01 (화) 21:15",
+          "home_team": "부리람 유나이티드",
+          "away_team": "교토 상가FC",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "교토 상가FC 승"
+        }
+      ],
+      "combined_odds": 2.33,
+      "stake": 1000,
+      "bet_id": "E_market_fav:6956a",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "6960",
+          "key": "home_win",
+          "odds": 1.43,
+          "match_time": "26.12.01 (화) 21:15",
+          "home_team": "베이징 궈안",
+          "away_team": "랏차부리",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "베이징 궈안 승"
+        }
+      ],
+      "combined_odds": 1.43,
+      "stake": 1000,
+      "bet_id": "E_market_fav:6960h",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "6964",
+          "key": "home_win",
+          "odds": 1.41,
+          "match_time": "26.12.01 (화) 21:15",
+          "home_team": "조호르 다룰탁짐",
+          "away_team": "대전 하나시티즌",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "조호르 다룰탁짐 승"
+        }
+      ],
+      "combined_odds": 1.41,
+      "stake": 1000,
+      "bet_id": "E_market_fav:6964h",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "6968",
+          "key": "home_win",
+          "odds": 2.21,
+          "match_time": "26.12.02 (수) 00:00",
+          "home_team": "한국_여자",
+          "away_team": "벨기에_여자",
+          "league": "여자축구 국제친선경기",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "한국_여자 승"
+        }
+      ],
+      "combined_odds": 2.21,
+      "stake": 1000,
+      "bet_id": "E_market_fav:6968h",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "6973",
+          "key": "away_win",
+          "odds": 1.91,
+          "match_time": "26.12.02 (수) 04:00",
+          "home_team": "빌럼II",
+          "away_team": "엑셀시오르 로테르담",
+          "league": "네덜란드 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "엑셀시오르 로테르담 승"
+        }
+      ],
+      "combined_odds": 1.91,
+      "stake": 1000,
+      "bet_id": "E_market_fav:6973a",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7028",
+          "key": "home_win",
+          "odds": 2.02,
+          "match_time": "26.12.02 (수) 19:00",
+          "home_team": "전북 현대모터스",
+          "away_team": "감바 오사카",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "전북 현대모터스 승"
+        }
+      ],
+      "combined_odds": 2.02,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7028h",
+      "created_at": "2026-12-01T00:39:20+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "7053",
+          "key": "away_win",
+          "odds": 1.35,
+          "match_time": "26.12.02 (수) 21:15",
+          "home_team": "포트FC",
+          "away_team": "가시마 앤틀러스",
+          "league": "AFC 챔피언스리그 엘리트",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "가시마 앤틀러스 승"
+        }
+      ],
+      "combined_odds": 1.35,
+      "stake": 1000,
+      "bet_id": "E_market_fav:7053a",
+      "created_at": "2026-12-01T00:39:20+00:00"
     }
   ],
   "f_plan": {
