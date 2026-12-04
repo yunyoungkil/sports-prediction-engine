@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T03:01:06+00:00",
-  "graded_matches": 3448,
+  "updated_at": "2026-12-04T05:01:13+00:00",
+  "graded_matches": 3452,
   "rounds": [
     260126,
     260127,
@@ -19,11 +19,12 @@
     260140,
     260141,
     260142,
-    260143
+    260143,
+    260144
   ],
   "ci_method": "회차 단위 부트스트랩",
-  "model_ll": 0.8202,
-  "market_ll": 0.8203,
+  "model_ll": 0.82,
+  "market_ll": 0.8201,
   "ll_diff": -0.0001,
   "ll_diff_ci": [
     -0.0021,
@@ -40,8 +41,8 @@
   "gem_roi_ci_low": -100.0,
   "gem_roi_ci_high": -100.0,
   "prob_sources": {
-    "betman_markets": 2501,
-    "betman_corrector": 947
+    "betman_corrector": 947,
+    "betman_markets": 2505
   },
   "by_game_type": {
     "농구 SUM": {
@@ -71,16 +72,16 @@
       ]
     },
     "농구 언더오버": {
-      "n": 351,
+      "n": 355,
       "ll_diff": -0.0015,
       "ll_diff_ci": [
-        -0.0033,
-        0.0003
+        -0.0034,
+        0.0005
       ],
-      "fixtures": 350,
+      "fixtures": 354,
       "ll_diff_ci_fixture": [
         -0.0034,
-        0.0003
+        0.0005
       ]
     },
     "축구 소수핸디캡": {
@@ -136,7 +137,7 @@
       ]
     }
   },
-  "fixtures": 1330,
+  "fixtures": 1334,
   "by_model_version": [
     {
       "source": "betman_corrector",
@@ -434,32 +435,53 @@
       "rounds": [
         260141,
         260142,
-        260143
+        260143,
+        260144
       ],
-      "n": 394,
+      "n": 397,
       "ll_diff": -0.0011,
       "ll_diff_ci": [
-        -0.0066,
-        0.0047
+        -0.0067,
+        0.0049
       ],
-      "fixtures": 185,
+      "fixtures": 188,
       "ll_diff_ci_fixture": [
-        -0.0071,
-        0.0058
+        -0.0069,
+        0.0052
+      ]
+    },
+    {
+      "source": "betman_markets",
+      "version": "betman_shin:2026-12-04T00:43:59+00:00",
+      "family": "betman_shin",
+      "trained_at": "2026-12-04T00:43:59+00:00",
+      "rounds": [
+        260144
+      ],
+      "n": 1,
+      "ll_diff": -0.0194,
+      "ll_diff_ci": [
+        -0.0194,
+        -0.0194
+      ],
+      "fixtures": 1,
+      "ll_diff_ci_fixture": [
+        -0.0194,
+        -0.0194
       ]
     }
   ],
   "calibration_metrics": {
-    "n": 3448,
+    "n": 3452,
     "brier_ai": 0.5257,
     "brier_market": 0.5257,
     "brier_diff": -0.0,
     "brier_diff_ci": [
-      -0.0013,
-      0.0012
+      -0.0012,
+      0.0011
     ],
-    "ece_ai": 0.73,
-    "ece_market": 1.17
+    "ece_ai": 0.75,
+    "ece_market": 1.22
   },
   "calibration_by_game_type": {
     "농구 SUM": {
@@ -487,16 +509,16 @@
       "ece_market": 3.14
     },
     "농구 언더오버": {
-      "n": 351,
-      "brier_ai": 0.4985,
-      "brier_market": 0.5,
+      "n": 355,
+      "brier_ai": 0.4986,
+      "brier_market": 0.5001,
       "brier_diff": -0.0015,
       "brier_diff_ci": [
         -0.0034,
-        0.0003
+        0.0005
       ],
-      "ece_ai": 4.0,
-      "ece_market": 1.47
+      "ece_ai": 3.9,
+      "ece_market": 1.71
     },
     "축구 소수핸디캡": {
       "n": 77,
@@ -635,15 +657,15 @@
       },
       {
         "range": "40~50%",
-        "n": 1832,
+        "n": 1836,
         "said_pct": 46.0,
         "happened_pct": 46.6
       },
       {
         "range": "50~60%",
-        "n": 1780,
+        "n": 1784,
         "said_pct": 53.9,
-        "happened_pct": 52.8
+        "happened_pct": 52.7
       },
       {
         "range": "60~70%",
@@ -697,15 +719,15 @@
       },
       {
         "range": "40~50%",
-        "n": 1768,
+        "n": 1770,
         "said_pct": 45.8,
-        "happened_pct": 47.1
+        "happened_pct": 47.2
       },
       {
         "range": "50~60%",
-        "n": 2054,
+        "n": 2060,
         "said_pct": 53.4,
-        "happened_pct": 52.7
+        "happened_pct": 52.6
       },
       {
         "range": "60~70%",
@@ -1327,9 +1349,9 @@
     },
     {
       "date": "2026-12-04",
-      "graded_matches": 3448,
-      "model_ll": 0.8202,
-      "market_ll": 0.8203,
+      "graded_matches": 3452,
+      "model_ll": 0.82,
+      "market_ll": 0.8201,
       "ll_diff": -0.0001,
       "ll_diff_ci": [
         -0.0021,
