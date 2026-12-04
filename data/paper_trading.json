@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:01:57+00:00",
+  "updated_at": "2026-12-04T23:01:11+00:00",
   "stake_unit": 1000,
   "strategies": {
     "A_gem_single": {
@@ -228,15 +228,15 @@
     },
     "E_market_fav": {
       "label": "E. 배당 1순위 단일 (기준선)",
-      "bets": 632,
-      "hits": 359,
-      "pending": 61,
-      "staked": 632000,
-      "returned": 587200,
-      "profit": -44800,
-      "roi_pct": -7.09,
-      "roi_ci_low": -14.71,
-      "roi_ci_high": 0.42,
+      "bets": 635,
+      "hits": 360,
+      "pending": 58,
+      "staked": 635000,
+      "returned": 588290,
+      "profit": -46710,
+      "roi_pct": -7.36,
+      "roi_ci_low": -15.24,
+      "roi_ci_high": -0.16,
       "cum_profit": [
         550,
         770,
@@ -869,7 +869,10 @@
         -46170,
         -45940,
         -45370,
-        -44800
+        -44800,
+        -44710,
+        -45710,
+        -46710
       ],
       "cum_staked": [
         1000,
@@ -1503,7 +1506,10 @@
         629000,
         630000,
         631000,
-        632000
+        632000,
+        633000,
+        634000,
+        635000
       ],
       "verdict": "수익 미입증"
     },
@@ -2738,9 +2744,9 @@
       "odds": 1.77,
       "stake": 1000,
       "kickoff": "2026-12-04T20:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260144",
@@ -2749,9 +2755,9 @@
       "odds": 1.54,
       "stake": 1000,
       "kickoff": "2026-12-04T19:45:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260144",
@@ -2760,9 +2766,9 @@
       "odds": 1.09,
       "stake": 1000,
       "kickoff": "2026-12-04T19:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1090,
+      "profit": 90
     },
     {
       "gm_ts": "260144",
