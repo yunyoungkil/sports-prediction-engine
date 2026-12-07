@@ -1,12 +1,20 @@
 {
-  "checked_at": "2026-12-06T18:11:21+00:00",
+  "checked_at": "2026-12-07T01:18:13+00:00",
   "rows": {
     "predictions": 543,
     "results": 11922,
     "archive": 24386,
     "markets_archive": 198487
   },
-  "errors": [],
+  "errors": [
+    {
+      "dataset": "결과 파일",
+      "column": "gm_ts",
+      "check": "result_coverage",
+      "count": 28,
+      "message": "결과 파일: 260145회차 결과가 하나도 없어요 (예측 로그에 끝났을 경기 28건)"
+    }
+  ],
   "notes": [],
-  "ok": true
+  "ok": false
 }
