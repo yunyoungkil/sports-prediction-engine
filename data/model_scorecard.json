@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:13:18+00:00",
+  "updated_at": "2026-12-08T00:42:21+00:00",
   "graded_matches": 3852,
   "rounds": [
     260126,
@@ -42,8 +42,8 @@
   "gem_roi_ci_low": -100.0,
   "gem_roi_ci_high": -100.0,
   "prob_sources": {
-    "betman_corrector": 1054,
-    "betman_markets": 2798
+    "betman_markets": 2798,
+    "betman_corrector": 1054
   },
   "by_game_type": {
     "농구 SUM": {
@@ -1414,6 +1414,20 @@
     },
     {
       "date": "2026-12-07",
+      "graded_matches": 3852,
+      "model_ll": 0.8271,
+      "market_ll": 0.8267,
+      "ll_diff": 0.0004,
+      "ll_diff_ci": [
+        -0.0015,
+        0.0022
+      ],
+      "roi_pct": -100.0,
+      "gem_bets": 1,
+      "gem_roi_pct": -100.0
+    },
+    {
+      "date": "2026-12-08",
       "graded_matches": 3852,
       "model_ll": 0.8271,
       "market_ll": 0.8267,
