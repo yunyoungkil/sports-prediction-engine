@@ -20,7 +20,7 @@
     "kickoff_ts": 1796774400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "애틀랜타 호크스",
     "away_team": "보스턴 셀틱스",
@@ -240,7 +240,7 @@
     "kickoff_ts": 1796774400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "애틀랜타 호크스",
     "away_team": "보스턴 셀틱스",
@@ -460,7 +460,7 @@
     "kickoff_ts": 1796774400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "애틀랜타 호크스",
     "away_team": "보스턴 셀틱스",
@@ -680,7 +680,7 @@
     "kickoff_ts": 1796774400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "애틀랜타 호크스",
     "away_team": "보스턴 셀틱스",
@@ -1293,14 +1293,14 @@
     "league": "NBA",
     "game_type": "농구 언더오버",
     "category": "언더오버",
-    "category_label": "언더/오버 (기준 219.5)",
+    "category_label": "언더/오버 (기준 218.5)",
     "selection_labels": {
-      "home_win": "언더 (< 219.5)",
+      "home_win": "언더 (< 218.5)",
       "draw": "-",
-      "away_win": "오버 (> 219.5)"
+      "away_win": "오버 (> 218.5)"
     },
     "is_single": true,
-    "line": 219.5,
+    "line": 218.5,
     "match_time": "26.12.09 (수) 11:30",
     "close_time": 1796783400000,
     "kickoff_ts": 1796783400000,
@@ -1311,47 +1311,78 @@
     "home_team": "멤피스 그리즐리스",
     "away_team": "샌안토니오 스퍼스",
     "betman_odds": {
-      "home_win": 1.73,
+      "home_win": 1.78,
       "draw": 0.0,
-      "away_win": 1.75
+      "away_win": 1.7
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-09 08:33:52",
+        "from": {
+          "home_win": 1.73,
+          "draw": 0.0,
+          "away_win": 1.75
+        },
+        "to": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.7
+        },
+        "line_from": 219.5,
+        "line_to": 219.5
+      },
+      {
+        "at": "2026-12-09 08:59:29",
+        "from": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.7
+        },
+        "to": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.7
+        },
+        "line_from": 219.5,
+        "line_to": 218.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.73,
+      "home_win": 1.78,
       "draw": 0.0,
-      "away_win": 1.75
+      "away_win": 1.7
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5029,
+      "home": 0.4885,
       "draw": 0.0,
-      "away": 0.4971
+      "away": 0.5115
     },
     "model_probabilities": {
-      "home_win": 0.5029,
+      "home_win": 0.4885,
       "draw": 0.0,
-      "away_win": 0.4971
+      "away_win": 0.5115
     },
     "blended_probabilities": {
-      "home_win": 0.5127,
+      "home_win": 0.4984,
       "draw": 0.0,
-      "away_win": 0.4873
+      "away_win": 0.5016
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.113,
+        "home_win": -0.1128,
         "draw": -1.0,
-        "away_win": -0.1472
+        "away_win": -0.1473
       },
       "best_selection": "home_win",
-      "best_selection_name": "[단통 ⚡] 언더 (< 219.5)",
-      "raw_selection_name": "언더 (< 219.5)",
-      "best_ev": -0.113,
+      "best_selection_name": "[단통 ⚡] 언더 (< 218.5)",
+      "raw_selection_name": "언더 (< 218.5)",
+      "best_ev": -0.1128,
       "best_ev_pct": "-11.3%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -16895,47 +16926,78 @@
     "home_team": "류큐 골든킹스",
     "away_team": "아브라 위버스",
     "betman_odds": {
-      "home_win": 1.64,
+      "home_win": 1.68,
       "draw": 0.0,
-      "away_win": 1.85
+      "away_win": 1.8
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-09 08:18:26",
+        "from": {
+          "home_win": 1.64,
+          "draw": 0.0,
+          "away_win": 1.85
+        },
+        "to": {
+          "home_win": 1.67,
+          "draw": 0.0,
+          "away_win": 1.82
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      },
+      {
+        "at": "2026-12-09 08:45:10",
+        "from": {
+          "home_win": 1.67,
+          "draw": 0.0,
+          "away_win": 1.82
+        },
+        "to": {
+          "home_win": 1.68,
+          "draw": 0.0,
+          "away_win": 1.8
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.64,
+      "home_win": 1.68,
       "draw": 0.0,
-      "away_win": 1.85
+      "away_win": 1.8
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5301,
+      "home": 0.5172,
       "draw": 0.0,
-      "away": 0.4699
+      "away": 0.4828
     },
     "model_probabilities": {
-      "home_win": 0.5301,
+      "home_win": 0.5172,
       "draw": 0.0,
-      "away_win": 0.4699
+      "away_win": 0.4828
     },
     "blended_probabilities": {
-      "home_win": 0.5301,
+      "home_win": 0.5172,
       "draw": 0.0,
-      "away_win": 0.4699
+      "away_win": 0.4828
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1306,
+        "home_win": -0.1311,
         "draw": -1.0,
-        "away_win": -0.1307
+        "away_win": -0.131
       },
-      "best_selection": "home_win",
-      "best_selection_name": "류큐 골든킹스 승",
-      "raw_selection_name": "류큐 골든킹스 승",
-      "best_ev": -0.1306,
+      "best_selection": "away_win",
+      "best_selection_name": "아브라 위버스 승",
+      "raw_selection_name": "아브라 위버스 승",
+      "best_ev": -0.131,
       "best_ev_pct": "-13.1%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -17022,46 +17084,62 @@
     "home_team": "류큐 골든킹스",
     "away_team": "아브라 위버스",
     "betman_odds": {
-      "home_win": 1.75,
+      "home_win": 1.76,
       "draw": 0.0,
-      "away_win": 1.73
+      "away_win": 1.72
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-09 08:45:10",
+        "from": {
+          "home_win": 1.75,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "to": {
+          "home_win": 1.76,
+          "draw": 0.0,
+          "away_win": 1.72
+        },
+        "line_from": -1.5,
+        "line_to": -1.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.75,
+      "home_win": 1.76,
       "draw": 0.0,
-      "away_win": 1.73
+      "away_win": 1.72
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4971,
+      "home": 0.4943,
       "draw": 0.0,
-      "away": 0.5029
+      "away": 0.5057
     },
     "model_probabilities": {
-      "home_win": 0.4971,
+      "home_win": 0.4943,
       "draw": 0.0,
-      "away_win": 0.5029
+      "away_win": 0.5057
     },
     "blended_probabilities": {
-      "home_win": 0.4971,
+      "home_win": 0.4943,
       "draw": 0.0,
-      "away_win": 0.5029
+      "away_win": 0.5057
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1301,
+        "home_win": -0.13,
         "draw": -1.0,
-        "away_win": -0.13
+        "away_win": -0.1302
       },
-      "best_selection": "away_win",
-      "best_selection_name": "아브라 위버스 반대승",
-      "raw_selection_name": "아브라 위버스 반대승",
+      "best_selection": "home_win",
+      "best_selection_name": "류큐 골든킹스 (-1.5) 승",
+      "raw_selection_name": "류큐 골든킹스 (-1.5) 승",
       "best_ev": -0.13,
       "best_ev_pct": "-13.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
