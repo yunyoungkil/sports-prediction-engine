@@ -1,8 +1,13 @@
 {
-  "checked_at": "2026-12-12T07:05:17+00:00",
+  "checked_at": "2026-12-12T09:02:33+00:00",
   "source": "results",
-  "ok": true,
-  "warnings": [],
+  "ok": false,
+  "warnings": [
+    {
+      "code": "results_missing",
+      "message": "시작한 지 4시간이 넘었는데 결과가 없는 경기가 64개예요 (회차 260147) — 베트맨 결과 조회가 실패하고 있을 수 있어요"
+    }
+  ],
   "matches": 520,
   "round": "260147",
   "graded": 4241
