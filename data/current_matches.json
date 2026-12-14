@@ -16,8 +16,8 @@
     "kickoff_ts": 1797206400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "3",
-    "match_state": "0",
+    "proto_status": "4",
+    "match_state": "4",
     "home_team": "샌안토니오 스퍼스",
     "away_team": "LA 클리퍼스",
     "odds_changes": [
@@ -61,8 +61,8 @@
     "kickoff_ts": 1797206400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "3",
-    "match_state": "0",
+    "proto_status": "4",
+    "match_state": "4",
     "home_team": "샌안토니오 스퍼스",
     "away_team": "LA 클리퍼스",
     "odds_changes": [
@@ -121,8 +121,8 @@
     "kickoff_ts": 1797206400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "3",
-    "match_state": "0",
+    "proto_status": "4",
+    "match_state": "4",
     "home_team": "샌안토니오 스퍼스",
     "away_team": "LA 클리퍼스",
     "odds_changes": [
@@ -166,8 +166,8 @@
     "kickoff_ts": 1797206400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "3",
-    "match_state": "0",
+    "proto_status": "4",
+    "match_state": "4",
     "home_team": "샌안토니오 스퍼스",
     "away_team": "LA 클리퍼스",
     "odds_changes": [],
@@ -195,15 +195,31 @@
     "kickoff_ts": 1797213600000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "0",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "새크라멘토 킹스",
     "away_team": "뉴올리언스 펠리컨스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 09:47:14",
+        "from": {
+          "home_win": 2.18,
+          "draw": 0.0,
+          "away_win": 1.45
+        },
+        "to": {
+          "home_win": 2.38,
+          "draw": 0.0,
+          "away_win": 1.37
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "odds": {
-      "home_win": 2.18,
+      "home_win": 2.38,
       "draw": 0.0,
-      "away_win": 1.45
+      "away_win": 1.37
     },
     "gm_ts": 260148
   },
@@ -215,7 +231,7 @@
     "game_type": "농구 핸디캡",
     "category": "핸디캡",
     "is_single": true,
-    "line": 3.5,
+    "line": 4.5,
     "win_txt": "승",
     "draw_txt": "-",
     "lose_txt": "패",
@@ -224,11 +240,27 @@
     "kickoff_ts": 1797213600000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "0",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "새크라멘토 킹스",
     "away_team": "뉴올리언스 펠리컨스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 09:47:14",
+        "from": {
+          "home_win": 1.8,
+          "draw": 0.0,
+          "away_win": 1.68
+        },
+        "to": {
+          "home_win": 1.8,
+          "draw": 0.0,
+          "away_win": 1.68
+        },
+        "line_from": 3.5,
+        "line_to": 4.5
+      }
+    ],
     "odds": {
       "home_win": 1.8,
       "draw": 0.0,
@@ -244,20 +276,36 @@
     "game_type": "농구 언더오버",
     "category": "언더오버",
     "is_single": true,
-    "line": 230.5,
+    "line": 231.5,
     "win_txt": "언더",
     "draw_txt": "-",
     "lose_txt": "오버",
     "match_time": "26.12.14 (월) 11:00",
     "close_time": 1797213600000,
     "kickoff_ts": 1797213600000,
-    "buy_reject": "0",
+    "buy_reject": "4",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "0",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "새크라멘토 킹스",
     "away_team": "뉴올리언스 펠리컨스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 09:47:14",
+        "from": {
+          "home_win": 1.76,
+          "draw": 0.0,
+          "away_win": 1.72
+        },
+        "to": {
+          "home_win": 1.76,
+          "draw": 0.0,
+          "away_win": 1.72
+        },
+        "line_from": 230.5,
+        "line_to": 231.5
+      }
+    ],
     "odds": {
       "home_win": 1.76,
       "draw": 0.0,
@@ -282,8 +330,8 @@
     "kickoff_ts": 1797213600000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "0",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "새크라멘토 킹스",
     "away_team": "뉴올리언스 펠리컨스",
     "odds_changes": [],
@@ -312,14 +360,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "창원LG 세이커스",
     "away_team": "서울삼성 썬더스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 16:40:19",
+        "from": {
+          "home_win": 1.25,
+          "draw": 0.0,
+          "away_win": 2.86
+        },
+        "to": {
+          "home_win": 1.29,
+          "draw": 0.0,
+          "away_win": 2.67
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "odds": {
-      "home_win": 1.25,
+      "home_win": 1.29,
       "draw": 0.0,
-      "away_win": 2.86
+      "away_win": 2.67
     },
     "gm_ts": 260148
   },
@@ -341,14 +405,45 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "창원LG 세이커스",
     "away_team": "서울삼성 썬더스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 13:25:20",
+        "from": {
+          "home_win": 1.64,
+          "draw": 2.8,
+          "away_win": 5.1
+        },
+        "to": {
+          "home_win": 1.69,
+          "draw": 2.85,
+          "away_win": 4.55
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      },
+      {
+        "at": "2026-12-14 16:49:50",
+        "from": {
+          "home_win": 1.69,
+          "draw": 2.85,
+          "away_win": 4.55
+        },
+        "to": {
+          "home_win": 1.69,
+          "draw": 3.0,
+          "away_win": 4.2
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "odds": {
-      "home_win": 1.64,
-      "draw": 2.8,
-      "away_win": 5.1
+      "home_win": 1.69,
+      "draw": 3.0,
+      "away_win": 4.2
     },
     "gm_ts": 260148
   },
@@ -370,14 +465,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "창원LG 세이커스",
     "away_team": "서울삼성 썬더스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 18:12:06",
+        "from": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.7
+        },
+        "to": {
+          "home_win": 1.84,
+          "draw": 0.0,
+          "away_win": 1.65
+        },
+        "line_from": -6.5,
+        "line_to": -6.5
+      }
+    ],
     "odds": {
-      "home_win": 1.78,
+      "home_win": 1.84,
       "draw": 0.0,
-      "away_win": 1.7
+      "away_win": 1.65
     },
     "gm_ts": 260148
   },
@@ -399,14 +510,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "창원LG 세이커스",
     "away_team": "서울삼성 썬더스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 15:05:12",
+        "from": {
+          "home_win": 1.75,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "to": {
+          "home_win": 1.8,
+          "draw": 0.0,
+          "away_win": 1.68
+        },
+        "line_from": 165.5,
+        "line_to": 165.5
+      }
+    ],
     "odds": {
-      "home_win": 1.75,
+      "home_win": 1.8,
       "draw": 0.0,
-      "away_win": 1.73
+      "away_win": 1.68
     },
     "gm_ts": 260148
   },
@@ -428,7 +555,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "창원LG 세이커스",
     "away_team": "서울삼성 썬더스",
     "odds_changes": [],
@@ -457,14 +584,45 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "BNK 썸",
     "away_team": "삼성생명 블루밍스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 11:44:35",
+        "from": {
+          "home_win": 1.44,
+          "draw": 0.0,
+          "away_win": 2.2
+        },
+        "to": {
+          "home_win": 1.48,
+          "draw": 0.0,
+          "away_win": 2.11
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      },
+      {
+        "at": "2026-12-14 17:21:18",
+        "from": {
+          "home_win": 1.48,
+          "draw": 0.0,
+          "away_win": 2.11
+        },
+        "to": {
+          "home_win": 1.52,
+          "draw": 0.0,
+          "away_win": 2.03
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "odds": {
-      "home_win": 1.44,
+      "home_win": 1.52,
       "draw": 0.0,
-      "away_win": 2.2
+      "away_win": 2.03
     },
     "gm_ts": 260148
   },
@@ -486,14 +644,45 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "BNK 썸",
     "away_team": "삼성생명 블루밍스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 11:44:35",
+        "from": {
+          "home_win": 2.11,
+          "draw": 2.35,
+          "away_win": 3.8
+        },
+        "to": {
+          "home_win": 2.17,
+          "draw": 2.35,
+          "away_win": 3.6
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      },
+      {
+        "at": "2026-12-14 17:21:18",
+        "from": {
+          "home_win": 2.17,
+          "draw": 2.35,
+          "away_win": 3.6
+        },
+        "to": {
+          "home_win": 2.24,
+          "draw": 2.3,
+          "away_win": 3.55
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "odds": {
-      "home_win": 2.11,
-      "draw": 2.35,
-      "away_win": 3.8
+      "home_win": 2.24,
+      "draw": 2.3,
+      "away_win": 3.55
     },
     "gm_ts": 260148
   },
@@ -505,7 +694,7 @@
     "game_type": "농구 핸디캡",
     "category": "핸디캡",
     "is_single": true,
-    "line": -3.5,
+    "line": -2.5,
     "win_txt": "승",
     "draw_txt": "-",
     "lose_txt": "패",
@@ -515,14 +704,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "BNK 썸",
     "away_team": "삼성생명 블루밍스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 11:44:35",
+        "from": {
+          "home_win": 1.79,
+          "draw": 0.0,
+          "away_win": 1.69
+        },
+        "to": {
+          "home_win": 1.74,
+          "draw": 0.0,
+          "away_win": 1.74
+        },
+        "line_from": -3.5,
+        "line_to": -2.5
+      }
+    ],
     "odds": {
-      "home_win": 1.79,
+      "home_win": 1.74,
       "draw": 0.0,
-      "away_win": 1.69
+      "away_win": 1.74
     },
     "gm_ts": 260148
   },
@@ -544,14 +749,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "BNK 썸",
     "away_team": "삼성생명 블루밍스",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 17:58:55",
+        "from": {
+          "home_win": 1.74,
+          "draw": 0.0,
+          "away_win": 1.74
+        },
+        "to": {
+          "home_win": 1.79,
+          "draw": 0.0,
+          "away_win": 1.69
+        },
+        "line_from": 134.5,
+        "line_to": 134.5
+      }
+    ],
     "odds": {
-      "home_win": 1.74,
+      "home_win": 1.79,
       "draw": 0.0,
-      "away_win": 1.74
+      "away_win": 1.69
     },
     "gm_ts": 260148
   },
@@ -573,7 +794,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "BNK 썸",
     "away_team": "삼성생명 블루밍스",
     "odds_changes": [],
@@ -602,7 +823,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "아탈란타BC",
     "away_team": "제노아",
     "odds_changes": [],
@@ -631,14 +852,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "아탈란타BC",
     "away_team": "제노아",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 16:55:10",
+        "from": {
+          "home_win": 2.95,
+          "draw": 3.4,
+          "away_win": 1.89
+        },
+        "to": {
+          "home_win": 3.0,
+          "draw": 3.3,
+          "away_win": 1.9
+        },
+        "line_from": -1.0,
+        "line_to": -1.0
+      }
+    ],
     "odds": {
-      "home_win": 2.95,
-      "draw": 3.4,
-      "away_win": 1.89
+      "home_win": 3.0,
+      "draw": 3.3,
+      "away_win": 1.9
     },
     "gm_ts": 260148
   },
@@ -660,14 +897,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "아탈란타BC",
     "away_team": "제노아",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 16:55:10",
+        "from": {
+          "home_win": 5.9,
+          "draw": 4.85,
+          "away_win": 1.27
+        },
+        "to": {
+          "home_win": 5.6,
+          "draw": 4.55,
+          "away_win": 1.31
+        },
+        "line_from": -2.0,
+        "line_to": -2.0
+      }
+    ],
     "odds": {
-      "home_win": 5.9,
-      "draw": 4.85,
-      "away_win": 1.27
+      "home_win": 5.6,
+      "draw": 4.55,
+      "away_win": 1.31
     },
     "gm_ts": 260148
   },
@@ -689,7 +942,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "아탈란타BC",
     "away_team": "제노아",
     "odds_changes": [],
@@ -718,7 +971,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "아탈란타BC",
     "away_team": "제노아",
     "odds_changes": [],
@@ -747,7 +1000,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "유벤투스",
     "away_team": "AC몬차",
     "odds_changes": [],
@@ -776,14 +1029,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "유벤투스",
     "away_team": "AC몬차",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 16:55:54",
+        "from": {
+          "home_win": 2.03,
+          "draw": 3.25,
+          "away_win": 2.75
+        },
+        "to": {
+          "home_win": 1.97,
+          "draw": 3.35,
+          "away_win": 2.8
+        },
+        "line_from": -1.0,
+        "line_to": -1.0
+      }
+    ],
     "odds": {
-      "home_win": 2.03,
-      "draw": 3.25,
-      "away_win": 2.75
+      "home_win": 1.97,
+      "draw": 3.35,
+      "away_win": 2.8
     },
     "gm_ts": 260148
   },
@@ -805,14 +1074,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "유벤투스",
     "away_team": "AC몬차",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 16:55:54",
+        "from": {
+          "home_win": 3.6,
+          "draw": 3.85,
+          "away_win": 1.6
+        },
+        "to": {
+          "home_win": 3.55,
+          "draw": 3.6,
+          "away_win": 1.66
+        },
+        "line_from": -2.0,
+        "line_to": -2.0
+      }
+    ],
     "odds": {
-      "home_win": 3.6,
-      "draw": 3.85,
-      "away_win": 1.6
+      "home_win": 3.55,
+      "draw": 3.6,
+      "away_win": 1.66
     },
     "gm_ts": 260148
   },
@@ -834,14 +1119,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "유벤투스",
     "away_team": "AC몬차",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 16:55:54",
+        "from": {
+          "home_win": 6.28,
+          "draw": 0.0,
+          "away_win": 1.01
+        },
+        "to": {
+          "home_win": 5.32,
+          "draw": 0.0,
+          "away_win": 1.04
+        },
+        "line_from": -3.5,
+        "line_to": -3.5
+      }
+    ],
     "odds": {
-      "home_win": 6.28,
+      "home_win": 5.32,
       "draw": 0.0,
-      "away_win": 1.01
+      "away_win": 1.04
     },
     "gm_ts": 260148
   },
@@ -863,7 +1164,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "유벤투스",
     "away_team": "AC몬차",
     "odds_changes": [],
@@ -892,7 +1193,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "유벤투스",
     "away_team": "AC몬차",
     "odds_changes": [],
@@ -921,7 +1222,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "헐 시티",
     "away_team": "토트넘 홋스퍼",
     "odds_changes": [],
@@ -950,14 +1251,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "헐 시티",
     "away_team": "토트넘 홋스퍼",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 13:47:42",
+        "from": {
+          "home_win": 1.92,
+          "draw": 3.25,
+          "away_win": 3.0
+        },
+        "to": {
+          "home_win": 1.86,
+          "draw": 3.25,
+          "away_win": 3.15
+        },
+        "line_from": 1.0,
+        "line_to": 1.0
+      }
+    ],
     "odds": {
-      "home_win": 1.92,
+      "home_win": 1.86,
       "draw": 3.25,
-      "away_win": 3.0
+      "away_win": 3.15
     },
     "gm_ts": 260148
   },
@@ -979,7 +1296,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "헐 시티",
     "away_team": "토트넘 홋스퍼",
     "odds_changes": [],
@@ -1008,7 +1325,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "헐 시티",
     "away_team": "토트넘 홋스퍼",
     "odds_changes": [],
@@ -1037,7 +1354,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "헐 시티",
     "away_team": "토트넘 홋스퍼",
     "odds_changes": [],
@@ -1066,13 +1383,29 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "RCD에스파뇰",
     "away_team": "RC셀타데비고",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 16:56:48",
+        "from": {
+          "home_win": 2.26,
+          "draw": 3.05,
+          "away_win": 2.55
+        },
+        "to": {
+          "home_win": 2.33,
+          "draw": 2.95,
+          "away_win": 2.55
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "odds": {
-      "home_win": 2.26,
-      "draw": 3.05,
+      "home_win": 2.33,
+      "draw": 2.95,
       "away_win": 2.55
     },
     "gm_ts": 260148
@@ -1095,14 +1428,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "RCD에스파뇰",
     "away_team": "RC셀타데비고",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 16:56:48",
+        "from": {
+          "home_win": 4.9,
+          "draw": 3.65,
+          "away_win": 1.46
+        },
+        "to": {
+          "home_win": 4.95,
+          "draw": 3.5,
+          "away_win": 1.48
+        },
+        "line_from": -1.0,
+        "line_to": -1.0
+      }
+    ],
     "odds": {
-      "home_win": 4.9,
-      "draw": 3.65,
-      "away_win": 1.46
+      "home_win": 4.95,
+      "draw": 3.5,
+      "away_win": 1.48
     },
     "gm_ts": 260148
   },
@@ -1124,14 +1473,30 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "RCD에스파뇰",
     "away_team": "RC셀타데비고",
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-14 16:56:48",
+        "from": {
+          "home_win": 12.5,
+          "draw": 6.7,
+          "away_win": 1.07
+        },
+        "to": {
+          "home_win": 10.5,
+          "draw": 6.3,
+          "away_win": 1.1
+        },
+        "line_from": -2.0,
+        "line_to": -2.0
+      }
+    ],
     "odds": {
-      "home_win": 12.5,
-      "draw": 6.7,
-      "away_win": 1.07
+      "home_win": 10.5,
+      "draw": 6.3,
+      "away_win": 1.1
     },
     "gm_ts": 260148
   },
@@ -1153,7 +1518,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "RCD에스파뇰",
     "away_team": "RC셀타데비고",
     "odds_changes": [],
@@ -1182,7 +1547,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "RCD에스파뇰",
     "away_team": "RC셀타데비고",
     "odds_changes": [],
@@ -1190,6 +1555,1314 @@
       "home_win": 1.81,
       "draw": 0.0,
       "away_win": 1.79
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9118",
+    "match_key": "샬럿호네:토론랩터",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "샬럿 호네츠",
+    "away_team": "토론토 랩터스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.97,
+      "draw": 0.0,
+      "away_win": 1.56
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9119",
+    "match_key": "샬럿호네:토론랩터",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": false,
+    "line": 2.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "샬럿 호네츠",
+    "away_team": "토론토 랩터스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.72,
+      "draw": 0.0,
+      "away_win": 1.76
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9120",
+    "match_key": "샬럿호네:토론랩터",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": false,
+    "line": 210.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "샬럿 호네츠",
+    "away_team": "토론토 랩터스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.76,
+      "draw": 0.0,
+      "away_win": 1.72
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9121",
+    "match_key": "샬럿호네:토론랩터",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "샬럿 호네츠",
+    "away_team": "토론토 랩터스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9122",
+    "match_key": "디트피스:브루네츠",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "디트로이트 피스톤스",
+    "away_team": "브루클린 네츠",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.13,
+      "draw": 0.0,
+      "away_win": 3.78
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9123",
+    "match_key": "디트피스:브루네츠",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": false,
+    "line": -8.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "디트로이트 피스톤스",
+    "away_team": "브루클린 네츠",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.7,
+      "draw": 0.0,
+      "away_win": 1.78
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9124",
+    "match_key": "디트피스:브루네츠",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": false,
+    "line": 213.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "디트로이트 피스톤스",
+    "away_team": "브루클린 네츠",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.75,
+      "draw": 0.0,
+      "away_win": 1.73
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9125",
+    "match_key": "디트피스:브루네츠",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "디트로이트 피스톤스",
+    "away_team": "브루클린 네츠",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9126",
+    "match_key": "올랜매직:필라76s",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "올랜도 매직",
+    "away_team": "필라델피아 76s",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 2.07,
+      "draw": 0.0,
+      "away_win": 1.5
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9127",
+    "match_key": "올랜매직:필라76s",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": false,
+    "line": 2.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "올랜도 매직",
+    "away_team": "필라델피아 76s",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.79,
+      "draw": 0.0,
+      "away_win": 1.69
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9128",
+    "match_key": "올랜매직:필라76s",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": false,
+    "line": 211.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "올랜도 매직",
+    "away_team": "필라델피아 76s",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.74,
+      "draw": 0.0,
+      "away_win": 1.74
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9129",
+    "match_key": "올랜매직:필라76s",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 09:00",
+    "close_time": 1797292800000,
+    "kickoff_ts": 1797292800000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "올랜도 매직",
+    "away_team": "필라델피아 76s",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9130",
+    "match_key": "보스셀틱:워싱위저",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 09:30",
+    "close_time": 1797294600000,
+    "kickoff_ts": 1797294600000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "보스턴 셀틱스",
+    "away_team": "워싱턴 위저즈",
+    "odds_changes": [
+      {
+        "at": "2026-12-14 15:24:13",
+        "from": {
+          "home_win": 1.04,
+          "draw": 0.0,
+          "away_win": 5.32
+        },
+        "to": {
+          "home_win": 1.08,
+          "draw": 0.0,
+          "away_win": 4.47
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
+    "odds": {
+      "home_win": 1.08,
+      "draw": 0.0,
+      "away_win": 4.47
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9131",
+    "match_key": "보스셀틱:워싱위저",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": false,
+    "line": -10.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 09:30",
+    "close_time": 1797294600000,
+    "kickoff_ts": 1797294600000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "보스턴 셀틱스",
+    "away_team": "워싱턴 위저즈",
+    "odds_changes": [
+      {
+        "at": "2026-12-14 15:24:13",
+        "from": {
+          "home_win": 1.72,
+          "draw": 0.0,
+          "away_win": 1.76
+        },
+        "to": {
+          "home_win": 1.76,
+          "draw": 0.0,
+          "away_win": 1.72
+        },
+        "line_from": -11.5,
+        "line_to": -10.5
+      }
+    ],
+    "odds": {
+      "home_win": 1.76,
+      "draw": 0.0,
+      "away_win": 1.72
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9132",
+    "match_key": "보스셀틱:워싱위저",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": false,
+    "line": 213.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 09:30",
+    "close_time": 1797294600000,
+    "kickoff_ts": 1797294600000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "보스턴 셀틱스",
+    "away_team": "워싱턴 위저즈",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.77,
+      "draw": 0.0,
+      "away_win": 1.71
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9133",
+    "match_key": "보스셀틱:워싱위저",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 09:30",
+    "close_time": 1797294600000,
+    "kickoff_ts": 1797294600000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "보스턴 셀틱스",
+    "away_team": "워싱턴 위저즈",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9134",
+    "match_key": "시카불스:마이히트",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "시카고 불스",
+    "away_team": "마이애미 히트",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 3.24,
+      "draw": 0.0,
+      "away_win": 1.19
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9135",
+    "match_key": "시카불스:마이히트",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": false,
+    "line": 7.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "시카고 불스",
+    "away_team": "마이애미 히트",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.76,
+      "draw": 0.0,
+      "away_win": 1.72
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9136",
+    "match_key": "시카불스:마이히트",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": false,
+    "line": 235.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "시카고 불스",
+    "away_team": "마이애미 히트",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.76,
+      "draw": 0.0,
+      "away_win": 1.72
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9137",
+    "match_key": "시카불스:마이히트",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "시카고 불스",
+    "away_team": "마이애미 히트",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9138",
+    "match_key": "댈러매버:밀워벅스",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "댈러스 매버릭스",
+    "away_team": "밀워키 벅스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.22,
+      "draw": 0.0,
+      "away_win": 3.03
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9139",
+    "match_key": "댈러매버:밀워벅스",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": false,
+    "line": -6.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "댈러스 매버릭스",
+    "away_team": "밀워키 벅스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.68,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9140",
+    "match_key": "댈러매버:밀워벅스",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": false,
+    "line": 230.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "댈러스 매버릭스",
+    "away_team": "밀워키 벅스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.75,
+      "draw": 0.0,
+      "away_win": 1.73
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9141",
+    "match_key": "댈러매버:밀워벅스",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "댈러스 매버릭스",
+    "away_team": "밀워키 벅스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9142",
+    "match_key": "멤피그리:골든워리",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "멤피스 그리즐리스",
+    "away_team": "골든스테이트 워리어스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.94,
+      "draw": 0.0,
+      "away_win": 1.58
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9143",
+    "match_key": "멤피그리:골든워리",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": false,
+    "line": 2.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "멤피스 그리즐리스",
+    "away_team": "골든스테이트 워리어스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.71,
+      "draw": 0.0,
+      "away_win": 1.77
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9144",
+    "match_key": "멤피그리:골든워리",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": false,
+    "line": 224.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "멤피스 그리즐리스",
+    "away_team": "골든스테이트 워리어스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.76,
+      "draw": 0.0,
+      "away_win": 1.72
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9145",
+    "match_key": "멤피그리:골든워리",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 10:00",
+    "close_time": 1797296400000,
+    "kickoff_ts": 1797296400000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "멤피스 그리즐리스",
+    "away_team": "골든스테이트 워리어스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9146",
+    "match_key": "휴스로케:뉴욕닉스",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 10:30",
+    "close_time": 1797298200000,
+    "kickoff_ts": 1797298200000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "휴스턴 로케츠",
+    "away_team": "뉴욕 닉스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.36,
+      "draw": 0.0,
+      "away_win": 2.41
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9147",
+    "match_key": "휴스로케:뉴욕닉스",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": false,
+    "line": -4.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 10:30",
+    "close_time": 1797298200000,
+    "kickoff_ts": 1797298200000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "휴스턴 로케츠",
+    "away_team": "뉴욕 닉스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.71,
+      "draw": 0.0,
+      "away_win": 1.77
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9148",
+    "match_key": "휴스로케:뉴욕닉스",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": false,
+    "line": 212.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 10:30",
+    "close_time": 1797298200000,
+    "kickoff_ts": 1797298200000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "휴스턴 로케츠",
+    "away_team": "뉴욕 닉스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.75,
+      "draw": 0.0,
+      "away_win": 1.73
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9149",
+    "match_key": "휴스로케:뉴욕닉스",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 10:30",
+    "close_time": 1797298200000,
+    "kickoff_ts": 1797298200000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "휴스턴 로케츠",
+    "away_team": "뉴욕 닉스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9150",
+    "match_key": "피닉선즈:애틀호크",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 11:00",
+    "close_time": 1797300000000,
+    "kickoff_ts": 1797300000000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "피닉스 선즈",
+    "away_team": "애틀랜타 호크스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.5,
+      "draw": 0.0,
+      "away_win": 2.07
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9151",
+    "match_key": "피닉선즈:애틀호크",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": false,
+    "line": -2.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 11:00",
+    "close_time": 1797300000000,
+    "kickoff_ts": 1797300000000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "피닉스 선즈",
+    "away_team": "애틀랜타 호크스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.69,
+      "draw": 0.0,
+      "away_win": 1.79
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9152",
+    "match_key": "피닉선즈:애틀호크",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": false,
+    "line": 223.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 11:00",
+    "close_time": 1797300000000,
+    "kickoff_ts": 1797300000000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "피닉스 선즈",
+    "away_team": "애틀랜타 호크스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.74,
+      "draw": 0.0,
+      "away_win": 1.74
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9153",
+    "match_key": "피닉선즈:애틀호크",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": false,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 11:00",
+    "close_time": 1797300000000,
+    "kickoff_ts": 1797300000000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "피닉스 선즈",
+    "away_team": "애틀랜타 호크스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9154",
+    "match_key": "유타재즈:미네울브",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": true,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 11:00",
+    "close_time": 1797300000000,
+    "kickoff_ts": 1797300000000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "유타 재즈",
+    "away_team": "미네소타 팀버울브스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 2.72,
+      "draw": 0.0,
+      "away_win": 1.28
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9155",
+    "match_key": "유타재즈:미네울브",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": true,
+    "line": 5.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 11:00",
+    "close_time": 1797300000000,
+    "kickoff_ts": 1797300000000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "유타 재즈",
+    "away_team": "미네소타 팀버울브스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.78,
+      "draw": 0.0,
+      "away_win": 1.7
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9156",
+    "match_key": "유타재즈:미네울브",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": true,
+    "line": 223.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 11:00",
+    "close_time": 1797300000000,
+    "kickoff_ts": 1797300000000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "유타 재즈",
+    "away_team": "미네소타 팀버울브스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.76,
+      "draw": 0.0,
+      "away_win": 1.72
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9157",
+    "match_key": "유타재즈:미네울브",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": true,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 11:00",
+    "close_time": 1797300000000,
+    "kickoff_ts": 1797300000000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "유타 재즈",
+    "away_team": "미네소타 팀버울브스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9158",
+    "match_key": "LA레이커:뉴올펠리",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 승패",
+    "category": "일반 승무패",
+    "is_single": true,
+    "line": 0.0,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 12:00",
+    "close_time": 1797303600000,
+    "kickoff_ts": 1797303600000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "LA 레이커스",
+    "away_team": "뉴올리언스 펠리컨스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.22,
+      "draw": 0.0,
+      "away_win": 3.03
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9159",
+    "match_key": "LA레이커:뉴올펠리",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 핸디캡",
+    "category": "핸디캡",
+    "is_single": true,
+    "line": -6.5,
+    "win_txt": "승",
+    "draw_txt": "-",
+    "lose_txt": "패",
+    "match_time": "26.12.15 (화) 12:00",
+    "close_time": 1797303600000,
+    "kickoff_ts": 1797303600000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "LA 레이커스",
+    "away_team": "뉴올리언스 펠리컨스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.69,
+      "draw": 0.0,
+      "away_win": 1.79
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9160",
+    "match_key": "LA레이커:뉴올펠리",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 언더오버",
+    "category": "언더오버",
+    "is_single": true,
+    "line": 229.5,
+    "win_txt": "언더",
+    "draw_txt": "-",
+    "lose_txt": "오버",
+    "match_time": "26.12.15 (화) 12:00",
+    "close_time": 1797303600000,
+    "kickoff_ts": 1797303600000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "LA 레이커스",
+    "away_team": "뉴올리언스 펠리컨스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.75,
+      "draw": 0.0,
+      "away_win": 1.73
+    },
+    "gm_ts": 260148
+  },
+  {
+    "match_seq": "9161",
+    "match_key": "LA레이커:뉴올펠리",
+    "sport": "BK",
+    "league": "NBA",
+    "game_type": "농구 SUM",
+    "category": "홀짝",
+    "is_single": true,
+    "line": 0.0,
+    "win_txt": "홀",
+    "draw_txt": "-",
+    "lose_txt": "짝",
+    "match_time": "26.12.15 (화) 12:00",
+    "close_time": 1797303600000,
+    "kickoff_ts": 1797303600000,
+    "buy_reject": "0",
+    "game_reject": "0",
+    "proto_status": "2",
+    "match_state": "0",
+    "home_team": "LA 레이커스",
+    "away_team": "뉴올리언스 펠리컨스",
+    "odds_changes": [],
+    "odds": {
+      "home_win": 1.8,
+      "draw": 0.0,
+      "away_win": 1.8
     },
     "gm_ts": 260148
   },
@@ -1211,7 +2884,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "애들레이드 유나이티드",
     "away_team": "브리즈번 로어",
     "odds_changes": [],
@@ -1240,7 +2913,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "애들레이드 유나이티드",
     "away_team": "브리즈번 로어",
     "odds_changes": [],
@@ -1269,7 +2942,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "애들레이드 유나이티드",
     "away_team": "브리즈번 로어",
     "odds_changes": [],
@@ -1298,7 +2971,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "애들레이드 유나이티드",
     "away_team": "브리즈번 로어",
     "odds_changes": [],
@@ -1327,7 +3000,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "맨체스터 시티",
     "away_team": "브래드퍼드 시티",
     "odds_changes": [],
@@ -1356,7 +3029,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "맨체스터 시티",
     "away_team": "브래드퍼드 시티",
     "odds_changes": [],
@@ -1385,7 +3058,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "맨체스터 시티",
     "away_team": "브래드퍼드 시티",
     "odds_changes": [],
@@ -1414,7 +3087,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "맨체스터 시티",
     "away_team": "브래드퍼드 시티",
     "odds_changes": [],
@@ -1443,7 +3116,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "맨체스터 시티",
     "away_team": "브래드퍼드 시티",
     "odds_changes": [],
@@ -1472,7 +3145,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "맨체스터 시티",
     "away_team": "브래드퍼드 시티",
     "odds_changes": [],
@@ -1501,7 +3174,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "가시마 앤틀러스",
     "away_team": "FC마치다 젤비아",
     "odds_changes": [],
@@ -1530,7 +3203,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "가시마 앤틀러스",
     "away_team": "FC마치다 젤비아",
     "odds_changes": [],
@@ -1559,7 +3232,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "가시마 앤틀러스",
     "away_team": "FC마치다 젤비아",
     "odds_changes": [],
@@ -1588,7 +3261,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "가시마 앤틀러스",
     "away_team": "FC마치다 젤비아",
     "odds_changes": [],
@@ -1617,7 +3290,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "감바 오사카",
     "away_team": "가시와 레이솔",
     "odds_changes": [],
@@ -1646,7 +3319,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "감바 오사카",
     "away_team": "가시와 레이솔",
     "odds_changes": [],
@@ -1675,7 +3348,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "감바 오사카",
     "away_team": "가시와 레이솔",
     "odds_changes": [],
@@ -1704,7 +3377,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "감바 오사카",
     "away_team": "가시와 레이솔",
     "odds_changes": [],
