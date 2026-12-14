@@ -1,4 +1,561 @@
 {
   "gm_ts": "260148",
-  "bets": []
+  "bets": [
+    {
+      "strategy": "C_finder_top",
+      "legs": [
+        {
+          "seq": "9183",
+          "key": "home_win",
+          "odds": 1.04,
+          "match_time": "26.12.16 (수) 05:00",
+          "home_team": "맨체스터 시티",
+          "away_team": "브래드퍼드 시티",
+          "league": "잉글랜드 리그컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 시티 승"
+        },
+        {
+          "seq": "9102",
+          "key": "home_win",
+          "odds": 1.32,
+          "match_time": "26.12.15 (화) 04:45",
+          "home_team": "유벤투스",
+          "away_team": "AC몬차",
+          "league": "이탈리아 세리에A",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        }
+      ],
+      "ev_ai": -0.1498,
+      "combined_odds": 1.4,
+      "stake": 1000,
+      "bet_id": "C_finder_top:9183h+9102h",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "9183",
+          "key": "home_win",
+          "odds": 1.04,
+          "match_time": "26.12.16 (수) 05:00",
+          "home_team": "맨체스터 시티",
+          "away_team": "브래드퍼드 시티",
+          "league": "잉글랜드 리그컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 시티 승"
+        },
+        {
+          "seq": "9102",
+          "key": "home_win",
+          "odds": 1.32,
+          "match_time": "26.12.15 (화) 04:45",
+          "home_team": "유벤투스",
+          "away_team": "AC몬차",
+          "league": "이탈리아 세리에A",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        },
+        {
+          "seq": "9197",
+          "key": "home_win",
+          "odds": 2.27,
+          "match_time": "26.12.16 (수) 19:00",
+          "home_team": "가시마 앤틀러스",
+          "away_team": "FC마치다 젤비아",
+          "league": "일본 J1리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "가시마 앤틀러스 승"
+        }
+      ],
+      "combined_odds": 3.2,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:9183h+9102h+9197h",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "9183",
+          "key": "home_win",
+          "odds": 1.04,
+          "match_time": "26.12.16 (수) 05:00",
+          "home_team": "맨체스터 시티",
+          "away_team": "브래드퍼드 시티",
+          "league": "잉글랜드 리그컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 시티 승"
+        },
+        {
+          "seq": "9102",
+          "key": "home_win",
+          "odds": 1.32,
+          "match_time": "26.12.15 (화) 04:45",
+          "home_team": "유벤투스",
+          "away_team": "AC몬차",
+          "league": "이탈리아 세리에A",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        },
+        {
+          "seq": "9197",
+          "key": "draw",
+          "odds": 3.1,
+          "match_time": "26.12.16 (수) 19:00",
+          "home_team": "가시마 앤틀러스",
+          "away_team": "FC마치다 젤비아",
+          "league": "일본 J1리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "무승부"
+        }
+      ],
+      "combined_odds": 4.3,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:9183h+9102h+9197d",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "9183",
+          "key": "home_win",
+          "odds": 1.04,
+          "match_time": "26.12.16 (수) 05:00",
+          "home_team": "맨체스터 시티",
+          "away_team": "브래드퍼드 시티",
+          "league": "잉글랜드 리그컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 시티 승"
+        },
+        {
+          "seq": "9102",
+          "key": "home_win",
+          "odds": 1.32,
+          "match_time": "26.12.15 (화) 04:45",
+          "home_team": "유벤투스",
+          "away_team": "AC몬차",
+          "league": "이탈리아 세리에A",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        },
+        {
+          "seq": "9197",
+          "key": "away_win",
+          "odds": 2.5,
+          "match_time": "26.12.16 (수) 19:00",
+          "home_team": "가시마 앤틀러스",
+          "away_team": "FC마치다 젤비아",
+          "league": "일본 J1리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "FC마치다 젤비아 승"
+        }
+      ],
+      "combined_odds": 3.5,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:9183h+9102h+9197a",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9097",
+          "key": "home_win",
+          "odds": 1.68,
+          "match_time": "26.12.15 (화) 02:30",
+          "home_team": "아탈란타BC",
+          "away_team": "제노아",
+          "league": "이탈리아 세리에A",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "아탈란타BC 승"
+        }
+      ],
+      "combined_odds": 1.68,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9097h",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9102",
+          "key": "home_win",
+          "odds": 1.32,
+          "match_time": "26.12.15 (화) 04:45",
+          "home_team": "유벤투스",
+          "away_team": "AC몬차",
+          "league": "이탈리아 세리에A",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        }
+      ],
+      "combined_odds": 1.32,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9102h",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9108",
+          "key": "away_win",
+          "odds": 1.65,
+          "match_time": "26.12.15 (화) 05:00",
+          "home_team": "헐 시티",
+          "away_team": "토트넘 홋스퍼",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "토트넘 홋스퍼 승"
+        }
+      ],
+      "combined_odds": 1.65,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9108a",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9113",
+          "key": "home_win",
+          "odds": 2.26,
+          "match_time": "26.12.15 (화) 05:00",
+          "home_team": "RCD에스파뇰",
+          "away_team": "RC셀타데비고",
+          "league": "스페인 라리가",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "RCD에스파뇰 승"
+        }
+      ],
+      "combined_odds": 2.26,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9113h",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9162",
+          "key": "home_win",
+          "odds": 2.0,
+          "match_time": "26.12.15 (화) 17:30",
+          "home_team": "애들레이드 유나이티드",
+          "away_team": "브리즈번 로어",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "애들레이드 유나이티드 승"
+        }
+      ],
+      "combined_odds": 2.0,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9162h",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9183",
+          "key": "home_win",
+          "odds": 1.04,
+          "match_time": "26.12.16 (수) 05:00",
+          "home_team": "맨체스터 시티",
+          "away_team": "브래드퍼드 시티",
+          "league": "잉글랜드 리그컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 시티 승"
+        }
+      ],
+      "combined_odds": 1.04,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9183h",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9197",
+          "key": "home_win",
+          "odds": 2.27,
+          "match_time": "26.12.16 (수) 19:00",
+          "home_team": "가시마 앤틀러스",
+          "away_team": "FC마치다 젤비아",
+          "league": "일본 J1리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "가시마 앤틀러스 승"
+        }
+      ],
+      "combined_odds": 2.27,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9197h",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9201",
+          "key": "away_win",
+          "odds": 1.74,
+          "match_time": "26.12.16 (수) 19:00",
+          "home_team": "감바 오사카",
+          "away_team": "가시와 레이솔",
+          "league": "일본 J1리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "가시와 레이솔 승"
+        }
+      ],
+      "combined_odds": 1.74,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9201a",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "I_least_loss",
+      "legs": [
+        {
+          "seq": "9102",
+          "key": "home_win",
+          "odds": 1.32,
+          "match_time": "26.12.15 (화) 04:45",
+          "home_team": "유벤투스",
+          "away_team": "AC몬차",
+          "league": "이탈리아 세리에A",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        }
+      ],
+      "rule_version": "v1",
+      "combined_odds": 1.32,
+      "stake": 1000,
+      "bet_id": "I_least_loss:9102h",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "9183",
+          "key": "home_win",
+          "odds": 1.04,
+          "match_time": "26.12.16 (수) 05:00",
+          "home_team": "맨체스터 시티",
+          "away_team": "브래드퍼드 시티",
+          "league": "잉글랜드 리그컵"
+        },
+        {
+          "seq": "9102",
+          "key": "home_win",
+          "odds": 1.32,
+          "match_time": "26.12.15 (화) 04:45",
+          "home_team": "유벤투스",
+          "away_team": "AC몬차",
+          "league": "이탈리아 세리에A"
+        }
+      ],
+      "combined_odds": 1.4,
+      "stake": 1800,
+      "ev_ai": -0.1498,
+      "p_ai": 0.6073,
+      "edge": 0.0613,
+      "stake_mult": 1.34,
+      "wallet_before": 273970,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:9183h+9102h",
+      "ai_note": "주력 · 이번 달 밑천 70,000원 · 잔고 273,970원 중 1,800원 · 경기당 AI 우위 +6.1% → 판돈 ×1.3 · AI 기대수익 -15.0% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "260148",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "9113",
+          "key": "draw",
+          "odds": 3.05,
+          "match_time": "26.12.15 (화) 05:00",
+          "home_team": "RCD에스파뇰",
+          "away_team": "RC셀타데비고",
+          "league": "스페인 라리가"
+        },
+        {
+          "seq": "9197",
+          "key": "home_win",
+          "odds": 2.27,
+          "match_time": "26.12.16 (수) 19:00",
+          "home_team": "가시마 앤틀러스",
+          "away_team": "FC마치다 젤비아",
+          "league": "일본 J1리그"
+        }
+      ],
+      "combined_odds": 7.0,
+      "stake": 1000,
+      "ev_ai": -0.1304,
+      "p_ai": 0.1242,
+      "edge": 0.0784,
+      "stake_mult": 1.85,
+      "wallet_before": 273970,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:9113d+9197h",
+      "ai_note": "복권 · 이번 달 밑천 70,000원 · 잔고 273,970원 중 1,000원 · 경기당 AI 우위 +7.8% → 판돈 ×1.9 · AI 기대수익 -13.0% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "260148",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "9183",
+          "key": "home_win",
+          "odds": 1.04,
+          "match_time": "26.12.16 (수) 05:00",
+          "home_team": "맨체스터 시티",
+          "away_team": "브래드퍼드 시티",
+          "league": "잉글랜드 리그컵"
+        },
+        {
+          "seq": "9102",
+          "key": "home_win",
+          "odds": 1.32,
+          "match_time": "26.12.15 (화) 04:45",
+          "home_team": "유벤투스",
+          "away_team": "AC몬차",
+          "league": "이탈리아 세리에A"
+        }
+      ],
+      "combined_odds": 1.4,
+      "stake": 1800,
+      "ev_ai": -0.1498,
+      "p_ai": 0.6073,
+      "edge": 0.0613,
+      "stake_mult": 1.34,
+      "wallet_before": 276320,
+      "mode": "normal",
+      "bet_id": "G_instinct:9183h+9102h",
+      "ai_note": "본능: 지난 회차를 져서 고배당 복권 · 주력 · 이번 달 밑천 70,000원 · 잔고 276,320원 중 1,800원 · 경기당 AI 우위 +6.1% → 판돈 ×1.3 · AI 기대수익 -15.0% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.0,
+      "instinct": "chase",
+      "gm_ts": "260148",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "9113",
+          "key": "draw",
+          "odds": 3.05,
+          "match_time": "26.12.15 (화) 05:00",
+          "home_team": "RCD에스파뇰",
+          "away_team": "RC셀타데비고",
+          "league": "스페인 라리가"
+        },
+        {
+          "seq": "9197",
+          "key": "home_win",
+          "odds": 2.27,
+          "match_time": "26.12.16 (수) 19:00",
+          "home_team": "가시마 앤틀러스",
+          "away_team": "FC마치다 젤비아",
+          "league": "일본 J1리그"
+        },
+        {
+          "seq": "9097",
+          "key": "draw",
+          "odds": 3.55,
+          "match_time": "26.12.15 (화) 02:30",
+          "home_team": "아탈란타BC",
+          "away_team": "제노아",
+          "league": "이탈리아 세리에A"
+        }
+      ],
+      "combined_odds": 24.6,
+      "stake": 800,
+      "ev_ai": -0.221,
+      "p_ai": 0.0317,
+      "edge": 0.0695,
+      "stake_mult": 1.59,
+      "wallet_before": 276320,
+      "mode": "normal",
+      "bet_id": "G_instinct:9113d+9197h+9097d",
+      "ai_note": "본능: 지난 회차를 져서 고배당 복권 · 복권 · 이번 달 밑천 70,000원 · 잔고 276,320원 중 800원 · 경기당 AI 우위 +7.0% → 판돈 ×1.6 · AI 기대수익 -22.1% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.0,
+      "instinct": "chase",
+      "gm_ts": "260148",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    },
+    {
+      "strategy": "J_gemini",
+      "legs": [
+        {
+          "seq": "9102",
+          "key": "home_win",
+          "odds": 1.32,
+          "match_time": "26.12.15 (화) 04:45",
+          "home_team": "유벤투스",
+          "away_team": "AC몬차",
+          "league": "이탈리아 세리에A",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "유벤투스 승"
+        }
+      ],
+      "combined_odds": 1.32,
+      "stake": 3000,
+      "rule_version": "j2",
+      "note": "j2: 유벤투스 홈승 (배당 1.32, Gemini확률 79.6%, Edge +10.9%p)",
+      "bet_id": "J_gemini:9102h:0",
+      "gm_ts": "260148",
+      "created_at": "2026-12-14T00:41:03+00:00"
+    }
+  ],
+  "f_plan": {
+    "games": 5,
+    "candidates": 130,
+    "bets": 0,
+    "bankroll": 100000,
+    "staked": 0,
+    "at": "2026-12-14T00:41:03+00:00"
+  }
 }
