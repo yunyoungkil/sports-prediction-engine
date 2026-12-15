@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T12:43:20+00:00",
-  "graded_matches": 4599,
+  "updated_at": "2026-12-15T13:01:13+00:00",
+  "graded_matches": 4601,
   "rounds": [
     260126,
     260127,
@@ -45,7 +45,7 @@
   "gem_roi_ci_low": -100.0,
   "gem_roi_ci_high": -100.0,
   "prob_sources": {
-    "betman_markets": 3357,
+    "betman_markets": 3359,
     "betman_corrector": 1242
   },
   "by_game_type": {
@@ -76,15 +76,15 @@
       ]
     },
     "농구 언더오버": {
-      "n": 447,
+      "n": 449,
       "ll_diff": -0.001,
       "ll_diff_ci": [
         -0.0026,
-        0.0007
+        0.0008
       ],
-      "fixtures": 446,
+      "fixtures": 448,
       "ll_diff_ci_fixture": [
-        -0.0028,
+        -0.0026,
         0.0008
       ]
     },
@@ -141,7 +141,7 @@
       ]
     }
   },
-  "fixtures": 1721,
+  "fixtures": 1723,
   "by_model_version": [
     {
       "source": "betman_corrector",
@@ -530,21 +530,21 @@
         260147,
         260148
       ],
-      "n": 414,
+      "n": 416,
       "ll_diff": -0.0013,
       "ll_diff_ci": [
-        -0.0068,
+        -0.007,
         0.0057
       ],
-      "fixtures": 199,
+      "fixtures": 201,
       "ll_diff_ci_fixture": [
-        -0.0072,
-        0.0049
+        -0.0071,
+        0.005
       ]
     }
   ],
   "calibration_metrics": {
-    "n": 4599,
+    "n": 4601,
     "brier_ai": 0.5284,
     "brier_market": 0.5284,
     "brier_diff": -0.0,
@@ -581,16 +581,16 @@
       "ece_market": 3.14
     },
     "농구 언더오버": {
-      "n": 447,
+      "n": 449,
       "brier_ai": 0.4992,
       "brier_market": 0.5002,
       "brier_diff": -0.001,
       "brier_diff_ci": [
-        -0.0028,
+        -0.0026,
         0.0008
       ],
       "ece_ai": 2.1,
-      "ece_market": 2.06
+      "ece_market": 1.92
     },
     "축구 소수핸디캡": {
       "n": 125,
@@ -729,13 +729,13 @@
       },
       {
         "range": "40~50%",
-        "n": 2412,
+        "n": 2414,
         "said_pct": 45.9,
         "happened_pct": 46.4
       },
       {
         "range": "50~60%",
-        "n": 2353,
+        "n": 2355,
         "said_pct": 54.0,
         "happened_pct": 53.2
       },
@@ -791,13 +791,13 @@
       },
       {
         "range": "40~50%",
-        "n": 2368,
+        "n": 2369,
         "said_pct": 45.7,
         "happened_pct": 46.7
       },
       {
         "range": "50~60%",
-        "n": 2686,
+        "n": 2689,
         "said_pct": 53.5,
         "happened_pct": 53.4
       },
@@ -1575,7 +1575,7 @@
     },
     {
       "date": "2026-12-15",
-      "graded_matches": 4599,
+      "graded_matches": 4601,
       "model_ll": 0.829,
       "market_ll": 0.8289,
       "ll_diff": 0.0001,
