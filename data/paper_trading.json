@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:01:10+00:00",
+  "updated_at": "2026-12-16T23:01:18+00:00",
   "stake_unit": 1000,
   "strategies": {
     "A_gem_single": {
@@ -276,15 +276,15 @@
     },
     "E_market_fav": {
       "label": "E. 배당 1순위 단일 (기준선)",
-      "bets": 807,
-      "hits": 440,
-      "pending": 7,
-      "staked": 807000,
-      "returned": 718700,
-      "profit": -88300,
-      "roi_pct": -10.94,
-      "roi_ci_low": -18.1,
-      "roi_ci_high": -3.9,
+      "bets": 811,
+      "hits": 443,
+      "pending": 3,
+      "staked": 811000,
+      "returned": 723460,
+      "profit": -87540,
+      "roi_pct": -10.79,
+      "roi_ci_low": -18.07,
+      "roi_ci_high": -3.85,
       "cum_profit": [
         550,
         770,
@@ -1092,7 +1092,11 @@
         -87600,
         -88600,
         -87300,
-        -88300
+        -88300,
+        -88250,
+        -87310,
+        -88310,
+        -87540
       ],
       "cum_staked": [
         1000,
@@ -1901,7 +1905,11 @@
         804000,
         805000,
         806000,
-        807000
+        807000,
+        808000,
+        809000,
+        810000,
+        811000
       ],
       "verdict": "수익 미입증"
     },
@@ -2577,9 +2585,9 @@
       "odds": 1.58,
       "stake": 1000,
       "kickoff": "2026-12-16T20:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260149",
@@ -2588,9 +2596,9 @@
       "odds": 1.77,
       "stake": 1000,
       "kickoff": "2026-12-16T20:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1770,
+      "profit": 770
     },
     {
       "gm_ts": "260149",
@@ -2599,9 +2607,9 @@
       "odds": 1.94,
       "stake": 1000,
       "kickoff": "2026-12-16T19:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1940,
+      "profit": 940
     },
     {
       "gm_ts": "260149",
@@ -2610,9 +2618,9 @@
       "odds": 1.05,
       "stake": 1000,
       "kickoff": "2026-12-16T16:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1050,
+      "profit": 50
     },
     {
       "gm_ts": "260149",
