@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10T00:54:25+00:00",
+  "updated_at": "2026-12-16T00:39:35+00:00",
   "rows": [
     {
       "segment": "축구 소수핸디캡|2",
-      "n_total": 3265,
+      "n_total": 3278,
       "n_test": 402,
-      "margin_pct": 14.45,
+      "margin_pct": 14.46,
       "gate": true,
       "ll_diff": -0.00252,
       "ll_diff_ci": [
@@ -20,9 +20,9 @@
     },
     {
       "segment": "축구 승무패|3",
-      "n_total": 24193,
+      "n_total": 24329,
       "n_test": 4306,
-      "margin_pct": 15.44,
+      "margin_pct": 15.45,
       "gate": true,
       "ll_diff": -0.0023,
       "ll_diff_ci": [
@@ -41,9 +41,9 @@
     },
     {
       "segment": "축구 핸디캡|3",
-      "n_total": 28025,
+      "n_total": 28115,
       "n_test": 5672,
-      "margin_pct": 15.5,
+      "margin_pct": 15.51,
       "gate": true,
       "ll_diff": -0.00177,
       "ll_diff_ci": [
@@ -58,9 +58,9 @@
     },
     {
       "segment": "배구 승패|2",
-      "n_total": 2155,
+      "n_total": 2161,
       "n_test": 419,
-      "margin_pct": 14.17,
+      "margin_pct": 14.18,
       "gate": false,
       "ll_diff": -0.0011,
       "ll_diff_ci": [
@@ -75,10 +75,10 @@
     },
     {
       "segment": "농구 SUM|2",
-      "n_total": 4209,
+      "n_total": 4257,
       "n_test": 1204,
-      "margin_pct": 13.42,
-      "gate": false,
+      "margin_pct": 13.36,
+      "gate": true,
       "ll_diff": -0.00022,
       "ll_diff_ci": [
         -0.00112,
@@ -109,7 +109,7 @@
     },
     {
       "segment": "농구 승패|2",
-      "n_total": 7362,
+      "n_total": 7406,
       "n_test": 1251,
       "margin_pct": 14.81,
       "gate": false,
@@ -126,9 +126,9 @@
     },
     {
       "segment": "배구 세트핸디캡|2",
-      "n_total": 2392,
+      "n_total": 2398,
       "n_test": 464,
-      "margin_pct": 14.14,
+      "margin_pct": 14.15,
       "gate": false,
       "ll_diff": -5e-05,
       "ll_diff_ci": [
@@ -143,7 +143,7 @@
     },
     {
       "segment": "농구 언더오버|2",
-      "n_total": 7665,
+      "n_total": 7719,
       "n_test": 1356,
       "margin_pct": 14.78,
       "gate": true,
@@ -160,7 +160,7 @@
     },
     {
       "segment": "배구 언더오버|2",
-      "n_total": 2366,
+      "n_total": 2372,
       "n_test": 465,
       "margin_pct": 14.18,
       "gate": false,
@@ -194,7 +194,7 @@
     },
     {
       "segment": "축구 언더오버|2",
-      "n_total": 23954,
+      "n_total": 24011,
       "n_test": 4295,
       "margin_pct": 14.41,
       "gate": true,
@@ -245,9 +245,9 @@
     },
     {
       "segment": "축구 SUM|2",
-      "n_total": 11748,
+      "n_total": 11805,
       "n_test": 3880,
-      "margin_pct": 12.83,
+      "margin_pct": 12.82,
       "gate": false,
       "ll_diff": 0.0,
       "ll_diff_ci": [
@@ -262,9 +262,9 @@
     },
     {
       "segment": "농구 핸디캡|2",
-      "n_total": 7660,
+      "n_total": 7713,
       "n_test": 1358,
-      "margin_pct": 14.79,
+      "margin_pct": 14.8,
       "gate": false,
       "ll_diff": 0.00021,
       "ll_diff_ci": [
@@ -296,9 +296,9 @@
     },
     {
       "segment": "농구 승5패|3",
-      "n_total": 1304,
+      "n_total": 1309,
       "n_test": 217,
-      "margin_pct": 15.92,
+      "margin_pct": 15.93,
       "gate": false,
       "ll_diff": null,
       "ll_diff_ci": null,
@@ -310,9 +310,9 @@
     },
     {
       "segment": "배구 SUM|2",
-      "n_total": 1198,
+      "n_total": 1204,
       "n_test": 461,
-      "margin_pct": 13.11,
+      "margin_pct": 13.09,
       "gate": false,
       "ll_diff": null,
       "ll_diff_ci": null,
@@ -427,99 +427,99 @@
     "축구 승무패": [
       {
         "range": "1.15 이하",
-        "n": 720,
+        "n": 728,
         "hit_pct": 87.2,
         "return_pct": 94.6,
         "return_ci": [
           91.9,
-          97.3
+          97.4
         ]
       },
       {
         "range": "1.15~1.30",
-        "n": 1212,
-        "hit_pct": 76.7,
-        "return_pct": 94.6,
+        "n": 1219,
+        "hit_pct": 76.6,
+        "return_pct": 94.5,
         "return_ci": [
           91.4,
-          97.7
+          97.6
         ]
       },
       {
         "range": "1.30~1.50",
-        "n": 2254,
-        "hit_pct": 64.4,
-        "return_pct": 90.6,
+        "n": 2280,
+        "hit_pct": 64.5,
+        "return_pct": 90.7,
         "return_ci": [
-          87.8,
-          93.5
+          88.2,
+          93.3
         ]
       },
       {
         "range": "1.50~1.80",
-        "n": 3922,
+        "n": 3961,
         "hit_pct": 52.4,
-        "return_pct": 86.5,
+        "return_pct": 86.4,
         "return_ci": [
-          83.9,
-          89.2
-        ]
-      },
-      {
-        "range": "1.80~2.20",
-        "n": 5198,
-        "hit_pct": 44.4,
-        "return_pct": 88.5,
-        "return_ci": [
-          85.8,
-          91.3
-        ]
-      },
-      {
-        "range": "2.20~3.00",
-        "n": 10385,
-        "hit_pct": 33.0,
-        "return_pct": 86.7,
-        "return_ci": [
-          84.2,
+          83.8,
           89.0
         ]
       },
       {
+        "range": "1.80~2.20",
+        "n": 5241,
+        "hit_pct": 44.2,
+        "return_pct": 88.2,
+        "return_ci": [
+          85.6,
+          91.0
+        ]
+      },
+      {
+        "range": "2.20~3.00",
+        "n": 10463,
+        "hit_pct": 33.0,
+        "return_pct": 86.9,
+        "return_ci": [
+          84.5,
+          89.3
+        ]
+      },
+      {
         "range": "3.00~5.00",
-        "n": 19072,
+        "n": 19244,
         "hit_pct": 23.7,
         "return_pct": 85.0,
         "return_ci": [
-          82.8,
-          87.1
+          82.9,
+          87.2
         ]
       },
       {
         "range": "5.0 이상",
-        "n": 4418,
+        "n": 4453,
         "hit_pct": 9.3,
         "return_pct": 60.3,
         "return_ci": [
-          54.5,
-          66.4
+          54.7,
+          66.7
         ]
       }
     ],
     "그 밖의 모든 유형": [
       {
         "range": "1.15 이하",
-        "n": 3711,
-        "hit_pct": 84.7,
-        "return_pct": 91.1,
+        "n": 3734,
+        "hit_pct": 84.5,
+        "return_pct": 90.9,
         "return_ci": [
-          89.8,
-          92.3
+          89.7,
+          92.2
         ]
       },
       {
         "range": "1.15~1.30",
-        "n": 7890,
+        "n": 7916,
         "hit_pct": 72.3,
         "return_pct": 89.4,
         "return_ci": [
@@ -529,7 +529,7 @@
       },
       {
         "range": "1.30~1.50",
-        "n": 18466,
+        "n": 18515,
         "hit_pct": 62.8,
         "return_pct": 89.6,
         "return_ci": [
@@ -539,17 +539,17 @@
       },
       {
         "range": "1.50~1.80",
-        "n": 108604,
+        "n": 109117,
         "hit_pct": 51.7,
         "return_pct": 87.9,
         "return_ci": [
-          87.3,
+          87.4,
           88.4
         ]
       },
       {
         "range": "1.80~2.20",
-        "n": 51231,
+        "n": 51365,
         "hit_pct": 44.5,
         "return_pct": 87.5,
         "return_ci": [
@@ -559,32 +559,32 @@
       },
       {
         "range": "2.20~3.00",
-        "n": 33146,
+        "n": 33209,
         "hit_pct": 33.5,
         "return_pct": 85.2,
         "return_ci": [
-          84.0,
+          83.9,
           86.5
         ]
       },
       {
         "range": "3.00~5.00",
-        "n": 45470,
+        "n": 45618,
         "hit_pct": 23.4,
-        "return_pct": 84.1,
+        "return_pct": 84.2,
         "return_ci": [
-          82.7,
-          85.6
+          82.8,
+          85.5
         ]
       },
       {
         "range": "5.0 이상",
-        "n": 7258,
+        "n": 7287,
         "hit_pct": 11.7,
-        "return_pct": 72.7,
+        "return_pct": 72.8,
         "return_ci": [
-          67.8,
-          77.7
+          68.0,
+          77.4
         ]
       }
     ]

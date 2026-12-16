@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:04:43+00:00",
+  "updated_at": "2026-12-16T00:44:32+00:00",
   "graded_matches": 4606,
   "rounds": [
     260126,
@@ -45,8 +45,8 @@
   "gem_roi_ci_low": -100.0,
   "gem_roi_ci_high": -100.0,
   "prob_sources": {
-    "betman_markets": 3363,
-    "betman_corrector": 1243
+    "betman_corrector": 1243,
+    "betman_markets": 3363
   },
   "by_game_type": {
     "농구 SUM": {
@@ -823,7 +823,7 @@
   },
   "verdict": "AI가 시장보다 정확하지 않음",
   "model": {
-    "trained_at": "2026-12-10T00:37:57+00:00",
+    "trained_at": "2026-12-16T00:32:57+00:00",
     "trained_on": [
       2223,
       2324,
@@ -847,13 +847,13 @@
       "roi_ci_high": 18.65
     },
     "backtest_betman": {
-      "samples": 1762,
-      "model_ll": 0.9602,
-      "market_ll": 0.9617,
-      "ll_diff": -0.0016,
+      "samples": 1920,
+      "model_ll": 0.9642,
+      "market_ll": 0.9654,
+      "ll_diff": -0.0012,
       "ll_diff_ci": [
-        -0.0042,
-        0.0013
+        -0.0038,
+        0.0016
       ],
       "bets": 1,
       "roi_pct": -100.0,
@@ -1575,6 +1575,20 @@
     },
     {
       "date": "2026-12-15",
+      "graded_matches": 4606,
+      "model_ll": 0.829,
+      "market_ll": 0.8289,
+      "ll_diff": 0.0001,
+      "ll_diff_ci": [
+        -0.0017,
+        0.0019
+      ],
+      "roi_pct": -100.0,
+      "gem_bets": 1,
+      "gem_roi_pct": -100.0
+    },
+    {
+      "date": "2026-12-16",
       "graded_matches": 4606,
       "model_ll": 0.829,
       "market_ll": 0.8289,

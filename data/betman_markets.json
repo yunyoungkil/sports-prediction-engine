@@ -1,18 +1,18 @@
 {
-  "trained_at": "2026-12-10T00:54:20+00:00",
+  "trained_at": "2026-12-16T00:39:31+00:00",
   "segments": {
     "축구 핸디캡|3": {
       "sizes": {
         "train": 15795,
         "tune": 4317,
         "test": 5672,
-        "holdout": 2241
+        "holdout": 2331
       },
       "chosen_lambda": 0.0001,
       "eval_params": {
         "k": 3,
         "lam": 0.0001,
-        "beta": 0.18694,
+        "beta": 0.186941,
         "c": [
           0.0,
           0.12268,
@@ -30,40 +30,40 @@
         ]
       },
       "holdout": {
-        "n": 2241,
-        "model_ll": 0.98171,
-        "market_ll": 0.98251,
-        "ll_diff": -0.0008,
+        "n": 2331,
+        "model_ll": 0.98073,
+        "market_ll": 0.98151,
+        "ll_diff": -0.00078,
         "ll_diff_ci": [
-          -0.00325,
-          0.00193
+          -0.00354,
+          0.00188
         ]
       },
       "passes_gate": true,
       "params": {
         "k": 3,
         "lam": 0.0001,
-        "beta": 0.174535,
+        "beta": 0.174287,
         "c": [
           0.0,
-          0.095017,
-          0.032586
+          0.094466,
+          0.032513
         ]
       },
-      "production_rows": 28025
+      "production_rows": 28115
     },
     "축구 언더오버|2": {
       "sizes": {
         "train": 14730,
         "tune": 3240,
         "test": 4295,
-        "holdout": 1689
+        "holdout": 1746
       },
       "chosen_lambda": 0.001,
       "eval_params": {
         "k": 2,
         "lam": 0.001,
-        "beta": 0.137115,
+        "beta": 0.137104,
         "c": [
           0.0,
           -0.00608
@@ -80,26 +80,26 @@
         ]
       },
       "holdout": {
-        "n": 1689,
-        "model_ll": 0.68209,
-        "market_ll": 0.68247,
-        "ll_diff": -0.00038,
+        "n": 1746,
+        "model_ll": 0.6826,
+        "market_ll": 0.6829,
+        "ll_diff": -0.00031,
         "ll_diff_ci": [
-          -0.00119,
-          0.00043
+          -0.00109,
+          0.00053
         ]
       },
       "passes_gate": true,
       "params": {
         "k": 2,
         "lam": 0.001,
-        "beta": 0.129314,
+        "beta": 0.127528,
         "c": [
           0.0,
-          -0.006772
+          -0.006638
         ]
       },
-      "production_rows": 23954
+      "production_rows": 24011
     },
     "야구 승패|2": {
       "sizes": {
@@ -112,10 +112,10 @@
       "eval_params": {
         "k": 2,
         "lam": 0.0,
-        "beta": -0.029122,
+        "beta": -0.029123,
         "c": [
           0.0,
-          -0.023213
+          -0.023214
         ]
       },
       "test": {
@@ -223,7 +223,7 @@
         "train": 3809,
         "tune": 2371,
         "test": 3880,
-        "holdout": 1688
+        "holdout": 1745
       },
       "chosen_lambda": 0.1,
       "eval_params": {
@@ -232,7 +232,7 @@
         "beta": -0.000104,
         "c": [
           0.0,
-          -0.00414
+          -0.004141
         ]
       },
       "test": {
@@ -246,13 +246,13 @@
         ]
       },
       "holdout": {
-        "n": 1688,
-        "model_ll": 0.69315,
+        "n": 1745,
+        "model_ll": 0.69313,
         "market_ll": 0.69315,
-        "ll_diff": -1e-05,
+        "ll_diff": -2e-05,
         "ll_diff_ci": [
-          -0.0001,
-          9e-05
+          -0.00012,
+          7e-05
         ]
       },
       "passes_gate": false
@@ -268,7 +268,7 @@
       "eval_params": {
         "k": 3,
         "lam": 0.0,
-        "beta": -0.02375,
+        "beta": -0.023752,
         "c": [
           0.0,
           0.100629,
@@ -302,7 +302,7 @@
         "train": 4853,
         "tune": 906,
         "test": 1356,
-        "holdout": 550
+        "holdout": 604
       },
       "chosen_lambda": 0.01,
       "eval_params": {
@@ -325,33 +325,33 @@
         ]
       },
       "holdout": {
-        "n": 550,
-        "model_ll": 0.69186,
-        "market_ll": 0.69321,
-        "ll_diff": -0.00135,
+        "n": 604,
+        "model_ll": 0.69207,
+        "market_ll": 0.69323,
+        "ll_diff": -0.00117,
         "ll_diff_ci": [
-          -0.00276,
-          2e-05
+          -0.00251,
+          0.00013
         ]
       },
       "passes_gate": true,
       "params": {
         "k": 2,
         "lam": 0.01,
-        "beta": -0.007469,
+        "beta": -0.007567,
         "c": [
           0.0,
-          -0.040464
+          -0.039767
         ]
       },
-      "production_rows": 7665
+      "production_rows": 7719
     },
     "농구 핸디캡|2": {
       "sizes": {
         "train": 4853,
         "tune": 906,
         "test": 1358,
-        "holdout": 543
+        "holdout": 596
       },
       "chosen_lambda": 0.01,
       "eval_params": {
@@ -374,13 +374,13 @@
         ]
       },
       "holdout": {
-        "n": 543,
-        "model_ll": 0.69318,
-        "market_ll": 0.69379,
-        "ll_diff": -0.00061,
+        "n": 596,
+        "model_ll": 0.69317,
+        "market_ll": 0.69374,
+        "ll_diff": -0.00057,
         "ll_diff_ci": [
-          -0.00182,
-          0.00056
+          -0.00163,
+          0.00042
         ]
       },
       "passes_gate": false
@@ -390,7 +390,7 @@
         "train": 4772,
         "tune": 832,
         "test": 1251,
-        "holdout": 507
+        "holdout": 551
       },
       "chosen_lambda": 1.0,
       "eval_params": {
@@ -413,13 +413,13 @@
         ]
       },
       "holdout": {
-        "n": 507,
-        "model_ll": 0.6327,
-        "market_ll": 0.63267,
-        "ll_diff": 3e-05,
+        "n": 551,
+        "model_ll": 0.63734,
+        "market_ll": 0.63729,
+        "ll_diff": 5e-05,
         "ll_diff_ci": [
-          -0.00013,
-          0.00021
+          -0.0001,
+          0.00022
         ]
       },
       "passes_gate": false
@@ -468,7 +468,7 @@
         "train": 1624,
         "tune": 867,
         "test": 1204,
-        "holdout": 514
+        "holdout": 562
       },
       "chosen_lambda": 0.0,
       "eval_params": {
@@ -491,23 +491,33 @@
         ]
       },
       "holdout": {
-        "n": 514,
-        "model_ll": 0.69315,
+        "n": 562,
+        "model_ll": 0.69305,
         "market_ll": 0.69315,
-        "ll_diff": 1e-05,
+        "ll_diff": -0.0001,
         "ll_diff_ci": [
-          -0.00147,
-          0.00135
+          -0.0015,
+          0.00131
         ]
       },
-      "passes_gate": false
+      "passes_gate": true,
+      "params": {
+        "k": 2,
+        "lam": 0.0,
+        "beta": 0.0,
+        "c": [
+          0.0,
+          -0.03524
+        ]
+      },
+      "production_rows": 4257
     },
     "축구 소수핸디캡|2": {
       "sizes": {
         "train": 2373,
         "tune": 287,
         "test": 402,
-        "holdout": 203
+        "holdout": 216
       },
       "chosen_lambda": 0.0,
       "eval_params": {
@@ -530,33 +540,33 @@
         ]
       },
       "holdout": {
-        "n": 203,
-        "model_ll": 0.39774,
-        "market_ll": 0.4123,
-        "ll_diff": -0.01456,
+        "n": 216,
+        "model_ll": 0.4215,
+        "market_ll": 0.43102,
+        "ll_diff": -0.00952,
         "ll_diff_ci": [
-          -0.03014,
-          0.00284
+          -0.02511,
+          0.00909
         ]
       },
       "passes_gate": true,
       "params": {
         "k": 2,
         "lam": 0.0,
-        "beta": 0.281449,
+        "beta": 0.274367,
         "c": [
           0.0,
-          -0.064028
+          -0.059222
         ]
       },
-      "production_rows": 3265
+      "production_rows": 3278
     },
     "배구 세트핸디캡|2": {
       "sizes": {
         "train": 1476,
         "tune": 361,
         "test": 464,
-        "holdout": 91
+        "holdout": 97
       },
       "chosen_lambda": 1.0,
       "eval_params": {
@@ -579,13 +589,13 @@
         ]
       },
       "holdout": {
-        "n": 91,
-        "model_ll": 0.65793,
-        "market_ll": 0.65801,
+        "n": 97,
+        "model_ll": 0.65852,
+        "market_ll": 0.6586,
         "ll_diff": -7e-05,
         "ll_diff_ci": [
-          -0.00023,
-          6e-05
+          -0.0002,
+          7e-05
         ]
       },
       "passes_gate": false
@@ -595,7 +605,7 @@
         "train": 1450,
         "tune": 361,
         "test": 465,
-        "holdout": 90
+        "holdout": 96
       },
       "chosen_lambda": 1.0,
       "eval_params": {
@@ -618,13 +628,13 @@
         ]
       },
       "holdout": {
-        "n": 90,
-        "model_ll": 0.70029,
-        "market_ll": 0.70037,
-        "ll_diff": -8e-05,
+        "n": 96,
+        "model_ll": 0.70038,
+        "market_ll": 0.70049,
+        "ll_diff": -0.00011,
         "ll_diff_ci": [
-          -0.0004,
-          0.00024
+          -0.00042,
+          0.00021
         ]
       },
       "passes_gate": false
@@ -634,7 +644,7 @@
         "train": 1349,
         "tune": 300,
         "test": 419,
-        "holdout": 87
+        "holdout": 93
       },
       "chosen_lambda": 0.1,
       "eval_params": {
@@ -657,13 +667,13 @@
         ]
       },
       "holdout": {
-        "n": 87,
-        "model_ll": 0.5964,
-        "market_ll": 0.59675,
-        "ll_diff": -0.00035,
+        "n": 93,
+        "model_ll": 0.61681,
+        "market_ll": 0.61577,
+        "ll_diff": 0.00104,
         "ll_diff_ci": [
-          -0.00635,
-          0.00644
+          -0.0052,
+          0.00799
         ]
       },
       "passes_gate": false
@@ -683,7 +693,7 @@
         "train": 799,
         "tune": 171,
         "test": 217,
-        "holdout": 117
+        "holdout": 122
       },
       "passes_gate": false,
       "reason": "표본 부족"
@@ -693,7 +703,7 @@
         "train": 352,
         "tune": 295,
         "test": 461,
-        "holdout": 90
+        "holdout": 96
       },
       "passes_gate": false,
       "reason": "표본 부족"
