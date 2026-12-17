@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:43:14+00:00",
+  "updated_at": "2026-12-17T01:05:17+00:00",
   "rounds": [
     260126,
     260127,
@@ -26,36 +26,36 @@
     260148,
     260149
   ],
-  "matches": 4924,
-  "moved": 2048,
+  "matches": 4932,
+  "moved": 2049,
   "toward_ai": 1014,
-  "away_from_ai": 1034,
+  "away_from_ai": 1035,
   "toward_ai_pct": 49.5,
   "fav_toward_pct": 47.9,
   "mean_move_pp": {
-    "n": 4924,
-    "mean": -0.14433,
+    "n": 4932,
+    "mean": -0.14439,
     "ci": [
-      -0.22592,
-      -0.06242
+      -0.23253,
+      -0.06059
     ],
     "ci_iid": [
-      -0.22448,
-      -0.06758
+      -0.22328,
+      -0.06418
     ],
-    "clusters": 1838,
+    "clusters": 1842,
     "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
   },
   "by_game_type": {
     "농구 SUM": {
-      "matches": 120,
+      "matches": 124,
       "moved": 0,
       "toward_ai": 0,
       "away_from_ai": 0,
       "toward_ai_pct": null,
       "fav_toward_pct": null,
       "mean_move_pp": {
-        "n": 120,
+        "n": 124,
         "mean": 0.0,
         "ci": [
           0.0,
@@ -65,7 +65,7 @@
           0.0,
           0.0
         ],
-        "clusters": 120,
+        "clusters": 124,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
@@ -92,24 +92,24 @@
       }
     },
     "농구 언더오버": {
-      "matches": 474,
-      "moved": 57,
+      "matches": 478,
+      "moved": 58,
       "toward_ai": 16,
-      "away_from_ai": 41,
-      "toward_ai_pct": 28.1,
-      "fav_toward_pct": 31.6,
+      "away_from_ai": 42,
+      "toward_ai_pct": 27.6,
+      "fav_toward_pct": 31.0,
       "mean_move_pp": {
-        "n": 474,
-        "mean": -0.08179,
+        "n": 478,
+        "mean": -0.08407,
         "ci": [
-          -0.12507,
-          -0.03758
+          -0.12907,
+          -0.04057
         ],
         "ci_iid": [
-          -0.12477,
-          -0.03758
+          -0.12528,
+          -0.04057
         ],
-        "clusters": 473,
+        "clusters": 477,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
