@@ -1693,7 +1693,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "4",
-    "match_state": "3",
+    "match_state": "4",
     "home_team": "덴버 너게츠",
     "away_team": "애틀랜타 호크스",
     "betman_odds": {
@@ -1912,7 +1912,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "4",
-    "match_state": "3",
+    "match_state": "4",
     "home_team": "덴버 너게츠",
     "away_team": "애틀랜타 호크스",
     "betman_odds": {
@@ -2115,7 +2115,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "4",
-    "match_state": "3",
+    "match_state": "4",
     "home_team": "덴버 너게츠",
     "away_team": "애틀랜타 호크스",
     "betman_odds": {
@@ -2318,7 +2318,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "4",
-    "match_state": "3",
+    "match_state": "4",
     "home_team": "덴버 너게츠",
     "away_team": "애틀랜타 호크스",
     "betman_odds": {
@@ -2520,8 +2520,8 @@
     "kickoff_ts": 1797583200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "3",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "4",
     "home_team": "시드니FC",
     "away_team": "퍼스 글로리",
     "betman_odds": {
@@ -2851,8 +2851,8 @@
     "kickoff_ts": 1797583200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "3",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "4",
     "home_team": "시드니FC",
     "away_team": "퍼스 글로리",
     "betman_odds": {
@@ -3206,8 +3206,8 @@
     "kickoff_ts": 1797583200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "3",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "4",
     "home_team": "시드니FC",
     "away_team": "퍼스 글로리",
     "betman_odds": {
@@ -3531,8 +3531,8 @@
     "kickoff_ts": 1797583200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "3",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "4",
     "home_team": "시드니FC",
     "away_team": "퍼스 글로리",
     "betman_odds": {
@@ -3825,53 +3825,69 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "서울삼성 썬더스",
     "away_team": "고양소노 스카이거너스",
     "betman_odds": {
-      "home_win": 2.07,
+      "home_win": 1.99,
       "draw": 0.0,
-      "away_win": 1.53
+      "away_win": 1.58
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 18:34:13",
+        "from": {
+          "home_win": 2.07,
+          "draw": 0.0,
+          "away_win": 1.53
+        },
+        "to": {
+          "home_win": 1.99,
+          "draw": 0.0,
+          "away_win": 1.58
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 2.07,
+      "home_win": 1.99,
       "draw": 0.0,
-      "away_win": 1.53
+      "away_win": 1.58
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.425,
+      "home": 0.4426,
       "draw": 0.0,
-      "away": 0.575
+      "away": 0.5574
     },
     "model_probabilities": {
-      "home_win": 0.425,
+      "home_win": 0.4426,
       "draw": 0.0,
-      "away_win": 0.575
+      "away_win": 0.5574
     },
     "blended_probabilities": {
-      "home_win": 0.425,
+      "home_win": 0.4426,
       "draw": 0.0,
-      "away_win": 0.575
+      "away_win": 0.5574
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1203,
+        "home_win": -0.1192,
         "draw": -1.0,
-        "away_win": -0.1203
+        "away_win": -0.1193
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 서울삼성 썬더스 승",
       "raw_selection_name": "서울삼성 썬더스 승",
-      "best_ev": -0.1203,
-      "best_ev_pct": "-12.0%",
+      "best_ev": -0.1192,
+      "best_ev_pct": "-11.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -4056,8 +4072,8 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "서울삼성 썬더스",
     "away_team": "고양소노 스카이거너스",
     "betman_odds": {
@@ -4303,8 +4319,8 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "서울삼성 썬더스",
     "away_team": "고양소노 스카이거너스",
     "betman_odds": {
@@ -4534,8 +4550,8 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "서울삼성 썬더스",
     "away_team": "고양소노 스카이거너스",
     "betman_odds": {
@@ -4781,8 +4797,8 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "서울삼성 썬더스",
     "away_team": "고양소노 스카이거너스",
     "betman_odds": {
@@ -5012,53 +5028,69 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "삼성생명 블루밍스",
     "away_team": "하나은행",
     "betman_odds": {
-      "home_win": 1.59,
+      "home_win": 1.54,
       "draw": 0.0,
-      "away_win": 1.97
+      "away_win": 2.05
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 18:55:57",
+        "from": {
+          "home_win": 1.59,
+          "draw": 0.0,
+          "away_win": 1.97
+        },
+        "to": {
+          "home_win": 1.54,
+          "draw": 0.0,
+          "away_win": 2.05
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.59,
+      "home_win": 1.54,
       "draw": 0.0,
-      "away_win": 1.97
+      "away_win": 2.05
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5534,
+      "home": 0.571,
       "draw": 0.0,
-      "away": 0.4466
+      "away": 0.429
     },
     "model_probabilities": {
-      "home_win": 0.5534,
+      "home_win": 0.571,
       "draw": 0.0,
-      "away_win": 0.4466
+      "away_win": 0.429
     },
     "blended_probabilities": {
-      "home_win": 0.5534,
+      "home_win": 0.571,
       "draw": 0.0,
-      "away_win": 0.4466
+      "away_win": 0.429
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1201,
+        "home_win": -0.1207,
         "draw": -1.0,
-        "away_win": -0.1202
+        "away_win": -0.1206
       },
-      "best_selection": "home_win",
-      "best_selection_name": "[단통 ⚡] 삼성생명 블루밍스 승",
-      "raw_selection_name": "삼성생명 블루밍스 승",
-      "best_ev": -0.1201,
-      "best_ev_pct": "-12.0%",
+      "best_selection": "away_win",
+      "best_selection_name": "[단통 ⚡] 하나은행 승",
+      "raw_selection_name": "하나은행 승",
+      "best_ev": -0.1206,
+      "best_ev_pct": "-12.1%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -5241,55 +5273,71 @@
     "match_time": "26.12.18 (금) 19:00",
     "close_time": 1797588000000,
     "kickoff_ts": 1797588000000,
-    "buy_reject": "0",
+    "buy_reject": "1",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "삼성생명 블루밍스",
     "away_team": "하나은행",
     "betman_odds": {
-      "home_win": 2.33,
-      "draw": 2.55,
-      "away_win": 3.05
+      "home_win": 2.26,
+      "draw": 2.5,
+      "away_win": 3.25
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 18:55:57",
+        "from": {
+          "home_win": 2.33,
+          "draw": 2.55,
+          "away_win": 3.05
+        },
+        "to": {
+          "home_win": 2.26,
+          "draw": 2.5,
+          "away_win": 3.25
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 2.33,
-      "draw": 2.55,
-      "away_win": 3.05
+      "home_win": 2.26,
+      "draw": 2.5,
+      "away_win": 3.25
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.3735,
-      "draw": 0.3412,
-      "away": 0.2853
+      "home": 0.3847,
+      "draw": 0.3478,
+      "away": 0.2675
     },
     "model_probabilities": {
-      "home_win": 0.3735,
-      "draw": 0.3412,
-      "away_win": 0.2853
+      "home_win": 0.3847,
+      "draw": 0.3478,
+      "away_win": 0.2675
     },
     "blended_probabilities": {
-      "home_win": 0.3735,
-      "draw": 0.3412,
-      "away_win": 0.2853
+      "home_win": 0.3847,
+      "draw": 0.3478,
+      "away_win": 0.2675
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1297,
-        "draw": -0.1299,
-        "away_win": -0.1298
+        "home_win": -0.1306,
+        "draw": -0.1305,
+        "away_win": -0.1306
       },
-      "best_selection": "home_win",
-      "best_selection_name": "[단통 ⚡] 삼성생명 블루밍스 승",
-      "raw_selection_name": "삼성생명 블루밍스 승",
-      "best_ev": -0.1297,
-      "best_ev_pct": "-13.0%",
+      "best_selection": "draw",
+      "best_selection_name": "[단통 ⚡] 무승부",
+      "raw_selection_name": "무승부",
+      "best_ev": -0.1305,
+      "best_ev_pct": "-13.1%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -5474,8 +5522,8 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "삼성생명 블루밍스",
     "away_team": "하나은행",
     "betman_odds": {
@@ -5708,21 +5756,21 @@
     "league": "WKBL",
     "game_type": "농구 언더오버",
     "category": "언더오버",
-    "category_label": "언더/오버 (기준 135.5)",
+    "category_label": "언더/오버 (기준 136.5)",
     "selection_labels": {
-      "home_win": "언더 (< 135.5)",
+      "home_win": "언더 (< 136.5)",
       "draw": "-",
-      "away_win": "오버 (> 135.5)"
+      "away_win": "오버 (> 136.5)"
     },
     "is_single": true,
-    "line": 135.5,
+    "line": 136.5,
     "match_time": "26.12.18 (금) 19:00",
     "close_time": 1797588000000,
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "삼성생명 블루밍스",
     "away_team": "하나은행",
     "betman_odds": {
@@ -5745,6 +5793,21 @@
         },
         "line_from": 135.5,
         "line_to": 135.5
+      },
+      {
+        "at": "2026-12-18 18:56:12",
+        "from": {
+          "home_win": 1.79,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "to": {
+          "home_win": 1.79,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "line_from": 135.5,
+        "line_to": 136.5
       }
     ],
     "shadow_probs": null,
@@ -5780,8 +5843,8 @@
         "away_win": -0.1376
       },
       "best_selection": "home_win",
-      "best_selection_name": "[단통 ⚡] 언더 (< 135.5)",
-      "raw_selection_name": "언더 (< 135.5)",
+      "best_selection_name": "[단통 ⚡] 언더 (< 136.5)",
+      "raw_selection_name": "언더 (< 136.5)",
       "best_ev": -0.1023,
       "best_ev_pct": "-10.2%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
@@ -5968,8 +6031,8 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "삼성생명 블루밍스",
     "away_team": "하나은행",
     "betman_odds": {
@@ -6199,14 +6262,14 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "한국전력 빅스톰",
     "away_team": "우리카드 우리WON",
     "betman_odds": {
-      "home_win": 1.67,
+      "home_win": 1.63,
       "draw": 0.0,
-      "away_win": 1.86
+      "away_win": 1.91
     },
     "odds_changes": [
       {
@@ -6253,44 +6316,59 @@
         },
         "line_from": 0.0,
         "line_to": 0.0
+      },
+      {
+        "at": "2026-12-18 18:34:15",
+        "from": {
+          "home_win": 1.67,
+          "draw": 0.0,
+          "away_win": 1.86
+        },
+        "to": {
+          "home_win": 1.63,
+          "draw": 0.0,
+          "away_win": 1.91
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.67,
+      "home_win": 1.63,
       "draw": 0.0,
-      "away_win": 1.86
+      "away_win": 1.91
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5269,
+      "home": 0.5395,
       "draw": 0.0,
-      "away": 0.4731
+      "away": 0.4605
     },
     "model_probabilities": {
-      "home_win": 0.5269,
+      "home_win": 0.5395,
       "draw": 0.0,
-      "away_win": 0.4731
+      "away_win": 0.4605
     },
     "blended_probabilities": {
-      "home_win": 0.5269,
+      "home_win": 0.5395,
       "draw": 0.0,
-      "away_win": 0.4731
+      "away_win": 0.4605
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1201,
+        "home_win": -0.1206,
         "draw": -1.0,
-        "away_win": -0.12
+        "away_win": -0.1204
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] 우리카드 우리WON 승",
       "raw_selection_name": "우리카드 우리WON 승",
-      "best_ev": -0.12,
+      "best_ev": -0.1204,
       "best_ev_pct": "-12.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -6476,14 +6554,14 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "한국전력 빅스톰",
     "away_team": "우리카드 우리WON",
     "betman_odds": {
-      "home_win": 2.49,
+      "home_win": 2.37,
       "draw": 0.0,
-      "away_win": 1.36
+      "away_win": 1.4
     },
     "odds_changes": [
       {
@@ -6500,44 +6578,59 @@
         },
         "line_from": 1.5,
         "line_to": -1.5
+      },
+      {
+        "at": "2026-12-18 18:34:15",
+        "from": {
+          "home_win": 2.49,
+          "draw": 0.0,
+          "away_win": 1.36
+        },
+        "to": {
+          "home_win": 2.37,
+          "draw": 0.0,
+          "away_win": 1.4
+        },
+        "line_from": -1.5,
+        "line_to": -1.5
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 2.49,
+      "home_win": 2.37,
       "draw": 0.0,
-      "away_win": 1.36
+      "away_win": 1.4
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.3532,
+      "home": 0.3714,
       "draw": 0.0,
-      "away": 0.6468
+      "away": 0.6286
     },
     "model_probabilities": {
-      "home_win": 0.3532,
+      "home_win": 0.3714,
       "draw": 0.0,
-      "away_win": 0.6468
+      "away_win": 0.6286
     },
     "blended_probabilities": {
-      "home_win": 0.3532,
+      "home_win": 0.3714,
       "draw": 0.0,
-      "away_win": 0.6468
+      "away_win": 0.6286
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1205,
+        "home_win": -0.1198,
         "draw": -1.0,
-        "away_win": -0.1204
+        "away_win": -0.12
       },
-      "best_selection": "away_win",
-      "best_selection_name": "[단통 ⚡] 우리카드 우리WON 반대승",
-      "raw_selection_name": "우리카드 우리WON 반대승",
-      "best_ev": -0.1204,
+      "best_selection": "home_win",
+      "best_selection_name": "[단통 ⚡] 한국전력 빅스톰 (-1.5) 승",
+      "raw_selection_name": "한국전력 빅스톰 (-1.5) 승",
+      "best_ev": -0.1198,
       "best_ev_pct": "-12.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -6723,14 +6816,14 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "한국전력 빅스톰",
     "away_team": "우리카드 우리WON",
     "betman_odds": {
-      "home_win": 1.81,
+      "home_win": 1.86,
       "draw": 0.0,
-      "away_win": 1.71
+      "away_win": 1.67
     },
     "odds_changes": [
       {
@@ -6747,45 +6840,60 @@
         },
         "line_from": 187.5,
         "line_to": 187.5
+      },
+      {
+        "at": "2026-12-18 18:34:15",
+        "from": {
+          "home_win": 1.81,
+          "draw": 0.0,
+          "away_win": 1.71
+        },
+        "to": {
+          "home_win": 1.86,
+          "draw": 0.0,
+          "away_win": 1.67
+        },
+        "line_from": 187.5,
+        "line_to": 187.5
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.81,
+      "home_win": 1.86,
       "draw": 0.0,
-      "away_win": 1.71
+      "away_win": 1.67
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4858,
+      "home": 0.4731,
       "draw": 0.0,
-      "away": 0.5142
+      "away": 0.5269
     },
     "model_probabilities": {
-      "home_win": 0.4858,
+      "home_win": 0.4731,
       "draw": 0.0,
-      "away_win": 0.5142
+      "away_win": 0.5269
     },
     "blended_probabilities": {
-      "home_win": 0.4858,
+      "home_win": 0.4731,
       "draw": 0.0,
-      "away_win": 0.5142
+      "away_win": 0.5269
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1207,
+        "home_win": -0.12,
         "draw": -1.0,
-        "away_win": -0.1207
+        "away_win": -0.1201
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 언더 (< 187.5)",
       "raw_selection_name": "언더 (< 187.5)",
-      "best_ev": -0.1207,
-      "best_ev_pct": "-12.1%",
+      "best_ev": -0.12,
+      "best_ev_pct": "-12.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -6970,8 +7078,8 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "한국전력 빅스톰",
     "away_team": "우리카드 우리WON",
     "betman_odds": {
@@ -7199,10 +7307,10 @@
     "match_time": "26.12.18 (금) 19:00",
     "close_time": 1797588000000,
     "kickoff_ts": 1797588000000,
-    "buy_reject": "0",
+    "buy_reject": "1",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "IBK기업은행 알토스",
     "away_team": "현대건설 힐스테이트",
     "betman_odds": {
@@ -7421,8 +7529,8 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "IBK기업은행 알토스",
     "away_team": "현대건설 힐스테이트",
     "betman_odds": {
@@ -7657,8 +7765,8 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "IBK기업은행 알토스",
     "away_team": "현대건설 힐스테이트",
     "betman_odds": {
@@ -7923,8 +8031,8 @@
     "kickoff_ts": 1797588000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
-    "match_state": "2",
+    "proto_status": "4",
+    "match_state": "3",
     "home_team": "IBK기업은행 알토스",
     "away_team": "현대건설 힐스테이트",
     "betman_odds": {
@@ -8143,14 +8251,14 @@
     "kickoff_ts": 1797613200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "OGC니스",
     "away_team": "툴루즈",
     "betman_odds": {
-      "home_win": 2.06,
-      "draw": 3.4,
-      "away_win": 2.7
+      "home_win": 2.02,
+      "draw": 3.3,
+      "away_win": 2.85
     },
     "odds_changes": [
       {
@@ -8167,51 +8275,66 @@
         },
         "line_from": 0.0,
         "line_to": 0.0
+      },
+      {
+        "at": "2026-12-18 22:03:32",
+        "from": {
+          "home_win": 2.06,
+          "draw": 3.4,
+          "away_win": 2.7
+        },
+        "to": {
+          "home_win": 2.02,
+          "draw": 3.3,
+          "away_win": 2.85
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
       }
     ],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.4352,
-        "draw": 0.264,
-        "away_win": 0.3008
+        "home_win": 0.4451,
+        "draw": 0.2732,
+        "away_win": 0.2816
       }
     },
     "prediction_odds": {
-      "home_win": 2.06,
-      "draw": 3.4,
-      "away_win": 2.7
+      "home_win": 2.02,
+      "draw": 3.3,
+      "away_win": 2.85
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4221,
-      "draw": 0.2558,
-      "away": 0.3221
+      "home": 0.4309,
+      "draw": 0.2637,
+      "away": 0.3054
     },
     "model_probabilities": {
-      "home_win": 0.4221,
-      "draw": 0.2558,
-      "away_win": 0.3221
+      "home_win": 0.4309,
+      "draw": 0.2637,
+      "away_win": 0.3054
     },
     "blended_probabilities": {
-      "home_win": 0.4337,
-      "draw": 0.2628,
-      "away_win": 0.3035
+      "home_win": 0.4431,
+      "draw": 0.2722,
+      "away_win": 0.2846
     },
     "prob_source": "betman_corrector",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1066,
-        "draw": -0.1065,
-        "away_win": -0.1805
+        "home_win": -0.1049,
+        "draw": -0.1017,
+        "away_win": -0.1889
       },
       "best_selection": "draw",
       "best_selection_name": "[단통 ⚡] 무승부",
       "raw_selection_name": "무승부",
-      "best_ev": -0.1065,
-      "best_ev_pct": "-10.7%",
+      "best_ev": -0.1017,
+      "best_ev_pct": "-10.2%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -8457,14 +8580,14 @@
     "kickoff_ts": 1797613200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "OGC니스",
     "away_team": "툴루즈",
     "betman_odds": {
-      "home_win": 4.0,
-      "draw": 3.65,
-      "away_win": 1.6
+      "home_win": 3.95,
+      "draw": 3.5,
+      "away_win": 1.64
     },
     "odds_changes": [
       {
@@ -8481,45 +8604,60 @@
         },
         "line_from": -1.0,
         "line_to": -1.0
+      },
+      {
+        "at": "2026-12-18 22:03:32",
+        "from": {
+          "home_win": 4.0,
+          "draw": 3.65,
+          "away_win": 1.6
+        },
+        "to": {
+          "home_win": 3.95,
+          "draw": 3.5,
+          "away_win": 1.64
+        },
+        "line_from": -1.0,
+        "line_to": -1.0
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 4.0,
-      "draw": 3.65,
-      "away_win": 1.6
+      "home_win": 3.95,
+      "draw": 3.5,
+      "away_win": 1.64
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.2176,
-      "draw": 0.2385,
-      "away": 0.544
+      "home": 0.2204,
+      "draw": 0.2487,
+      "away": 0.5309
     },
     "model_probabilities": {
-      "home_win": 0.2176,
-      "draw": 0.2385,
-      "away_win": 0.544
+      "home_win": 0.2204,
+      "draw": 0.2487,
+      "away_win": 0.5309
     },
     "blended_probabilities": {
-      "home_win": 0.1903,
-      "draw": 0.233,
-      "away_win": 0.5767
+      "home_win": 0.1935,
+      "draw": 0.2452,
+      "away_win": 0.5613
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.2388,
-        "draw": -0.1495,
-        "away_win": -0.0773
+        "home_win": -0.2357,
+        "draw": -0.1418,
+        "away_win": -0.0795
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] 툴루즈 반대승",
       "raw_selection_name": "툴루즈 반대승",
-      "best_ev": -0.0773,
-      "best_ev_pct": "-7.7%",
+      "best_ev": -0.0795,
+      "best_ev_pct": "-8.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -8765,53 +8903,69 @@
     "kickoff_ts": 1797613200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "OGC니스",
     "away_team": "툴루즈",
     "betman_odds": {
-      "home_win": 2.11,
+      "home_win": 2.19,
       "draw": 0.0,
-      "away_win": 1.51
+      "away_win": 1.47
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 22:03:32",
+        "from": {
+          "home_win": 2.11,
+          "draw": 0.0,
+          "away_win": 1.51
+        },
+        "to": {
+          "home_win": 2.19,
+          "draw": 0.0,
+          "away_win": 1.47
+        },
+        "line_from": 2.5,
+        "line_to": 2.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 2.11,
+      "home_win": 2.19,
       "draw": 0.0,
-      "away_win": 1.51
+      "away_win": 1.47
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4171,
+      "home": 0.4016,
       "draw": 0.0,
-      "away": 0.5829
+      "away": 0.5984
     },
     "model_probabilities": {
-      "home_win": 0.4171,
+      "home_win": 0.4016,
       "draw": 0.0,
-      "away_win": 0.5829
+      "away_win": 0.5984
     },
     "blended_probabilities": {
-      "home_win": 0.4084,
+      "home_win": 0.3911,
       "draw": 0.0,
-      "away_win": 0.5916
+      "away_win": 0.6089
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1383,
+        "home_win": -0.1435,
         "draw": -1.0,
-        "away_win": -0.1067
+        "away_win": -0.1049
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] 오버 (> 2.5)",
       "raw_selection_name": "오버 (> 2.5)",
-      "best_ev": -0.1067,
-      "best_ev_pct": "-10.7%",
+      "best_ev": -0.1049,
+      "best_ev_pct": "-10.5%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -9057,7 +9211,7 @@
     "kickoff_ts": 1797613200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "OGC니스",
     "away_team": "툴루즈",
@@ -9349,14 +9503,14 @@
     "kickoff_ts": 1797615000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "프로시노네",
     "away_team": "SS라치오",
     "betman_odds": {
-      "home_win": 2.85,
-      "draw": 3.7,
-      "away_win": 1.89
+      "home_win": 3.05,
+      "draw": 3.6,
+      "away_win": 1.84
     },
     "odds_changes": [
       {
@@ -9388,36 +9542,66 @@
         },
         "line_from": 0.0,
         "line_to": 0.0
+      },
+      {
+        "at": "2026-12-18 19:10:36",
+        "from": {
+          "home_win": 2.85,
+          "draw": 3.7,
+          "away_win": 1.89
+        },
+        "to": {
+          "home_win": 2.95,
+          "draw": 3.65,
+          "away_win": 1.86
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      },
+      {
+        "at": "2026-12-18 21:41:33",
+        "from": {
+          "home_win": 2.95,
+          "draw": 3.65,
+          "away_win": 1.86
+        },
+        "to": {
+          "home_win": 3.05,
+          "draw": 3.6,
+          "away_win": 1.84
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
       }
     ],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.2886,
-        "draw": 0.2338,
-        "away_win": 0.4777
+        "home_win": 0.2659,
+        "draw": 0.2413,
+        "away_win": 0.4928
       }
     },
     "prediction_odds": {
-      "home_win": 2.85,
-      "draw": 3.7,
-      "away_win": 1.89
+      "home_win": 3.05,
+      "draw": 3.6,
+      "away_win": 1.84
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.305,
-      "draw": 0.235,
-      "away": 0.46
+      "home": 0.2853,
+      "draw": 0.2417,
+      "away": 0.4729
     },
     "model_probabilities": {
-      "home_win": 0.305,
-      "draw": 0.235,
-      "away_win": 0.46
+      "home_win": 0.2853,
+      "draw": 0.2417,
+      "away_win": 0.4729
     },
     "blended_probabilities": {
-      "home_win": 0.2922,
-      "draw": 0.233,
-      "away_win": 0.4748
+      "home_win": 0.2697,
+      "draw": 0.2409,
+      "away_win": 0.4893
     },
     "prob_source": "betman_corrector",
     "sharp": {
@@ -9462,15 +9646,15 @@
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1672,
-        "draw": -0.1379,
-        "away_win": -0.1026
+        "home_win": -0.1774,
+        "draw": -0.1328,
+        "away_win": -0.0997
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] SS라치오 승",
       "raw_selection_name": "SS라치오 승",
-      "best_ev": -0.1026,
-      "best_ev_pct": "-10.3%",
+      "best_ev": -0.0997,
+      "best_ev_pct": "-10.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -9683,14 +9867,14 @@
     "kickoff_ts": 1797615000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "프로시노네",
     "away_team": "SS라치오",
     "betman_odds": {
-      "home_win": 1.71,
-      "draw": 3.9,
-      "away_win": 3.25
+      "home_win": 1.73,
+      "draw": 3.6,
+      "away_win": 3.4
     },
     "odds_changes": [
       {
@@ -9722,45 +9906,75 @@
         },
         "line_from": 1.0,
         "line_to": 1.0
+      },
+      {
+        "at": "2026-12-18 19:10:36",
+        "from": {
+          "home_win": 1.71,
+          "draw": 3.9,
+          "away_win": 3.25
+        },
+        "to": {
+          "home_win": 1.71,
+          "draw": 3.75,
+          "away_win": 3.35
+        },
+        "line_from": 1.0,
+        "line_to": 1.0
+      },
+      {
+        "at": "2026-12-18 21:41:33",
+        "from": {
+          "home_win": 1.71,
+          "draw": 3.75,
+          "away_win": 3.35
+        },
+        "to": {
+          "home_win": 1.73,
+          "draw": 3.6,
+          "away_win": 3.4
+        },
+        "line_from": 1.0,
+        "line_to": 1.0
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.71,
-      "draw": 3.9,
-      "away_win": 3.25
+      "home_win": 1.73,
+      "draw": 3.6,
+      "away_win": 3.4
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.509,
-      "draw": 0.2232,
-      "away": 0.2678
+      "home": 0.5027,
+      "draw": 0.2416,
+      "away": 0.2558
     },
     "model_probabilities": {
-      "home_win": 0.509,
-      "draw": 0.2232,
-      "away_win": 0.2678
+      "home_win": 0.5027,
+      "draw": 0.2416,
+      "away_win": 0.2558
     },
     "blended_probabilities": {
-      "home_win": 0.5254,
-      "draw": 0.2193,
-      "away_win": 0.2553
+      "home_win": 0.5176,
+      "draw": 0.2406,
+      "away_win": 0.2418
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1016,
-        "draw": -0.1447,
-        "away_win": -0.1703
+        "home_win": -0.1046,
+        "draw": -0.1338,
+        "away_win": -0.1779
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 프로시노네 (+1.0) 승",
       "raw_selection_name": "프로시노네 (+1.0) 승",
-      "best_ev": -0.1016,
-      "best_ev_pct": "-10.2%",
+      "best_ev": -0.1046,
+      "best_ev_pct": "-10.5%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -9973,14 +10187,14 @@
     "kickoff_ts": 1797615000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "프로시노네",
     "away_team": "SS라치오",
     "betman_odds": {
-      "home_win": 1.85,
+      "home_win": 1.76,
       "draw": 0.0,
-      "away_win": 1.68
+      "away_win": 1.76
     },
     "odds_changes": [
       {
@@ -9997,44 +10211,74 @@
         },
         "line_from": 3.5,
         "line_to": 3.5
+      },
+      {
+        "at": "2026-12-18 19:10:36",
+        "from": {
+          "home_win": 1.85,
+          "draw": 0.0,
+          "away_win": 1.68
+        },
+        "to": {
+          "home_win": 1.8,
+          "draw": 0.0,
+          "away_win": 1.72
+        },
+        "line_from": 3.5,
+        "line_to": 3.5
+      },
+      {
+        "at": "2026-12-18 21:41:33",
+        "from": {
+          "home_win": 1.8,
+          "draw": 0.0,
+          "away_win": 1.72
+        },
+        "to": {
+          "home_win": 1.76,
+          "draw": 0.0,
+          "away_win": 1.76
+        },
+        "line_from": 3.5,
+        "line_to": 3.5
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.85,
+      "home_win": 1.76,
       "draw": 0.0,
-      "away_win": 1.68
+      "away_win": 1.76
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4759,
+      "home": 0.5,
       "draw": 0.0,
-      "away": 0.5241
+      "away": 0.5
     },
     "model_probabilities": {
-      "home_win": 0.4759,
+      "home_win": 0.5,
       "draw": 0.0,
-      "away_win": 0.5241
+      "away_win": 0.5
     },
     "blended_probabilities": {
-      "home_win": 0.4745,
+      "home_win": 0.5017,
       "draw": 0.0,
-      "away_win": 0.5255
+      "away_win": 0.4983
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1222,
+        "home_win": -0.117,
         "draw": -1.0,
-        "away_win": -0.1172
+        "away_win": -0.123
       },
-      "best_selection": "away_win",
-      "best_selection_name": "[단통 ⚡] 오버 (> 3.5)",
-      "raw_selection_name": "오버 (> 3.5)",
-      "best_ev": -0.1172,
+      "best_selection": "home_win",
+      "best_selection_name": "[단통 ⚡] 언더 (< 3.5)",
+      "raw_selection_name": "언더 (< 3.5)",
+      "best_ev": -0.117,
       "best_ev_pct": "-11.7%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -10248,7 +10492,7 @@
     "kickoff_ts": 1797615000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "프로시노네",
     "away_team": "SS라치오",
@@ -10507,14 +10751,14 @@
     "kickoff_ts": 1797620400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "텔스타",
     "away_team": "빌럼II",
     "betman_odds": {
-      "home_win": 1.63,
-      "draw": 3.55,
-      "away_win": 3.95
+      "home_win": 1.56,
+      "draw": 3.5,
+      "away_win": 4.5
     },
     "odds_changes": [
       {
@@ -10531,36 +10775,51 @@
         },
         "line_from": 0.0,
         "line_to": 0.0
+      },
+      {
+        "at": "2026-12-18 19:09:42",
+        "from": {
+          "home_win": 1.63,
+          "draw": 3.55,
+          "away_win": 3.95
+        },
+        "to": {
+          "home_win": 1.56,
+          "draw": 3.5,
+          "away_win": 4.5
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
       }
     ],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.5547,
-        "draw": 0.2509,
-        "away_win": 0.1944
+        "home_win": 0.5811,
+        "draw": 0.2536,
+        "away_win": 0.1652
       }
     },
     "prediction_odds": {
-      "home_win": 1.63,
-      "draw": 3.55,
-      "away_win": 3.95
+      "home_win": 1.56,
+      "draw": 3.5,
+      "away_win": 4.5
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5342,
-      "draw": 0.2453,
-      "away": 0.2205
+      "home": 0.5579,
+      "draw": 0.2487,
+      "away": 0.1934
     },
     "model_probabilities": {
-      "home_win": 0.5342,
-      "draw": 0.2453,
-      "away_win": 0.2205
+      "home_win": 0.5579,
+      "draw": 0.2487,
+      "away_win": 0.1934
     },
     "blended_probabilities": {
-      "home_win": 0.5501,
-      "draw": 0.2523,
-      "away_win": 0.1976
+      "home_win": 0.5765,
+      "draw": 0.2559,
+      "away_win": 0.1676
     },
     "prob_source": "betman_corrector",
     "sharp": {
@@ -10605,15 +10864,15 @@
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1033,
+        "home_win": -0.1007,
         "draw": -0.1043,
-        "away_win": -0.2195
+        "away_win": -0.2458
       },
       "best_selection": "home_win",
       "best_selection_name": "텔스타 승",
       "raw_selection_name": "텔스타 승",
-      "best_ev": -0.1033,
-      "best_ev_pct": "-10.3%",
+      "best_ev": -0.1007,
+      "best_ev_pct": "-10.1%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -10800,14 +11059,14 @@
     "kickoff_ts": 1797620400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "텔스타",
     "away_team": "빌럼II",
     "betman_odds": {
-      "home_win": 2.65,
-      "draw": 3.45,
-      "away_win": 2.07
+      "home_win": 2.6,
+      "draw": 3.4,
+      "away_win": 2.12
     },
     "odds_changes": [
       {
@@ -10824,45 +11083,60 @@
         },
         "line_from": -1.0,
         "line_to": -1.0
+      },
+      {
+        "at": "2026-12-18 19:09:42",
+        "from": {
+          "home_win": 2.65,
+          "draw": 3.45,
+          "away_win": 2.07
+        },
+        "to": {
+          "home_win": 2.6,
+          "draw": 3.4,
+          "away_win": 2.12
+        },
+        "line_from": -1.0,
+        "line_to": -1.0
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 2.65,
-      "draw": 3.45,
-      "away_win": 2.07
+      "home_win": 2.6,
+      "draw": 3.4,
+      "away_win": 2.12
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.3281,
-      "draw": 0.252,
-      "away": 0.42
+      "home": 0.3343,
+      "draw": 0.2557,
+      "away": 0.41
     },
     "model_probabilities": {
-      "home_win": 0.3281,
-      "draw": 0.252,
-      "away_win": 0.42
+      "home_win": 0.3343,
+      "draw": 0.2557,
+      "away_win": 0.41
     },
     "blended_probabilities": {
-      "home_win": 0.3138,
-      "draw": 0.253,
-      "away_win": 0.4332
+      "home_win": 0.321,
+      "draw": 0.2575,
+      "away_win": 0.4215
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1684,
-        "draw": -0.1271,
-        "away_win": -0.1033
+        "home_win": -0.1654,
+        "draw": -0.1245,
+        "away_win": -0.1064
       },
       "best_selection": "away_win",
       "best_selection_name": "빌럼II 반대승",
       "raw_selection_name": "빌럼II 반대승",
-      "best_ev": -0.1033,
-      "best_ev_pct": "-10.3%",
+      "best_ev": -0.1064,
+      "best_ev_pct": "-10.6%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -11049,7 +11323,7 @@
     "kickoff_ts": 1797620400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "텔스타",
     "away_team": "빌럼II",
@@ -11298,7 +11572,7 @@
     "kickoff_ts": 1797620400000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "텔스타",
     "away_team": "빌럼II",
@@ -11531,7 +11805,7 @@
     "kickoff_ts": 1797622200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "바이에른 뮌헨",
     "away_team": "베르더 브레멘",
@@ -11867,53 +12141,69 @@
     "kickoff_ts": 1797622200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "바이에른 뮌헨",
     "away_team": "베르더 브레멘",
     "betman_odds": {
-      "home_win": 1.73,
-      "draw": 3.85,
+      "home_win": 1.68,
+      "draw": 4.15,
       "away_win": 3.2
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 21:01:20",
+        "from": {
+          "home_win": 1.73,
+          "draw": 3.85,
+          "away_win": 3.2
+        },
+        "to": {
+          "home_win": 1.68,
+          "draw": 4.15,
+          "away_win": 3.2
+        },
+        "line_from": -1.0,
+        "line_to": -1.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.73,
-      "draw": 3.85,
+      "home_win": 1.68,
+      "draw": 4.15,
       "away_win": 3.2
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5025,
-      "draw": 0.2258,
-      "away": 0.2717
+      "home": 0.5182,
+      "draw": 0.2098,
+      "away": 0.272
     },
     "model_probabilities": {
-      "home_win": 0.5025,
-      "draw": 0.2258,
-      "away_win": 0.2717
+      "home_win": 0.5182,
+      "draw": 0.2098,
+      "away_win": 0.272
     },
     "blended_probabilities": {
-      "home_win": 0.5178,
-      "draw": 0.2224,
-      "away_win": 0.2598
+      "home_win": 0.5363,
+      "draw": 0.2038,
+      "away_win": 0.2599
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1042,
-        "draw": -0.1438,
-        "away_win": -0.1686
+        "home_win": -0.099,
+        "draw": -0.1542,
+        "away_win": -0.1683
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 바이에른 뮌헨 (-1.0) 승",
       "raw_selection_name": "바이에른 뮌헨 (-1.0) 승",
-      "best_ev": -0.1042,
-      "best_ev_pct": "-10.4%",
+      "best_ev": -0.099,
+      "best_ev_pct": "-9.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -12159,52 +12449,68 @@
     "kickoff_ts": 1797622200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "바이에른 뮌헨",
     "away_team": "베르더 브레멘",
     "betman_odds": {
-      "home_win": 2.6,
-      "draw": 4.0,
-      "away_win": 1.94
+      "home_win": 2.65,
+      "draw": 3.8,
+      "away_win": 1.97
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 21:01:20",
+        "from": {
+          "home_win": 2.6,
+          "draw": 4.0,
+          "away_win": 1.94
+        },
+        "to": {
+          "home_win": 2.65,
+          "draw": 3.8,
+          "away_win": 1.97
+        },
+        "line_from": -2.0,
+        "line_to": -2.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 2.6,
-      "draw": 4.0,
-      "away_win": 1.94
+      "home_win": 2.65,
+      "draw": 3.8,
+      "away_win": 1.97
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.3344,
-      "draw": 0.2174,
-      "away": 0.4482
+      "home": 0.3287,
+      "draw": 0.2292,
+      "away": 0.4421
     },
     "model_probabilities": {
-      "home_win": 0.3344,
-      "draw": 0.2174,
-      "away_win": 0.4482
+      "home_win": 0.3287,
+      "draw": 0.2292,
+      "away_win": 0.4421
     },
     "blended_probabilities": {
-      "home_win": 0.3205,
-      "draw": 0.2124,
-      "away_win": 0.467
+      "home_win": 0.3142,
+      "draw": 0.2261,
+      "away_win": 0.4597
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1667,
-        "draw": -0.1504,
-        "away_win": -0.094
+        "home_win": -0.1674,
+        "draw": -0.1408,
+        "away_win": -0.0944
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] 베르더 브레멘 반대승",
       "raw_selection_name": "베르더 브레멘 반대승",
-      "best_ev": -0.094,
+      "best_ev": -0.0944,
       "best_ev_pct": "-9.4%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -12451,52 +12757,68 @@
     "kickoff_ts": 1797622200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "바이에른 뮌헨",
     "away_team": "베르더 브레멘",
     "betman_odds": {
-      "home_win": 4.25,
+      "home_win": 3.98,
       "draw": 0.0,
-      "away_win": 1.11
+      "away_win": 1.13
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 21:01:20",
+        "from": {
+          "home_win": 4.25,
+          "draw": 0.0,
+          "away_win": 1.11
+        },
+        "to": {
+          "home_win": 3.98,
+          "draw": 0.0,
+          "away_win": 1.13
+        },
+        "line_from": -3.5,
+        "line_to": -3.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 4.25,
+      "home_win": 3.98,
       "draw": 0.0,
-      "away_win": 1.11
+      "away_win": 1.13
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.2071,
+      "home": 0.2211,
       "draw": 0.0,
-      "away": 0.7929
+      "away": 0.7789
     },
     "model_probabilities": {
-      "home_win": 0.2071,
+      "home_win": 0.2211,
       "draw": 0.0,
-      "away_win": 0.7929
+      "away_win": 0.7789
     },
     "blended_probabilities": {
-      "home_win": 0.1609,
+      "home_win": 0.1758,
       "draw": 0.0,
-      "away_win": 0.8391
+      "away_win": 0.8242
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.3162,
+        "home_win": -0.3003,
         "draw": -1.0,
-        "away_win": -0.0686
+        "away_win": -0.0687
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] 베르더 브레멘 반대승",
       "raw_selection_name": "베르더 브레멘 반대승",
-      "best_ev": -0.0686,
+      "best_ev": -0.0687,
       "best_ev_pct": "-6.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -12743,7 +13065,7 @@
     "kickoff_ts": 1797622200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "바이에른 뮌헨",
     "away_team": "베르더 브레멘",
@@ -13035,7 +13357,7 @@
     "kickoff_ts": 1797622200000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "바이에른 뮌헨",
     "away_team": "베르더 브레멘",
@@ -13327,7 +13649,7 @@
     "kickoff_ts": 1797623100000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "US레체",
     "away_team": "인테르나치오날레 밀라노",
@@ -13663,53 +13985,69 @@
     "kickoff_ts": 1797623100000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "US레체",
     "away_team": "인테르나치오날레 밀라노",
     "betman_odds": {
       "home_win": 3.4,
-      "draw": 3.65,
-      "away_win": 1.72
+      "draw": 3.9,
+      "away_win": 1.67
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 20:31:41",
+        "from": {
+          "home_win": 3.4,
+          "draw": 3.65,
+          "away_win": 1.72
+        },
+        "to": {
+          "home_win": 3.4,
+          "draw": 3.9,
+          "away_win": 1.67
+        },
+        "line_from": 1.0,
+        "line_to": 1.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
       "home_win": 3.4,
-      "draw": 3.65,
-      "away_win": 1.72
+      "draw": 3.9,
+      "away_win": 1.67
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
       "home": 0.2559,
-      "draw": 0.2383,
-      "away": 0.5058
+      "draw": 0.2231,
+      "away": 0.521
     },
     "model_probabilities": {
       "home_win": 0.2559,
-      "draw": 0.2383,
-      "away_win": 0.5058
+      "draw": 0.2231,
+      "away_win": 0.521
     },
     "blended_probabilities": {
-      "home_win": 0.232,
-      "draw": 0.2346,
-      "away_win": 0.5334
+      "home_win": 0.2317,
+      "draw": 0.2167,
+      "away_win": 0.5516
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.2112,
-        "draw": -0.1437,
-        "away_win": -0.0826
+        "home_win": -0.2122,
+        "draw": -0.1549,
+        "away_win": -0.0788
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] 인테르나치오날레 밀라노 반대승",
       "raw_selection_name": "인테르나치오날레 밀라노 반대승",
-      "best_ev": -0.0826,
-      "best_ev_pct": "-8.3%",
+      "best_ev": -0.0788,
+      "best_ev_pct": "-7.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -13955,53 +14293,69 @@
     "kickoff_ts": 1797623100000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "US레체",
     "away_team": "인테르나치오날레 밀라노",
     "betman_odds": {
-      "home_win": 1.94,
-      "draw": 3.8,
-      "away_win": 2.7
+      "home_win": 1.97,
+      "draw": 3.6,
+      "away_win": 2.75
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 20:31:41",
+        "from": {
+          "home_win": 1.94,
+          "draw": 3.8,
+          "away_win": 2.7
+        },
+        "to": {
+          "home_win": 1.97,
+          "draw": 3.6,
+          "away_win": 2.75
+        },
+        "line_from": 2.0,
+        "line_to": 2.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.94,
-      "draw": 3.8,
-      "away_win": 2.7
+      "home_win": 1.97,
+      "draw": 3.6,
+      "away_win": 2.75
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4486,
-      "draw": 0.229,
-      "away": 0.3223
+      "home": 0.4418,
+      "draw": 0.2418,
+      "away": 0.3165
     },
     "model_probabilities": {
-      "home_win": 0.4486,
-      "draw": 0.229,
-      "away_win": 0.3223
+      "home_win": 0.4418,
+      "draw": 0.2418,
+      "away_win": 0.3165
     },
     "blended_probabilities": {
-      "home_win": 0.4546,
-      "draw": 0.2269,
-      "away_win": 0.3185
+      "home_win": 0.4465,
+      "draw": 0.2418,
+      "away_win": 0.3118
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1181,
-        "draw": -0.1378,
-        "away_win": -0.14
+        "home_win": -0.1204,
+        "draw": -0.1295,
+        "away_win": -0.1425
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] US레체 (+2.0) 승",
       "raw_selection_name": "US레체 (+2.0) 승",
-      "best_ev": -0.1181,
-      "best_ev_pct": "-11.8%",
+      "best_ev": -0.1204,
+      "best_ev_pct": "-12.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -14247,53 +14601,69 @@
     "kickoff_ts": 1797623100000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "US레체",
     "away_team": "인테르나치오날레 밀라노",
     "betman_odds": {
-      "home_win": 1.09,
+      "home_win": 1.12,
       "draw": 0.0,
-      "away_win": 4.57
+      "away_win": 4.11
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 20:31:41",
+        "from": {
+          "home_win": 1.09,
+          "draw": 0.0,
+          "away_win": 4.57
+        },
+        "to": {
+          "home_win": 1.12,
+          "draw": 0.0,
+          "away_win": 4.11
+        },
+        "line_from": 3.5,
+        "line_to": 3.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.09,
+      "home_win": 1.12,
       "draw": 0.0,
-      "away_win": 4.57
+      "away_win": 4.11
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.8074,
+      "home": 0.7859,
       "draw": 0.0,
-      "away": 0.1926
+      "away": 0.2141
     },
     "model_probabilities": {
-      "home_win": 0.8074,
+      "home_win": 0.7859,
       "draw": 0.0,
-      "away_win": 0.1926
+      "away_win": 0.2141
     },
     "blended_probabilities": {
-      "home_win": 0.8683,
+      "home_win": 0.8476,
       "draw": 0.0,
-      "away_win": 0.1317
+      "away_win": 0.1524
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.0536,
+        "home_win": -0.0507,
         "draw": -1.0,
-        "away_win": -0.3981
+        "away_win": -0.3736
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] US레체 (+3.5) 승",
       "raw_selection_name": "US레체 (+3.5) 승",
-      "best_ev": -0.0536,
-      "best_ev_pct": "-5.4%",
+      "best_ev": -0.0507,
+      "best_ev_pct": "-5.1%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -14539,53 +14909,69 @@
     "kickoff_ts": 1797623100000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "US레체",
     "away_team": "인테르나치오날레 밀라노",
     "betman_odds": {
-      "home_win": 1.69,
+      "home_win": 1.65,
       "draw": 0.0,
-      "away_win": 1.84
+      "away_win": 1.89
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 20:31:41",
+        "from": {
+          "home_win": 1.69,
+          "draw": 0.0,
+          "away_win": 1.84
+        },
+        "to": {
+          "home_win": 1.65,
+          "draw": 0.0,
+          "away_win": 1.89
+        },
+        "line_from": 3.5,
+        "line_to": 3.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.69,
+      "home_win": 1.65,
       "draw": 0.0,
-      "away_win": 1.84
+      "away_win": 1.89
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5212,
+      "home": 0.5339,
       "draw": 0.0,
-      "away": 0.4788
+      "away": 0.4661
     },
     "model_probabilities": {
-      "home_win": 0.5212,
+      "home_win": 0.5339,
       "draw": 0.0,
-      "away_win": 0.4788
+      "away_win": 0.4661
     },
     "blended_probabilities": {
-      "home_win": 0.5256,
+      "home_win": 0.5399,
       "draw": 0.0,
-      "away_win": 0.4744
+      "away_win": 0.4601
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1117,
+        "home_win": -0.1092,
         "draw": -1.0,
-        "away_win": -0.1271
+        "away_win": -0.1304
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 언더 (< 3.5)",
       "raw_selection_name": "언더 (< 3.5)",
-      "best_ev": -0.1117,
-      "best_ev_pct": "-11.2%",
+      "best_ev": -0.1092,
+      "best_ev_pct": "-10.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -14831,7 +15217,7 @@
     "kickoff_ts": 1797623100000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "US레체",
     "away_team": "인테르나치오날레 밀라노",
@@ -15123,7 +15509,7 @@
     "kickoff_ts": 1797624000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "웨스트브로미치 앨비언",
     "away_team": "셰필드 유나이티드",
@@ -15466,7 +15852,7 @@
     "kickoff_ts": 1797624000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "웨스트브로미치 앨비언",
     "away_team": "셰필드 유나이티드",
@@ -15765,7 +16151,7 @@
     "kickoff_ts": 1797624000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "웨스트브로미치 앨비언",
     "away_team": "셰필드 유나이티드",
@@ -16048,7 +16434,7 @@
     "kickoff_ts": 1797624000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "웨스트브로미치 앨비언",
     "away_team": "셰필드 유나이티드",
@@ -16332,7 +16718,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "샬럿 호네츠",
     "away_team": "오클라호마시티 썬더",
     "betman_odds": {
@@ -16535,7 +16921,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "샬럿 호네츠",
     "away_team": "오클라호마시티 썬더",
     "betman_odds": {
@@ -16738,7 +17124,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "샬럿 호네츠",
     "away_team": "오클라호마시티 썬더",
     "betman_odds": {
@@ -16941,7 +17327,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "샬럿 호네츠",
     "away_team": "오클라호마시티 썬더",
     "betman_odds": {
@@ -17144,7 +17530,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "워싱턴 위저즈",
     "away_team": "뉴욕 닉스",
     "betman_odds": {
@@ -17364,7 +17750,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "워싱턴 위저즈",
     "away_team": "뉴욕 닉스",
     "betman_odds": {
@@ -17584,7 +17970,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "워싱턴 위저즈",
     "away_team": "뉴욕 닉스",
     "betman_odds": {
@@ -17804,7 +18190,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "워싱턴 위저즈",
     "away_team": "뉴욕 닉스",
     "betman_odds": {
@@ -18024,7 +18410,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "토론토 랩터스",
     "away_team": "골든스테이트 워리어스",
     "betman_odds": {
@@ -18227,7 +18613,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "토론토 랩터스",
     "away_team": "골든스테이트 워리어스",
     "betman_odds": {
@@ -18430,7 +18816,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "토론토 랩터스",
     "away_team": "골든스테이트 워리어스",
     "betman_odds": {
@@ -18633,7 +19019,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "토론토 랩터스",
     "away_team": "골든스테이트 워리어스",
     "betman_odds": {
@@ -18836,13 +19222,13 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "보스턴 셀틱스",
     "away_team": "유타 재즈",
     "betman_odds": {
-      "home_win": 1.05,
+      "home_win": 1.08,
       "draw": 0.0,
-      "away_win": 5.44
+      "away_win": 4.75
     },
     "odds_changes": [
       {
@@ -18859,44 +19245,59 @@
         },
         "line_from": 0.0,
         "line_to": 0.0
+      },
+      {
+        "at": "2026-12-18 22:01:36",
+        "from": {
+          "home_win": 1.05,
+          "draw": 0.0,
+          "away_win": 5.44
+        },
+        "to": {
+          "home_win": 1.08,
+          "draw": 0.0,
+          "away_win": 4.75
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.05,
+      "home_win": 1.08,
       "draw": 0.0,
-      "away_win": 5.44
+      "away_win": 4.75
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.8382,
+      "home": 0.8148,
       "draw": 0.0,
-      "away": 0.1618
+      "away": 0.1852
     },
     "model_probabilities": {
-      "home_win": 0.8382,
+      "home_win": 0.8148,
       "draw": 0.0,
-      "away_win": 0.1618
+      "away_win": 0.1852
     },
     "blended_probabilities": {
-      "home_win": 0.8382,
+      "home_win": 0.8148,
       "draw": 0.0,
-      "away_win": 0.1618
+      "away_win": 0.1852
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1199,
+        "home_win": -0.12,
         "draw": -1.0,
-        "away_win": -0.1198
+        "away_win": -0.1203
       },
-      "best_selection": "away_win",
-      "best_selection_name": "유타 재즈 승",
-      "raw_selection_name": "유타 재즈 승",
-      "best_ev": -0.1198,
+      "best_selection": "home_win",
+      "best_selection_name": "보스턴 셀틱스 승",
+      "raw_selection_name": "보스턴 셀틱스 승",
+      "best_ev": -0.12,
       "best_ev_pct": "-12.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -19055,7 +19456,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "보스턴 셀틱스",
     "away_team": "유타 재즈",
     "betman_odds": {
@@ -19258,7 +19659,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "보스턴 셀틱스",
     "away_team": "유타 재즈",
     "betman_odds": {
@@ -19461,7 +19862,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "보스턴 셀틱스",
     "away_team": "유타 재즈",
     "betman_odds": {
@@ -19664,7 +20065,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "브루클린 네츠",
     "away_team": "올랜도 매직",
     "betman_odds": {
@@ -19884,7 +20285,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "브루클린 네츠",
     "away_team": "올랜도 매직",
     "betman_odds": {
@@ -20104,7 +20505,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "브루클린 네츠",
     "away_team": "올랜도 매직",
     "betman_odds": {
@@ -20324,7 +20725,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "브루클린 네츠",
     "away_team": "올랜도 매직",
     "betman_odds": {
@@ -20544,7 +20945,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "디트로이트 피스톤스",
     "away_team": "클리블랜드 캐벌리어스",
     "betman_odds": {
@@ -20747,7 +21148,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "디트로이트 피스톤스",
     "away_team": "클리블랜드 캐벌리어스",
     "betman_odds": {
@@ -20950,7 +21351,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "디트로이트 피스톤스",
     "away_team": "클리블랜드 캐벌리어스",
     "betman_odds": {
@@ -21153,7 +21554,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "디트로이트 피스톤스",
     "away_team": "클리블랜드 캐벌리어스",
     "betman_odds": {
@@ -21356,7 +21757,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "마이애미 히트",
     "away_team": "LA 클리퍼스",
     "betman_odds": {
@@ -21576,7 +21977,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "마이애미 히트",
     "away_team": "LA 클리퍼스",
     "betman_odds": {
@@ -21796,7 +22197,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "마이애미 히트",
     "away_team": "LA 클리퍼스",
     "betman_odds": {
@@ -22016,7 +22417,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "마이애미 히트",
     "away_team": "LA 클리퍼스",
     "betman_odds": {
@@ -22236,7 +22637,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "멤피스 그리즐리스",
     "away_team": "휴스턴 로케츠",
     "betman_odds": {
@@ -22439,7 +22840,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "멤피스 그리즐리스",
     "away_team": "휴스턴 로케츠",
     "betman_odds": {
@@ -22642,7 +23043,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "멤피스 그리즐리스",
     "away_team": "휴스턴 로케츠",
     "betman_odds": {
@@ -22845,7 +23246,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "멤피스 그리즐리스",
     "away_team": "휴스턴 로케츠",
     "betman_odds": {
@@ -23048,7 +23449,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "밀워키 벅스",
     "away_team": "피닉스 선즈",
     "betman_odds": {
@@ -23267,7 +23668,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "밀워키 벅스",
     "away_team": "피닉스 선즈",
     "betman_odds": {
@@ -23470,7 +23871,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "밀워키 벅스",
     "away_team": "피닉스 선즈",
     "betman_odds": {
@@ -23673,7 +24074,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "밀워키 벅스",
     "away_team": "피닉스 선즈",
     "betman_odds": {
@@ -23876,7 +24277,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "미네소타 팀버울브스",
     "away_team": "LA 레이커스",
     "betman_odds": {
@@ -24096,7 +24497,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "미네소타 팀버울브스",
     "away_team": "LA 레이커스",
     "betman_odds": {
@@ -24316,7 +24717,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "미네소타 팀버울브스",
     "away_team": "LA 레이커스",
     "betman_odds": {
@@ -24536,7 +24937,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "미네소타 팀버울브스",
     "away_team": "LA 레이커스",
     "betman_odds": {
@@ -24756,13 +25157,13 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "뉴올리언스 펠리컨스",
     "away_team": "새크라멘토 킹스",
     "betman_odds": {
-      "home_win": 1.18,
+      "home_win": 1.22,
       "draw": 0.0,
-      "away_win": 3.46
+      "away_win": 3.16
     },
     "odds_changes": [
       {
@@ -24779,44 +25180,59 @@
         },
         "line_from": 0.0,
         "line_to": 0.0
+      },
+      {
+        "at": "2026-12-18 22:01:24",
+        "from": {
+          "home_win": 1.18,
+          "draw": 0.0,
+          "away_win": 3.46
+        },
+        "to": {
+          "home_win": 1.22,
+          "draw": 0.0,
+          "away_win": 3.16
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.18,
+      "home_win": 1.22,
       "draw": 0.0,
-      "away_win": 3.46
+      "away_win": 3.16
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.7457,
+      "home": 0.7215,
       "draw": 0.0,
-      "away": 0.2543
+      "away": 0.2785
     },
     "model_probabilities": {
-      "home_win": 0.7457,
+      "home_win": 0.7215,
       "draw": 0.0,
-      "away_win": 0.2543
+      "away_win": 0.2785
     },
     "blended_probabilities": {
-      "home_win": 0.7457,
+      "home_win": 0.7215,
       "draw": 0.0,
-      "away_win": 0.2543
+      "away_win": 0.2785
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1201,
+        "home_win": -0.1198,
         "draw": -1.0,
-        "away_win": -0.1201
+        "away_win": -0.1199
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 뉴올리언스 펠리컨스 승",
       "raw_selection_name": "뉴올리언스 펠리컨스 승",
-      "best_ev": -0.1201,
+      "best_ev": -0.1198,
       "best_ev_pct": "-12.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -25014,7 +25430,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "뉴올리언스 펠리컨스",
     "away_team": "새크라멘토 킹스",
     "betman_odds": {
@@ -25272,7 +25688,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "뉴올리언스 펠리컨스",
     "away_team": "새크라멘토 킹스",
     "betman_odds": {
@@ -25514,7 +25930,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "뉴올리언스 펠리컨스",
     "away_team": "새크라멘토 킹스",
     "betman_odds": {
@@ -25756,13 +26172,13 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "샌안토니오 스퍼스",
     "away_team": "시카고 불스",
     "betman_odds": {
-      "home_win": 1.05,
+      "home_win": 1.08,
       "draw": 0.0,
-      "away_win": 5.44
+      "away_win": 4.75
     },
     "odds_changes": [
       {
@@ -25779,44 +26195,59 @@
         },
         "line_from": 0.0,
         "line_to": 0.0
+      },
+      {
+        "at": "2026-12-18 22:01:47",
+        "from": {
+          "home_win": 1.05,
+          "draw": 0.0,
+          "away_win": 5.44
+        },
+        "to": {
+          "home_win": 1.08,
+          "draw": 0.0,
+          "away_win": 4.75
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.05,
+      "home_win": 1.08,
       "draw": 0.0,
-      "away_win": 5.44
+      "away_win": 4.75
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.8382,
+      "home": 0.8148,
       "draw": 0.0,
-      "away": 0.1618
+      "away": 0.1852
     },
     "model_probabilities": {
-      "home_win": 0.8382,
+      "home_win": 0.8148,
       "draw": 0.0,
-      "away_win": 0.1618
+      "away_win": 0.1852
     },
     "blended_probabilities": {
-      "home_win": 0.8382,
+      "home_win": 0.8148,
       "draw": 0.0,
-      "away_win": 0.1618
+      "away_win": 0.1852
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1199,
+        "home_win": -0.12,
         "draw": -1.0,
-        "away_win": -0.1198
+        "away_win": -0.1203
       },
-      "best_selection": "away_win",
-      "best_selection_name": "[단통 ⚡] 시카고 불스 승",
-      "raw_selection_name": "시카고 불스 승",
-      "best_ev": -0.1198,
+      "best_selection": "home_win",
+      "best_selection_name": "[단통 ⚡] 샌안토니오 스퍼스 승",
+      "raw_selection_name": "샌안토니오 스퍼스 승",
+      "best_ev": -0.12,
       "best_ev_pct": "-12.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -25992,7 +26423,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "샌안토니오 스퍼스",
     "away_team": "시카고 불스",
     "betman_odds": {
@@ -26212,7 +26643,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "샌안토니오 스퍼스",
     "away_team": "시카고 불스",
     "betman_odds": {
@@ -26432,7 +26863,7 @@
     "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
-    "match_state": "0",
+    "match_state": "2",
     "home_team": "샌안토니오 스퍼스",
     "away_team": "시카고 불스",
     "betman_odds": {
