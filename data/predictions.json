@@ -20,52 +20,68 @@
     "kickoff_ts": 1797552000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "인디애나 페이서스",
     "away_team": "포틀랜드 트레일블레이저스",
     "betman_odds": {
-      "home_win": 1.96,
+      "home_win": 1.89,
       "draw": 0.0,
-      "away_win": 1.6
+      "away_win": 1.65
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 08:37:18",
+        "from": {
+          "home_win": 1.96,
+          "draw": 0.0,
+          "away_win": 1.6
+        },
+        "to": {
+          "home_win": 1.89,
+          "draw": 0.0,
+          "away_win": 1.65
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.96,
+      "home_win": 1.89,
       "draw": 0.0,
-      "away_win": 1.6
+      "away_win": 1.65
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4494,
+      "home": 0.4661,
       "draw": 0.0,
-      "away": 0.5506
+      "away": 0.5339
     },
     "model_probabilities": {
-      "home_win": 0.4494,
+      "home_win": 0.4661,
       "draw": 0.0,
-      "away_win": 0.5506
+      "away_win": 0.5339
     },
     "blended_probabilities": {
-      "home_win": 0.4494,
+      "home_win": 0.4661,
       "draw": 0.0,
-      "away_win": 0.5506
+      "away_win": 0.5339
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1192,
+        "home_win": -0.1191,
         "draw": -1.0,
-        "away_win": -0.119
+        "away_win": -0.1191
       },
-      "best_selection": "away_win",
-      "best_selection_name": "포틀랜드 트레일블레이저스 승",
-      "raw_selection_name": "포틀랜드 트레일블레이저스 승",
-      "best_ev": -0.119,
+      "best_selection": "home_win",
+      "best_selection_name": "인디애나 페이서스 승",
+      "raw_selection_name": "인디애나 페이서스 승",
+      "best_ev": -0.1191,
       "best_ev_pct": "-11.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -223,7 +239,7 @@
     "kickoff_ts": 1797552000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "인디애나 페이서스",
     "away_team": "포틀랜드 트레일블레이저스",
@@ -413,20 +429,20 @@
     "league": "NBA",
     "game_type": "농구 언더오버",
     "category": "언더오버",
-    "category_label": "언더/오버 (기준 225.5)",
+    "category_label": "언더/오버 (기준 226.5)",
     "selection_labels": {
-      "home_win": "언더 (< 225.5)",
+      "home_win": "언더 (< 226.5)",
       "draw": "-",
-      "away_win": "오버 (> 225.5)"
+      "away_win": "오버 (> 226.5)"
     },
     "is_single": false,
-    "line": 225.5,
+    "line": 226.5,
     "match_time": "26.12.18 (금) 09:00",
     "close_time": 1797552000000,
     "kickoff_ts": 1797552000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "인디애나 페이서스",
     "away_team": "포틀랜드 트레일블레이저스",
@@ -435,7 +451,23 @@
       "draw": 0.0,
       "away_win": 1.73
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 08:06:49",
+        "from": {
+          "home_win": 1.79,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "to": {
+          "home_win": 1.79,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "line_from": 225.5,
+        "line_to": 226.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
       "home_win": 1.79,
@@ -469,8 +501,8 @@
         "away_win": -0.1376
       },
       "best_selection": "home_win",
-      "best_selection_name": "언더 (< 225.5)",
-      "raw_selection_name": "언더 (< 225.5)",
+      "best_selection_name": "언더 (< 226.5)",
+      "raw_selection_name": "언더 (< 226.5)",
       "best_ev": -0.1023,
       "best_ev_pct": "-10.2%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
@@ -629,7 +661,7 @@
     "kickoff_ts": 1797552000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "인디애나 페이서스",
     "away_team": "포틀랜드 트레일블레이저스",
@@ -832,7 +864,7 @@
     "kickoff_ts": 1797552000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "필라델피아 76s",
     "away_team": "댈러스 매버릭스",
@@ -1035,7 +1067,7 @@
     "kickoff_ts": 1797552000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "필라델피아 76s",
     "away_team": "댈러스 매버릭스",
@@ -1225,20 +1257,20 @@
     "league": "NBA",
     "game_type": "농구 언더오버",
     "category": "언더오버",
-    "category_label": "언더/오버 (기준 223.5)",
+    "category_label": "언더/오버 (기준 224.5)",
     "selection_labels": {
-      "home_win": "언더 (< 223.5)",
+      "home_win": "언더 (< 224.5)",
       "draw": "-",
-      "away_win": "오버 (> 223.5)"
+      "away_win": "오버 (> 224.5)"
     },
     "is_single": true,
-    "line": 223.5,
+    "line": 224.5,
     "match_time": "26.12.18 (금) 09:00",
     "close_time": 1797552000000,
     "kickoff_ts": 1797552000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "필라델피아 76s",
     "away_team": "댈러스 매버릭스",
@@ -1247,7 +1279,23 @@
       "draw": 0.0,
       "away_win": 1.74
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-18 08:07:01",
+        "from": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.74
+        },
+        "to": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.74
+        },
+        "line_from": 223.5,
+        "line_to": 224.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
       "home_win": 1.78,
@@ -1281,8 +1329,8 @@
         "away_win": -0.1375
       },
       "best_selection": "home_win",
-      "best_selection_name": "[단통 ⚡] 언더 (< 223.5)",
-      "raw_selection_name": "언더 (< 223.5)",
+      "best_selection_name": "[단통 ⚡] 언더 (< 224.5)",
+      "raw_selection_name": "언더 (< 224.5)",
       "best_ev": -0.1023,
       "best_ev_pct": "-10.2%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
@@ -1441,7 +1489,7 @@
     "kickoff_ts": 1797552000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "필라델피아 76s",
     "away_team": "댈러스 매버릭스",
@@ -76657,9 +76705,9 @@
     "odds_changes": [],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.4482,
-        "draw": 0.2359,
-        "away_win": 0.3159
+        "home_win": 0.4555,
+        "draw": 0.2313,
+        "away_win": 0.3132
       }
     },
     "prediction_odds": {
@@ -76680,9 +76728,9 @@
       "away_win": 0.3287
     },
     "blended_probabilities": {
-      "home_win": 0.4463,
-      "draw": 0.2353,
-      "away_win": 0.3184
+      "home_win": 0.4533,
+      "draw": 0.2308,
+      "away_win": 0.3159
     },
     "prob_source": "betman_corrector",
     "sharp": {
@@ -76727,15 +76775,15 @@
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1208,
-        "draw": -0.1059,
-        "away_win": -0.1562
+        "home_win": -0.107,
+        "draw": -0.123,
+        "away_win": -0.1629
       },
-      "best_selection": "draw",
-      "best_selection_name": "무승부",
-      "raw_selection_name": "무승부",
-      "best_ev": -0.1059,
-      "best_ev_pct": "-10.6%",
+      "best_selection": "home_win",
+      "best_selection_name": "페예노르트 승",
+      "raw_selection_name": "페예노르트 승",
+      "best_ev": -0.107,
+      "best_ev_pct": "-10.7%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -77877,9 +77925,9 @@
     "odds_changes": [],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.731,
-        "draw": 0.1775,
-        "away_win": 0.0915
+        "home_win": 0.7292,
+        "draw": 0.1789,
+        "away_win": 0.0918
       }
     },
     "prediction_odds": {
@@ -77900,9 +77948,9 @@
       "away_win": 0.1191
     },
     "blended_probabilities": {
-      "home_win": 0.7306,
-      "draw": 0.1799,
-      "away_win": 0.0894
+      "home_win": 0.7289,
+      "draw": 0.1813,
+      "away_win": 0.0898
     },
     "prob_source": "betman_corrector",
     "sharp": {
@@ -77947,15 +77995,15 @@
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.0867,
-        "draw": -0.1545,
-        "away_win": -0.3474
+        "home_win": -0.0889,
+        "draw": -0.1479,
+        "away_win": -0.3445
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 브라이턴&호브 앨비언 승",
       "raw_selection_name": "브라이턴&호브 앨비언 승",
-      "best_ev": -0.0867,
-      "best_ev_pct": "-8.7%",
+      "best_ev": -0.0889,
+      "best_ev_pct": "-8.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -79475,9 +79523,9 @@
     "odds_changes": [],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.4398,
-        "draw": 0.2953,
-        "away_win": 0.2649
+        "home_win": 0.4393,
+        "draw": 0.2929,
+        "away_win": 0.2678
       }
     },
     "prediction_odds": {
@@ -79498,9 +79546,9 @@
       "away_win": 0.2804
     },
     "blended_probabilities": {
-      "home_win": 0.438,
-      "draw": 0.2939,
-      "away_win": 0.268
+      "home_win": 0.4377,
+      "draw": 0.2915,
+      "away_win": 0.2707
     },
     "prob_source": "betman_corrector",
     "sharp": {
@@ -79545,15 +79593,15 @@
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1415,
-        "draw": -0.0742,
-        "away_win": -0.1692
+        "home_win": -0.1421,
+        "draw": -0.0818,
+        "away_win": -0.1608
       },
       "best_selection": "draw",
       "best_selection_name": "[단통 ⚡] 무승부",
       "raw_selection_name": "무승부",
-      "best_ev": -0.0742,
-      "best_ev_pct": "-7.4%",
+      "best_ev": -0.0818,
+      "best_ev_pct": "-8.2%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -84665,9 +84713,9 @@
     "odds_changes": [],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.4793,
-        "draw": 0.2442,
-        "away_win": 0.2765
+        "home_win": 0.4821,
+        "draw": 0.2432,
+        "away_win": 0.2747
       }
     },
     "prediction_odds": {
@@ -84688,9 +84736,9 @@
       "away_win": 0.29
     },
     "blended_probabilities": {
-      "home_win": 0.4763,
-      "draw": 0.2433,
-      "away_win": 0.2804
+      "home_win": 0.4789,
+      "draw": 0.2424,
+      "away_win": 0.2787
     },
     "prob_source": "betman_corrector",
     "sharp": {
@@ -84735,15 +84783,15 @@
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1331,
-        "draw": -0.0876,
-        "away_win": -0.1588
+        "home_win": -0.1284,
+        "draw": -0.091,
+        "away_win": -0.1639
       },
       "best_selection": "draw",
       "best_selection_name": "[단통 ⚡] 무승부",
       "raw_selection_name": "무승부",
-      "best_ev": -0.0876,
-      "best_ev_pct": "-8.8%",
+      "best_ev": -0.091,
+      "best_ev_pct": "-9.1%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -87381,9 +87429,9 @@
     "odds_changes": [],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.1814,
-        "draw": 0.2034,
-        "away_win": 0.6152
+        "home_win": 0.1799,
+        "draw": 0.2061,
+        "away_win": 0.614
       }
     },
     "prediction_odds": {
@@ -87404,9 +87452,9 @@
       "away_win": 0.5757
     },
     "blended_probabilities": {
-      "home_win": 0.1861,
-      "draw": 0.2048,
-      "away_win": 0.6091
+      "home_win": 0.1845,
+      "draw": 0.2075,
+      "away_win": 0.608
     },
     "prob_source": "betman_corrector",
     "sharp": {
@@ -87451,15 +87499,15 @@
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.2556,
-        "draw": -0.1398,
-        "away_win": -0.0803
+        "home_win": -0.262,
+        "draw": -0.1285,
+        "away_win": -0.0819
       },
       "best_selection": "away_win",
       "best_selection_name": "AFC아약스 승",
       "raw_selection_name": "AFC아약스 승",
-      "best_ev": -0.0803,
-      "best_ev_pct": "-8.0%",
+      "best_ev": -0.0819,
+      "best_ev_pct": "-8.2%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -94193,9 +94241,9 @@
     "odds_changes": [],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.3826,
-        "draw": 0.3035,
-        "away_win": 0.3138
+        "home_win": 0.3756,
+        "draw": 0.3088,
+        "away_win": 0.3157
       }
     },
     "prediction_odds": {
@@ -94216,9 +94264,9 @@
       "away_win": 0.3224
     },
     "blended_probabilities": {
-      "home_win": 0.3827,
-      "draw": 0.3014,
-      "away_win": 0.3159
+      "home_win": 0.3758,
+      "draw": 0.3065,
+      "away_win": 0.3176
     },
     "prob_source": "betman_corrector",
     "sharp": {
@@ -94263,15 +94311,15 @@
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1504,
-        "draw": -0.0807,
-        "away_win": -0.1471
+        "home_win": -0.1657,
+        "draw": -0.0652,
+        "away_win": -0.1425
       },
       "best_selection": "draw",
       "best_selection_name": "[단통 ⚡] 무승부",
       "raw_selection_name": "무승부",
-      "best_ev": -0.0807,
-      "best_ev_pct": "-8.1%",
+      "best_ev": -0.0652,
+      "best_ev_pct": "-6.5%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -98420,9 +98468,9 @@
     "odds_changes": [],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.3523,
-        "draw": 0.2518,
-        "away_win": 0.3959
+        "home_win": 0.3562,
+        "draw": 0.2509,
+        "away_win": 0.393
       }
     },
     "prediction_odds": {
@@ -98443,9 +98491,9 @@
       "away_win": 0.3917
     },
     "blended_probabilities": {
-      "home_win": 0.3537,
-      "draw": 0.2501,
-      "away_win": 0.3962
+      "home_win": 0.3573,
+      "draw": 0.2492,
+      "away_win": 0.3935
     },
     "prob_source": "betman_corrector",
     "sharp": {
@@ -98490,15 +98538,15 @@
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1688,
-        "draw": -0.0871,
-        "away_win": -0.1204
+        "home_win": -0.1603,
+        "draw": -0.0904,
+        "away_win": -0.1264
       },
       "best_selection": "draw",
       "best_selection_name": "[단통 ⚡] 무승부",
       "raw_selection_name": "무승부",
-      "best_ev": -0.0871,
-      "best_ev_pct": "-8.7%",
+      "best_ev": -0.0904,
+      "best_ev_pct": "-9.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
