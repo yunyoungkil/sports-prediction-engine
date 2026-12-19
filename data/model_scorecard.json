@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T21:22:27+00:00",
-  "graded_matches": 4873,
+  "updated_at": "2026-12-19T23:01:18+00:00",
+  "graded_matches": 4959,
   "rounds": [
     260126,
     260127,
@@ -29,14 +29,14 @@
     260150
   ],
   "ci_method": "회차 단위 부트스트랩",
-  "model_ll": 0.8284,
-  "market_ll": 0.8282,
-  "ll_diff": 0.0002,
+  "model_ll": 0.8285,
+  "market_ll": 0.8285,
+  "ll_diff": 0.0,
   "ll_diff_ci": [
-    -0.0015,
-    0.0018
+    -0.0016,
+    0.0017
   ],
-  "hit_rate_top_pick": 55.7,
+  "hit_rate_top_pick": 55.8,
   "value_bets": 1,
   "roi_pct": -100.0,
   "roi_ci_low": -100.0,
@@ -47,8 +47,8 @@
   "gem_roi_ci_low": -100.0,
   "gem_roi_ci_high": -100.0,
   "prob_sources": {
-    "betman_markets": 3574,
-    "betman_corrector": 1299
+    "betman_markets": 3636,
+    "betman_corrector": 1323
   },
   "by_game_type": {
     "농구 SUM": {
@@ -91,59 +91,59 @@
       ]
     },
     "축구 소수핸디캡": {
-      "n": 137,
-      "ll_diff": 0.017,
+      "n": 140,
+      "ll_diff": 0.0156,
       "ll_diff_ci": [
-        -0.0067,
-        0.0426
+        -0.0081,
+        0.0409
       ],
-      "fixtures": 137,
+      "fixtures": 140,
       "ll_diff_ci_fixture": [
-        -0.0067,
-        0.0427
+        -0.0081,
+        0.0409
       ]
     },
     "축구 승무패": {
-      "n": 1299,
-      "ll_diff": 0.0004,
+      "n": 1323,
+      "ll_diff": 0.0001,
       "ll_diff_ci": [
-        -0.0049,
-        0.0052
+        -0.0055,
+        0.0051
       ],
-      "fixtures": 1299,
+      "fixtures": 1323,
       "ll_diff_ci_fixture": [
-        -0.0042,
-        0.0052
+        -0.0043,
+        0.0047
       ]
     },
     "축구 언더오버": {
-      "n": 1206,
+      "n": 1230,
       "ll_diff": -0.0002,
       "ll_diff_ci": [
         -0.001,
         0.0007
       ],
-      "fixtures": 1206,
+      "fixtures": 1230,
       "ll_diff_ci_fixture": [
         -0.001,
         0.0007
       ]
     },
     "축구 핸디캡": {
-      "n": 1304,
-      "ll_diff": -0.0012,
+      "n": 1339,
+      "ll_diff": -0.0014,
       "ll_diff_ci": [
-        -0.0048,
-        0.0025
+        -0.0046,
+        0.002
       ],
-      "fixtures": 966,
+      "fixtures": 990,
       "ll_diff_ci_fixture": [
-        -0.0051,
-        0.0029
+        -0.0052,
+        0.0026
       ]
     }
   },
-  "fixtures": 1819,
+  "fixtures": 1843,
   "by_model_version": [
     {
       "source": "betman_corrector",
@@ -553,16 +553,16 @@
         260149,
         260150
       ],
-      "n": 54,
-      "ll_diff": -0.0154,
+      "n": 78,
+      "ll_diff": -0.0151,
       "ll_diff_ci": [
-        -0.0319,
-        0.0023
+        -0.028,
+        -0.0023
       ],
-      "fixtures": 54,
+      "fixtures": 78,
       "ll_diff_ci_fixture": [
-        -0.0332,
-        0.0026
+        -0.028,
+        -0.0022
       ]
     },
     {
@@ -574,30 +574,30 @@
         260149,
         260150
       ],
-      "n": 205,
-      "ll_diff": 0.0047,
+      "n": 267,
+      "ll_diff": 0.0022,
       "ll_diff_ci": [
-        -0.0022,
-        0.0127
+        -0.0038,
+        0.0083
       ],
-      "fixtures": 91,
+      "fixtures": 115,
       "ll_diff_ci_fixture": [
-        -0.0022,
-        0.0127
+        -0.0039,
+        0.0089
       ]
     }
   ],
   "calibration_metrics": {
-    "n": 4873,
-    "brier_ai": 0.5289,
-    "brier_market": 0.5288,
-    "brier_diff": 0.0001,
+    "n": 4959,
+    "brier_ai": 0.5286,
+    "brier_market": 0.5286,
+    "brier_diff": -0.0,
     "brier_diff_ci": [
-      -0.0009,
-      0.0011
+      -0.001,
+      0.001
     ],
-    "ece_ai": 0.69,
-    "ece_market": 0.96
+    "ece_ai": 0.49,
+    "ece_market": 0.88
   },
   "calibration_by_game_type": {
     "농구 SUM": {
@@ -637,52 +637,52 @@
       "ece_market": 1.1
     },
     "축구 소수핸디캡": {
-      "n": 137,
-      "brier_ai": 0.3503,
-      "brier_market": 0.3395,
-      "brier_diff": 0.0109,
+      "n": 140,
+      "brier_ai": 0.3448,
+      "brier_market": 0.3348,
+      "brier_diff": 0.01,
       "brier_diff_ci": [
-        -0.0024,
-        0.0248
+        -0.0031,
+        0.0238
       ],
-      "ece_ai": 8.95,
-      "ece_market": 2.94
+      "ece_ai": 8.45,
+      "ece_market": 2.4
     },
     "축구 승무패": {
-      "n": 1299,
-      "brier_ai": 0.5736,
-      "brier_market": 0.5733,
-      "brier_diff": 0.0004,
+      "n": 1323,
+      "brier_ai": 0.5729,
+      "brier_market": 0.5727,
+      "brier_diff": 0.0002,
       "brier_diff_ci": [
         -0.0022,
-        0.003
+        0.0028
       ],
-      "ece_ai": 0.95,
-      "ece_market": 1.36
+      "ece_ai": 0.84,
+      "ece_market": 1.18
     },
     "축구 언더오버": {
-      "n": 1206,
-      "brier_ai": 0.4911,
-      "brier_market": 0.4912,
+      "n": 1230,
+      "brier_ai": 0.4909,
+      "brier_market": 0.491,
       "brier_diff": -0.0002,
       "brier_diff_ci": [
         -0.001,
         0.0007
       ],
-      "ece_ai": 0.86,
-      "ece_market": 0.21
+      "ece_ai": 0.74,
+      "ece_market": 0.13
     },
     "축구 핸디캡": {
-      "n": 1304,
-      "brier_ai": 0.5769,
-      "brier_market": 0.5777,
-      "brier_diff": -0.0008,
+      "n": 1339,
+      "brier_ai": 0.5762,
+      "brier_market": 0.5772,
+      "brier_diff": -0.001,
       "brier_diff_ci": [
-        -0.0032,
-        0.0015
+        -0.0033,
+        0.0013
       ],
-      "ece_ai": 1.22,
-      "ece_market": 1.72
+      "ece_ai": 1.09,
+      "ece_market": 1.73
     }
   },
   "hypotheses": [
@@ -727,11 +727,11 @@
   ],
   "shadow": {
     "prop_mkt": {
-      "n": 839,
-      "ll_diff_vs_model": 9e-05,
+      "n": 863,
+      "ll_diff_vs_model": 6e-05,
       "ci": [
-        -0.00132,
-        0.00134
+        -0.00131,
+        0.00125
       ],
       "verdict": "차이가 확실하지 않음 (교체 유지)"
     },
@@ -749,117 +749,117 @@
     "ai": [
       {
         "range": "0~10%",
-        "n": 338,
+        "n": 341,
         "said_pct": 7.0,
-        "happened_pct": 7.7
+        "happened_pct": 7.6
       },
       {
         "range": "10~20%",
-        "n": 1399,
+        "n": 1431,
         "said_pct": 15.9,
-        "happened_pct": 16.8
+        "happened_pct": 16.7
       },
       {
         "range": "20~30%",
-        "n": 3018,
+        "n": 3087,
         "said_pct": 24.6,
-        "happened_pct": 24.5
+        "happened_pct": 24.6
       },
       {
         "range": "30~40%",
-        "n": 1218,
+        "n": 1245,
         "said_pct": 35.1,
-        "happened_pct": 36.0
+        "happened_pct": 35.7
       },
       {
         "range": "40~50%",
-        "n": 2578,
+        "n": 2614,
         "said_pct": 46.0,
-        "happened_pct": 46.6
+        "happened_pct": 46.4
       },
       {
         "range": "50~60%",
-        "n": 2509,
+        "n": 2547,
         "said_pct": 53.9,
-        "happened_pct": 52.9
+        "happened_pct": 53.2
       },
       {
         "range": "60~70%",
-        "n": 683,
+        "n": 701,
         "said_pct": 63.4,
-        "happened_pct": 62.4
+        "happened_pct": 62.8
       },
       {
         "range": "70~80%",
-        "n": 304,
-        "said_pct": 74.9,
-        "happened_pct": 73.7
+        "n": 308,
+        "said_pct": 74.8,
+        "happened_pct": 73.4
       },
       {
         "range": "80~90%",
-        "n": 259,
+        "n": 262,
         "said_pct": 84.1,
-        "happened_pct": 82.6
+        "happened_pct": 82.8
       },
       {
         "range": "90~100%",
-        "n": 43,
+        "n": 44,
         "said_pct": 91.1,
-        "happened_pct": 93.0
+        "happened_pct": 93.2
       }
     ],
     "market": [
       {
         "range": "0~10%",
-        "n": 150,
+        "n": 152,
         "said_pct": 7.9,
-        "happened_pct": 6.0
+        "happened_pct": 5.9
       },
       {
         "range": "10~20%",
-        "n": 1148,
+        "n": 1175,
         "said_pct": 16.1,
         "happened_pct": 14.6
       },
       {
         "range": "20~30%",
-        "n": 3370,
+        "n": 3444,
         "said_pct": 24.6,
         "happened_pct": 23.6
       },
       {
         "range": "30~40%",
-        "n": 1282,
+        "n": 1307,
         "said_pct": 35.1,
-        "happened_pct": 35.9
+        "happened_pct": 35.7
       },
       {
         "range": "40~50%",
-        "n": 2499,
+        "n": 2540,
         "said_pct": 45.7,
-        "happened_pct": 46.7
+        "happened_pct": 46.5
       },
       {
         "range": "50~60%",
-        "n": 2898,
+        "n": 2943,
         "said_pct": 53.4,
-        "happened_pct": 53.2
+        "happened_pct": 53.5
       },
       {
         "range": "60~70%",
-        "n": 496,
+        "n": 509,
         "said_pct": 63.6,
-        "happened_pct": 65.3
+        "happened_pct": 65.4
       },
       {
         "range": "70~80%",
-        "n": 355,
-        "said_pct": 74.9,
-        "happened_pct": 78.0
+        "n": 358,
+        "said_pct": 75.0,
+        "happened_pct": 78.2
       },
       {
         "range": "80~90%",
-        "n": 151,
+        "n": 152,
         "said_pct": 83.9,
         "happened_pct": 86.8
       }
@@ -1675,13 +1675,13 @@
     },
     {
       "date": "2026-12-19",
-      "graded_matches": 4873,
-      "model_ll": 0.8284,
-      "market_ll": 0.8282,
-      "ll_diff": 0.0002,
+      "graded_matches": 4959,
+      "model_ll": 0.8285,
+      "market_ll": 0.8285,
+      "ll_diff": 0.0,
       "ll_diff_ci": [
-        -0.0015,
-        0.0018
+        -0.0016,
+        0.0017
       ],
       "roi_pct": -100.0,
       "gem_bets": 1,

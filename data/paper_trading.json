@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:22:26+00:00",
+  "updated_at": "2026-12-19T23:01:18+00:00",
   "stake_unit": 1000,
   "strategies": {
     "A_gem_single": {
@@ -19,15 +19,15 @@
     },
     "B_fav_double": {
       "label": "B. 강팀 2폴더 (≤1.3배·AI▲)",
-      "bets": 20,
-      "hits": 15,
-      "pending": 1,
-      "staked": 20000,
-      "returned": 21000,
-      "profit": 1000,
-      "roi_pct": 5.0,
-      "roi_ci_low": -24.5,
-      "roi_ci_high": 31.01,
+      "bets": 21,
+      "hits": 16,
+      "pending": 0,
+      "staked": 21000,
+      "returned": 22400,
+      "profit": 1400,
+      "roi_pct": 6.67,
+      "roi_ci_low": -21.43,
+      "roi_ci_high": 31.43,
       "cum_profit": [
         700,
         1300,
@@ -48,7 +48,8 @@
         200,
         600,
         800,
-        1000
+        1000,
+        1400
       ],
       "cum_staked": [
         1000,
@@ -70,7 +71,8 @@
         17000,
         18000,
         19000,
-        20000
+        20000,
+        21000
       ],
       "verdict": "판단 보류 (표본 부족)"
     },
@@ -286,15 +288,15 @@
     },
     "E_market_fav": {
       "label": "E. 배당 1순위 단일 (기준선)",
-      "bets": 834,
-      "hits": 458,
-      "pending": 35,
-      "staked": 834000,
-      "returned": 748900,
-      "profit": -85100,
-      "roi_pct": -10.2,
-      "roi_ci_low": -17.7,
-      "roi_ci_high": -3.04,
+      "bets": 849,
+      "hits": 467,
+      "pending": 20,
+      "staked": 849000,
+      "returned": 763310,
+      "profit": -85690,
+      "roi_pct": -10.09,
+      "roi_ci_low": -17.57,
+      "roi_ci_high": -3.11,
       "cum_profit": [
         550,
         770,
@@ -1129,7 +1131,22 @@
         -83530,
         -84530,
         -85530,
-        -85100
+        -85100,
+        -84380,
+        -83990,
+        -83480,
+        -84480,
+        -85480,
+        -86480,
+        -85790,
+        -85600,
+        -86600,
+        -87600,
+        -86880,
+        -85790,
+        -84760,
+        -85760,
+        -85690
       ],
       "cum_staked": [
         1000,
@@ -1965,7 +1982,22 @@
         831000,
         832000,
         833000,
-        834000
+        834000,
+        835000,
+        836000,
+        837000,
+        838000,
+        839000,
+        840000,
+        841000,
+        842000,
+        843000,
+        844000,
+        845000,
+        846000,
+        847000,
+        848000,
+        849000
       ],
       "verdict": "수익 미입증"
     },
@@ -1990,15 +2022,15 @@
     },
     "G_ai_bettor": {
       "label": "G. 자율 AI 베터 (월 10만 원 · 주력 안정 + 소액 복권)",
-      "bets": 42,
+      "bets": 43,
       "hits": 14,
-      "pending": 2,
-      "staked": 83600,
+      "pending": 1,
+      "staked": 86300,
       "returned": 62290,
-      "profit": -21310,
-      "roi_pct": -25.49,
-      "roi_ci_low": -55.85,
-      "roi_ci_high": 3.82,
+      "profit": -24010,
+      "roi_pct": -27.82,
+      "roi_ci_low": -57.08,
+      "roi_ci_high": 2.17,
       "cum_profit": [
         -1400,
         340,
@@ -2041,7 +2073,8 @@
         -27830,
         -21830,
         -19910,
-        -21310
+        -21310,
+        -24010
       ],
       "cum_staked": [
         1400,
@@ -2085,13 +2118,14 @@
         78000,
         79000,
         82200,
-        83600
+        83600,
+        86300
       ],
       "verdict": "판단 보류 (표본 부족)",
       "bankroll": 274590,
       "total_deposited": 300000,
       "months_funded": 3,
-      "pending_stakes": 4100,
+      "pending_stakes": 1400,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -2103,12 +2137,12 @@
       "by_slip": {
         "main": {
           "label": "주력",
-          "bets": 21,
+          "bets": 22,
           "hits": 12,
-          "staked": 58800,
+          "staked": 61500,
           "returned": 53340,
-          "profit": -5460,
-          "roi_pct": -9.29
+          "profit": -8160,
+          "roi_pct": -13.27
         },
         "lottery": {
           "label": "복권",
@@ -2121,27 +2155,27 @@
         }
       },
       "sizing": {
-        "bets": 42,
+        "bets": 43,
         "flat_stake": 1000,
-        "roi_ai_pct": -25.49,
-        "roi_flat_pct": -24.29,
-        "gain_pp": -1.2,
-        "gain_ci_low": -32.15,
-        "gain_ci_high": 22.02,
+        "roi_ai_pct": -27.82,
+        "roi_flat_pct": -26.05,
+        "gain_pp": -1.78,
+        "gain_ci_low": -31.09,
+        "gain_ci_high": 21.39,
         "verdict": "판단 보류 (표본 부족)"
       }
     },
     "G_instinct": {
       "label": "G-본능 (G와 같은 경기 · 이기면 판돈 키우고 지면 고배당, 비교용)",
-      "bets": 42,
+      "bets": 43,
       "hits": 14,
-      "pending": 2,
-      "staked": 98700,
+      "pending": 1,
+      "staked": 101400,
       "returned": 73140,
-      "profit": -25560,
-      "roi_pct": -25.9,
-      "roi_ci_low": -55.69,
-      "roi_ci_high": 3.05,
+      "profit": -28260,
+      "roi_pct": -27.87,
+      "roi_ci_low": -58.08,
+      "roi_ci_high": 1.39,
       "cum_profit": [
         -1400,
         340,
@@ -2184,7 +2218,8 @@
         -25480,
         -26280,
         -24360,
-        -25560
+        -25560,
+        -28260
       ],
       "cum_staked": [
         1400,
@@ -2228,13 +2263,14 @@
         93500,
         94300,
         97500,
-        98700
+        98700,
+        101400
       ],
       "verdict": "판단 보류 (표본 부족)",
       "bankroll": 270340,
       "total_deposited": 300000,
       "months_funded": 3,
-      "pending_stakes": 4100,
+      "pending_stakes": 1400,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -2246,12 +2282,12 @@
       "by_slip": {
         "main": {
           "label": "주력",
-          "bets": 21,
+          "bets": 22,
           "hits": 12,
-          "staked": 70400,
+          "staked": 73100,
           "returned": 63640,
-          "profit": -6760,
-          "roi_pct": -9.6
+          "profit": -9460,
+          "roi_pct": -12.94
         },
         "lottery": {
           "label": "복권",
@@ -2264,13 +2300,13 @@
         }
       },
       "sizing": {
-        "bets": 42,
+        "bets": 43,
         "flat_stake": 1000,
-        "roi_ai_pct": -25.9,
-        "roi_flat_pct": -5.0,
-        "gain_pp": -20.9,
-        "gain_ci_low": -88.33,
-        "gain_ci_high": 23.43,
+        "roi_ai_pct": -27.87,
+        "roi_flat_pct": -7.21,
+        "gain_pp": -20.66,
+        "gain_ci_low": -85.63,
+        "gain_ci_high": 22.97,
         "verdict": "판단 보류 (표본 부족)"
       },
       "instinct_rounds": {
@@ -2295,15 +2331,15 @@
     },
     "I_least_loss": {
       "label": "I. Claude — 덜 잃기 원칙 (정배 1.15~1.50 단일 2경기 · AI 안 씀 · 월 10만 원)",
-      "bets": 35,
-      "hits": 27,
-      "pending": 2,
-      "staked": 35000,
-      "returned": 32720,
-      "profit": -2280,
-      "roi_pct": -6.51,
-      "roi_ci_low": -25.24,
-      "roi_ci_high": 10.31,
+      "bets": 36,
+      "hits": 28,
+      "pending": 1,
+      "staked": 36000,
+      "returned": 33910,
+      "profit": -2090,
+      "roi_pct": -5.81,
+      "roi_ci_low": -23.58,
+      "roi_ci_high": 10.59,
       "cum_profit": [
         200,
         380,
@@ -2339,7 +2375,8 @@
         -470,
         -1470,
         -2470,
-        -2280
+        -2280,
+        -2090
       ],
       "cum_staked": [
         1000,
@@ -2376,13 +2413,14 @@
         32000,
         33000,
         34000,
-        35000
+        35000,
+        36000
       ],
       "verdict": "판단 보류 (표본 부족)",
-      "bankroll": 195720,
+      "bankroll": 196910,
       "total_deposited": 200000,
       "months_funded": 2,
-      "pending_stakes": 2000,
+      "pending_stakes": 1000,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -2456,18 +2494,18 @@
     {
       "key": "I_least_loss",
       "name": "Claude (I)",
-      "bets": 35,
-      "pending": 2,
-      "staked": 35000,
-      "profit": -2280,
-      "roi_pct": -6.51,
+      "bets": 36,
+      "pending": 1,
+      "staked": 36000,
+      "profit": -2090,
+      "roi_pct": -5.81,
       "roi_ci": [
-        -25.24,
-        10.31
+        -23.58,
+        10.59
       ],
-      "bankroll": 195720,
-      "pending_stakes": 2000,
-      "total_assets": 197720,
+      "bankroll": 196910,
+      "pending_stakes": 1000,
+      "total_assets": 197910,
       "total_deposited": 200000,
       "ready": false,
       "rank": 2
@@ -2475,18 +2513,18 @@
     {
       "key": "G_ai_bettor",
       "name": "프로그램 AI (G)",
-      "bets": 42,
-      "pending": 2,
-      "staked": 83600,
-      "profit": -21310,
-      "roi_pct": -25.49,
+      "bets": 43,
+      "pending": 1,
+      "staked": 86300,
+      "profit": -24010,
+      "roi_pct": -27.82,
       "roi_ci": [
-        -55.85,
-        3.82
+        -57.08,
+        2.17
       ],
       "bankroll": 274590,
-      "pending_stakes": 4100,
-      "total_assets": 278690,
+      "pending_stakes": 1400,
+      "total_assets": 275990,
       "total_deposited": 300000,
       "ready": false,
       "rank": 3
@@ -2827,9 +2865,9 @@
       "odds": 1.4,
       "stake": 1000,
       "kickoff": "2026-12-19T20:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1400,
+      "profit": 400
     },
     {
       "gm_ts": "260150",
@@ -2838,9 +2876,9 @@
       "odds": 1.07,
       "stake": 1000,
       "kickoff": "2026-12-19T20:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1070,
+      "profit": 70
     },
     {
       "gm_ts": "260150",
@@ -2849,9 +2887,9 @@
       "odds": 1.76,
       "stake": 1000,
       "kickoff": "2026-12-19T19:45:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260150",
@@ -2860,9 +2898,9 @@
       "odds": 1.72,
       "stake": 1000,
       "kickoff": "2026-12-19T17:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1720,
+      "profit": 720
     },
     {
       "gm_ts": "260150",
@@ -2871,9 +2909,9 @@
       "odds": 2.09,
       "stake": 1000,
       "kickoff": "2026-12-19T17:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 2090,
+      "profit": 1090
     },
     {
       "gm_ts": "260150",
@@ -2882,9 +2920,9 @@
       "odds": 2.03,
       "stake": 1000,
       "kickoff": "2026-12-19T17:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 2030,
+      "profit": 1030
     },
     {
       "gm_ts": "260150",
@@ -2893,9 +2931,9 @@
       "odds": 2.26,
       "stake": 1000,
       "kickoff": "2026-12-19T17:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260150",
@@ -2904,9 +2942,9 @@
       "odds": 2.0,
       "stake": 1000,
       "kickoff": "2026-12-19T15:15:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260150",
@@ -2915,9 +2953,9 @@
       "odds": 1.31,
       "stake": 1000,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260150",
@@ -2926,9 +2964,9 @@
       "odds": 1.69,
       "stake": 1000,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1690,
+      "profit": 690
     },
     {
       "gm_ts": "260150",
@@ -2937,9 +2975,9 @@
       "odds": 1.19,
       "stake": 1000,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1190,
+      "profit": 190
     },
     {
       "gm_ts": "260150",
@@ -2948,9 +2986,9 @@
       "odds": 1.19,
       "stake": 1000,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1190,
+      "profit": 190
     },
     {
       "gm_ts": "260150",
@@ -2959,9 +2997,9 @@
       "odds": 1.7,
       "stake": 2700,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -2700
     },
     {
       "gm_ts": "260150",
@@ -2970,9 +3008,9 @@
       "odds": 1.7,
       "stake": 2700,
       "kickoff": "2026-12-19T15:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -2700
     },
     {
       "gm_ts": "260150",
@@ -2981,9 +3019,9 @@
       "odds": 1.39,
       "stake": 1000,
       "kickoff": "2026-12-19T14:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1390,
+      "profit": 390
     },
     {
       "gm_ts": "260150",
@@ -2992,9 +3030,9 @@
       "odds": 1.51,
       "stake": 1000,
       "kickoff": "2026-12-19T14:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1510,
+      "profit": 510
     },
     {
       "gm_ts": "260150",
@@ -3003,9 +3041,9 @@
       "odds": 1.79,
       "stake": 1000,
       "kickoff": "2026-12-19T14:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260150",
@@ -3014,9 +3052,9 @@
       "odds": 1.69,
       "stake": 1000,
       "kickoff": "2026-12-19T14:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "미적중",
+      "payout": 0,
+      "profit": -1000
     },
     {
       "gm_ts": "260150",
@@ -3025,9 +3063,9 @@
       "odds": 1.72,
       "stake": 1000,
       "kickoff": "2026-12-19T14:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1720,
+      "profit": 720
     },
     {
       "gm_ts": "260150",

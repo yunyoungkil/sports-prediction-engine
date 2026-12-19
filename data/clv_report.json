@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:22:28+00:00",
+  "updated_at": "2026-12-19T23:01:19+00:00",
   "rounds": [
     260126,
     260127,
@@ -27,36 +27,36 @@
     260149,
     260150
   ],
-  "matches": 5229,
-  "moved": 2181,
-  "toward_ai": 1086,
-  "away_from_ai": 1095,
-  "toward_ai_pct": 49.8,
+  "matches": 5231,
+  "moved": 2196,
+  "toward_ai": 1095,
+  "away_from_ai": 1101,
+  "toward_ai_pct": 49.9,
   "fav_toward_pct": 48.2,
   "mean_move_pp": {
-    "n": 5229,
-    "mean": -0.13181,
+    "n": 5231,
+    "mean": -0.13072,
     "ci": [
-      -0.21453,
-      -0.05338
+      -0.20972,
+      -0.05442
     ],
     "ci_iid": [
-      -0.20812,
-      -0.05862
+      -0.20602,
+      -0.05442
     ],
-    "clusters": 1936,
+    "clusters": 1937,
     "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
   },
   "by_game_type": {
     "농구 SUM": {
-      "matches": 146,
+      "matches": 147,
       "moved": 0,
       "toward_ai": 0,
       "away_from_ai": 0,
       "toward_ai_pct": null,
       "fav_toward_pct": null,
       "mean_move_pp": {
-        "n": 146,
+        "n": 147,
         "mean": 0.0,
         "ci": [
           0.0,
@@ -66,7 +66,7 @@
           0.0,
           0.0
         ],
-        "clusters": 146,
+        "clusters": 147,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
@@ -93,24 +93,24 @@
       }
     },
     "농구 언더오버": {
-      "matches": 500,
+      "matches": 501,
       "moved": 62,
       "toward_ai": 18,
       "away_from_ai": 44,
       "toward_ai_pct": 29.0,
       "fav_toward_pct": 29.0,
       "mean_move_pp": {
-        "n": 500,
-        "mean": -0.0781,
+        "n": 501,
+        "mean": -0.07795,
         "ci": [
-          -0.12371,
-          -0.03429
+          -0.12147,
+          -0.03396
         ],
         "ci_iid": [
-          -0.12205,
-          -0.03769
+          -0.12147,
+          -0.03557
         ],
-        "clusters": 499,
+        "clusters": 500,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
@@ -138,21 +138,21 @@
     },
     "축구 승무패": {
       "matches": 1404,
-      "moved": 764,
-      "toward_ai": 487,
-      "away_from_ai": 277,
-      "toward_ai_pct": 63.7,
+      "moved": 769,
+      "toward_ai": 491,
+      "away_from_ai": 278,
+      "toward_ai_pct": 63.8,
       "fav_toward_pct": 57.8,
       "mean_move_pp": {
         "n": 1404,
-        "mean": 0.27594,
+        "mean": 0.28176,
         "ci": [
-          0.15125,
-          0.40415
+          0.158,
+          0.41059
         ],
         "ci_iid": [
-          0.15478,
-          0.40128
+          0.16099,
+          0.40604
         ],
         "clusters": 1404,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
@@ -160,21 +160,21 @@
     },
     "축구 언더오버": {
       "matches": 1311,
-      "moved": 428,
-      "toward_ai": 208,
+      "moved": 430,
+      "toward_ai": 210,
       "away_from_ai": 220,
-      "toward_ai_pct": 48.6,
-      "fav_toward_pct": 50.0,
+      "toward_ai_pct": 48.8,
+      "fav_toward_pct": 50.2,
       "mean_move_pp": {
         "n": 1311,
-        "mean": -0.094,
+        "mean": -0.0914,
         "ci": [
-          -0.20118,
-          0.00676
+          -0.19878,
+          0.01121
         ],
         "ci_iid": [
-          -0.19957,
-          0.00466
+          -0.19677,
+          0.00822
         ],
         "clusters": 1311,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
@@ -182,21 +182,21 @@
     },
     "축구 핸디캡": {
       "matches": 1414,
-      "moved": 752,
-      "toward_ai": 322,
-      "away_from_ai": 430,
+      "moved": 760,
+      "toward_ai": 325,
+      "away_from_ai": 435,
       "toward_ai_pct": 42.8,
-      "fav_toward_pct": 43.8,
+      "fav_toward_pct": 43.7,
       "mean_move_pp": {
         "n": 1414,
-        "mean": -0.47564,
+        "mean": -0.48,
         "ci": [
-          -0.73374,
-          -0.2606
+          -0.73772,
+          -0.26528
         ],
         "ci_iid": [
-          -0.70235,
-          -0.27256
+          -0.70639,
+          -0.27782
         ],
         "clusters": 1047,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
@@ -238,10 +238,10 @@
     },
     "E_market_fav": {
       "n": 850,
-      "mean": 0.42252,
+      "mean": 0.4268,
       "ci": [
-        0.05485,
-        0.80048
+        0.0556,
+        0.80022
       ]
     },
     "G_ai_bettor": {
