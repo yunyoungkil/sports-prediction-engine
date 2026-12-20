@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:03:43+00:00",
+  "updated_at": "2026-12-20T03:01:22+00:00",
   "rounds": [
     260126,
     260127,
@@ -27,36 +27,36 @@
     260149,
     260150
   ],
-  "matches": 5235,
-  "moved": 2196,
+  "matches": 5237,
+  "moved": 2197,
   "toward_ai": 1095,
-  "away_from_ai": 1101,
-  "toward_ai_pct": 49.9,
-  "fav_toward_pct": 48.2,
+  "away_from_ai": 1102,
+  "toward_ai_pct": 49.8,
+  "fav_toward_pct": 48.3,
   "mean_move_pp": {
-    "n": 5235,
-    "mean": -0.13062,
+    "n": 5237,
+    "mean": -0.13063,
     "ci": [
-      -0.21428,
-      -0.05344
+      -0.21014,
+      -0.05191
     ],
     "ci_iid": [
-      -0.21311,
-      -0.05494
+      -0.21014,
+      -0.05564
     ],
-    "clusters": 1939,
+    "clusters": 1940,
     "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
   },
   "by_game_type": {
     "농구 SUM": {
-      "matches": 149,
+      "matches": 150,
       "moved": 0,
       "toward_ai": 0,
       "away_from_ai": 0,
       "toward_ai_pct": null,
       "fav_toward_pct": null,
       "mean_move_pp": {
-        "n": 149,
+        "n": 150,
         "mean": 0.0,
         "ci": [
           0.0,
@@ -66,7 +66,7 @@
           0.0,
           0.0
         ],
-        "clusters": 149,
+        "clusters": 150,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
@@ -93,24 +93,24 @@
       }
     },
     "농구 언더오버": {
-      "matches": 503,
-      "moved": 62,
+      "matches": 504,
+      "moved": 63,
       "toward_ai": 18,
-      "away_from_ai": 44,
-      "toward_ai_pct": 29.0,
-      "fav_toward_pct": 29.0,
+      "away_from_ai": 45,
+      "toward_ai_pct": 28.6,
+      "fav_toward_pct": 30.2,
       "mean_move_pp": {
-        "n": 503,
-        "mean": -0.07764,
+        "n": 504,
+        "mean": -0.07805,
         "ci": [
-          -0.12329,
-          -0.03322
+          -0.12167,
+          -0.03417
         ],
         "ci_iid": [
-          -0.12123,
-          -0.03356
+          -0.12135,
+          -0.03417
         ],
-        "clusters": 502,
+        "clusters": 503,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
