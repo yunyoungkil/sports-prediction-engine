@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T06:12:09+00:00",
+  "updated_at": "2026-12-21T07:01:16+00:00",
   "stake_unit": 1000,
   "strategies": {
     "A_gem_single": {
       "label": "A. 💎 단일",
       "bets": 0,
       "hits": 0,
-      "pending": 1,
+      "pending": 2,
       "staked": 0,
       "returned": 0,
       "profit": 0,
@@ -296,7 +296,7 @@
       "label": "E. 배당 1순위 단일 (기준선)",
       "bets": 867,
       "hits": 479,
-      "pending": 2,
+      "pending": 6,
       "staked": 867000,
       "returned": 783430,
       "profit": -83570,
@@ -2059,14 +2059,14 @@
       "verdict": "판단 보류 (표본 부족)",
       "bankroll": 100000,
       "start_bankroll": 100000,
-      "rounds_planned": 22,
-      "rounds_skipped": 22
+      "rounds_planned": 23,
+      "rounds_skipped": 23
     },
     "G_ai_bettor": {
       "label": "G. 자율 AI 베터 (월 10만 원 · 주력 안정 + 소액 복권)",
       "bets": 43,
       "hits": 14,
-      "pending": 1,
+      "pending": 3,
       "staked": 86300,
       "returned": 62290,
       "profit": -24010,
@@ -2164,10 +2164,10 @@
         86300
       ],
       "verdict": "판단 보류 (표본 부족)",
-      "bankroll": 274590,
+      "bankroll": 272290,
       "total_deposited": 300000,
       "months_funded": 3,
-      "pending_stakes": 1400,
+      "pending_stakes": 3700,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -2211,7 +2211,7 @@
       "label": "G-본능 (G와 같은 경기 · 이기면 판돈 키우고 지면 고배당, 비교용)",
       "bets": 43,
       "hits": 14,
-      "pending": 1,
+      "pending": 3,
       "staked": 101400,
       "returned": 73140,
       "profit": -28260,
@@ -2309,10 +2309,10 @@
         101400
       ],
       "verdict": "판단 보류 (표본 부족)",
-      "bankroll": 270340,
+      "bankroll": 267040,
       "total_deposited": 300000,
       "months_funded": 3,
-      "pending_stakes": 1400,
+      "pending_stakes": 4700,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -2352,7 +2352,7 @@
         "verdict": "판단 보류 (표본 부족)"
       },
       "instinct_rounds": {
-        "win_boost": 10,
+        "win_boost": 11,
         "chase": 9
       }
     },
@@ -2560,7 +2560,7 @@
       "key": "G_ai_bettor",
       "name": "프로그램 AI (G)",
       "bets": 43,
-      "pending": 1,
+      "pending": 3,
       "staked": 86300,
       "profit": -24010,
       "roi_pct": -27.82,
@@ -2568,8 +2568,8 @@
         -57.08,
         2.17
       ],
-      "bankroll": 274590,
-      "pending_stakes": 1400,
+      "bankroll": 272290,
+      "pending_stakes": 3700,
       "total_assets": 275990,
       "total_deposited": 300000,
       "ready": false,
@@ -2596,6 +2596,105 @@
     }
   ],
   "details": [
+    {
+      "gm_ts": "260151",
+      "strategy": "E_market_fav",
+      "legs": "인테르나치오날레 밀라노 승 1.65",
+      "odds": 1.65,
+      "stake": 1000,
+      "kickoff": "2026-12-22T20:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260151",
+      "strategy": "G_ai_bettor",
+      "legs": "인테르나치오날레 밀라노 승 1.65 × 아틀레틱 빌바오 승 1.79",
+      "odds": 3.0,
+      "stake": 1200,
+      "kickoff": "2026-12-22T20:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260151",
+      "strategy": "G_instinct",
+      "legs": "인테르나치오날레 밀라노 승 1.65 × 아틀레틱 빌바오 승 1.79",
+      "odds": 3.0,
+      "stake": 1700,
+      "kickoff": "2026-12-22T20:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260151",
+      "strategy": "E_market_fav",
+      "legs": "첼시 승 1.93",
+      "odds": 1.93,
+      "stake": 1000,
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260151",
+      "strategy": "E_market_fav",
+      "legs": "아틀레틱 빌바오 승 1.79",
+      "odds": 1.79,
+      "stake": 1000,
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260151",
+      "strategy": "G_ai_bettor",
+      "legs": "맥아서FC vs 센트럴코스트 매리너스 무 3.70 × 첼시 vs 애스턴 빌라 무 3.65",
+      "odds": 13.5,
+      "stake": 1100,
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260151",
+      "strategy": "G_instinct",
+      "legs": "맥아서FC vs 센트럴코스트 매리너스 무 3.70 × 첼시 vs 애스턴 빌라 무 3.65",
+      "odds": 13.5,
+      "stake": 1600,
+      "kickoff": "2026-12-21T20:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260151",
+      "strategy": "A_gem_single",
+      "legs": "맥아서FC vs 센트럴코스트 매리너스 무 3.70",
+      "odds": 3.7,
+      "stake": 1000,
+      "kickoff": "2026-12-21T08:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260151",
+      "strategy": "E_market_fav",
+      "legs": "맥아서FC 승 1.64",
+      "odds": 1.64,
+      "stake": 1000,
+      "kickoff": "2026-12-21T08:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
     {
       "gm_ts": "260150",
       "strategy": "A_gem_single",
