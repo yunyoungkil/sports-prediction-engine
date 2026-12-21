@@ -1,4 +1,275 @@
 {
   "gm_ts": "260151",
-  "bets": []
+  "bets": [
+    {
+      "strategy": "A_gem_single",
+      "legs": [
+        {
+          "seq": "9925",
+          "key": "draw",
+          "odds": 3.7,
+          "match_time": "26.12.21 (월) 17:00",
+          "home_team": "맥아서FC",
+          "away_team": "센트럴코스트 매리너스",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "무승부"
+        }
+      ],
+      "ev_ai": 0.0105,
+      "combined_odds": 3.7,
+      "stake": 1000,
+      "bet_id": "A_gem_single:9925d",
+      "created_at": "2026-12-21T06:12:12+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9925",
+          "key": "home_win",
+          "odds": 1.64,
+          "match_time": "26.12.21 (월) 17:00",
+          "home_team": "맥아서FC",
+          "away_team": "센트럴코스트 매리너스",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맥아서FC 승"
+        }
+      ],
+      "combined_odds": 1.64,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9925h",
+      "created_at": "2026-12-21T06:12:12+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9939",
+          "key": "home_win",
+          "odds": 1.93,
+          "match_time": "26.12.22 (화) 05:00",
+          "home_team": "첼시",
+          "away_team": "애스턴 빌라",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "첼시 승"
+        }
+      ],
+      "combined_odds": 1.93,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9939h",
+      "created_at": "2026-12-21T06:12:12+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "9944",
+          "key": "home_win",
+          "odds": 1.79,
+          "match_time": "26.12.22 (화) 05:00",
+          "home_team": "아틀레틱 빌바오",
+          "away_team": "레알 베티스",
+          "league": "스페인 라리가",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "아틀레틱 빌바오 승"
+        }
+      ],
+      "combined_odds": 1.79,
+      "stake": 1000,
+      "bet_id": "E_market_fav:9944h",
+      "created_at": "2026-12-21T06:12:12+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "3",
+          "key": "home_win",
+          "odds": 1.65,
+          "match_time": "26.12.23 (수) 05:00",
+          "home_team": "인테르나치오날레 밀라노",
+          "away_team": "SS라치오",
+          "league": "이탈리아 슈퍼컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "인테르나치오날레 밀라노 승"
+        }
+      ],
+      "combined_odds": 1.65,
+      "stake": 1000,
+      "bet_id": "E_market_fav:3h",
+      "created_at": "2026-12-21T06:12:12+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "3",
+          "key": "home_win",
+          "odds": 1.65,
+          "match_time": "26.12.23 (수) 05:00",
+          "home_team": "인테르나치오날레 밀라노",
+          "away_team": "SS라치오",
+          "league": "이탈리아 슈퍼컵"
+        },
+        {
+          "seq": "9944",
+          "key": "home_win",
+          "odds": 1.79,
+          "match_time": "26.12.22 (화) 05:00",
+          "home_team": "아틀레틱 빌바오",
+          "away_team": "레알 베티스",
+          "league": "스페인 라리가"
+        }
+      ],
+      "combined_odds": 3.0,
+      "stake": 1200,
+      "ev_ai": -0.1663,
+      "p_ai": 0.2779,
+      "edge": 0.0412,
+      "stake_mult": 0.91,
+      "wallet_before": 274590,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:3h+9944h",
+      "ai_note": "주력 · 이번 달 밑천 70,000원 · 잔고 274,590원 중 1,200원 · 경기당 AI 우위 +4.1% → 판돈 ×0.9 · AI 기대수익 -16.6% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "260151",
+      "created_at": "2026-12-21T06:12:12+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "9925",
+          "key": "draw",
+          "odds": 3.7,
+          "match_time": "26.12.21 (월) 17:00",
+          "home_team": "맥아서FC",
+          "away_team": "센트럴코스트 매리너스",
+          "league": "호주 A리그"
+        },
+        {
+          "seq": "9939",
+          "key": "draw",
+          "odds": 3.65,
+          "match_time": "26.12.22 (화) 05:00",
+          "home_team": "첼시",
+          "away_team": "애스턴 빌라",
+          "league": "잉글랜드 프리미어리그"
+        }
+      ],
+      "combined_odds": 13.5,
+      "stake": 1100,
+      "ev_ai": -0.1089,
+      "p_ai": 0.066,
+      "edge": 0.0855,
+      "stake_mult": 2.06,
+      "wallet_before": 274590,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:9925d+9939d",
+      "ai_note": "복권 · 이번 달 밑천 70,000원 · 잔고 274,590원 중 1,100원 · 경기당 AI 우위 +8.5% → 판돈 ×2.1 · AI 기대수익 -10.9% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "260151",
+      "created_at": "2026-12-21T06:12:12+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "3",
+          "key": "home_win",
+          "odds": 1.65,
+          "match_time": "26.12.23 (수) 05:00",
+          "home_team": "인테르나치오날레 밀라노",
+          "away_team": "SS라치오",
+          "league": "이탈리아 슈퍼컵"
+        },
+        {
+          "seq": "9944",
+          "key": "home_win",
+          "odds": 1.79,
+          "match_time": "26.12.22 (화) 05:00",
+          "home_team": "아틀레틱 빌바오",
+          "away_team": "레알 베티스",
+          "league": "스페인 라리가"
+        }
+      ],
+      "combined_odds": 3.0,
+      "stake": 1700,
+      "ev_ai": -0.1663,
+      "p_ai": 0.2779,
+      "edge": 0.0412,
+      "stake_mult": 0.91,
+      "wallet_before": 270340,
+      "mode": "normal",
+      "bet_id": "G_instinct:3h+9944h",
+      "ai_note": "본능: 지난 회차를 이겨서 판돈 ×1.4 · 주력 · 이번 달 밑천 70,000원 · 잔고 270,340원 중 1,700원 · 경기당 AI 우위 +4.1% → 판돈 ×0.9 · AI 기대수익 -16.6% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.4,
+      "instinct": "win_boost",
+      "gm_ts": "260151",
+      "created_at": "2026-12-21T06:12:12+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "9925",
+          "key": "draw",
+          "odds": 3.7,
+          "match_time": "26.12.21 (월) 17:00",
+          "home_team": "맥아서FC",
+          "away_team": "센트럴코스트 매리너스",
+          "league": "호주 A리그"
+        },
+        {
+          "seq": "9939",
+          "key": "draw",
+          "odds": 3.65,
+          "match_time": "26.12.22 (화) 05:00",
+          "home_team": "첼시",
+          "away_team": "애스턴 빌라",
+          "league": "잉글랜드 프리미어리그"
+        }
+      ],
+      "combined_odds": 13.5,
+      "stake": 1600,
+      "ev_ai": -0.1089,
+      "p_ai": 0.066,
+      "edge": 0.0855,
+      "stake_mult": 2.06,
+      "wallet_before": 270340,
+      "mode": "normal",
+      "bet_id": "G_instinct:9925d+9939d",
+      "ai_note": "본능: 지난 회차를 이겨서 판돈 ×1.4 · 복권 · 이번 달 밑천 70,000원 · 잔고 270,340원 중 1,600원 · 경기당 AI 우위 +8.5% → 판돈 ×2.1 · AI 기대수익 -10.9% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.4,
+      "instinct": "win_boost",
+      "gm_ts": "260151",
+      "created_at": "2026-12-21T06:12:12+00:00"
+    }
+  ],
+  "f_plan": {
+    "games": 4,
+    "candidates": 64,
+    "bets": 0,
+    "bankroll": 100000,
+    "staked": 0,
+    "at": "2026-12-21T06:12:12+00:00"
+  }
 }
