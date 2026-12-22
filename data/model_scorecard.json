@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T03:01:09+00:00",
-  "graded_matches": 5103,
+  "updated_at": "2026-12-22T05:01:17+00:00",
+  "graded_matches": 5119,
   "rounds": [
     260126,
     260127,
@@ -30,14 +30,14 @@
     260151
   ],
   "ci_method": "회차 단위 부트스트랩",
-  "model_ll": 0.8273,
-  "market_ll": 0.8275,
-  "ll_diff": -0.0001,
+  "model_ll": 0.8269,
+  "market_ll": 0.827,
+  "ll_diff": -0.0002,
   "ll_diff_ci": [
     -0.0018,
     0.0016
   ],
-  "hit_rate_top_pick": 55.8,
+  "hit_rate_top_pick": 55.9,
   "value_bets": 1,
   "roi_pct": -100.0,
   "roi_ci_low": -100.0,
@@ -48,21 +48,21 @@
   "gem_roi_ci_low": -100.0,
   "gem_roi_ci_high": -100.0,
   "prob_sources": {
-    "betman_markets": 3753,
-    "betman_corrector": 1350
+    "betman_corrector": 1350,
+    "betman_markets": 3769
   },
   "by_game_type": {
     "농구 SUM": {
-      "n": 168,
-      "ll_diff": 0.0001,
+      "n": 176,
+      "ll_diff": -0.0001,
       "ll_diff_ci": [
-        -0.0026,
-        0.0029
+        -0.0028,
+        0.0025
       ],
-      "fixtures": 168,
+      "fixtures": 176,
       "ll_diff_ci_fixture": [
-        -0.0026,
-        0.0029
+        -0.0028,
+        0.0025
       ]
     },
     "농구 승패": {
@@ -79,16 +79,16 @@
       ]
     },
     "농구 언더오버": {
-      "n": 512,
-      "ll_diff": -0.0006,
+      "n": 520,
+      "ll_diff": -0.0007,
       "ll_diff_ci": [
-        -0.0023,
-        0.001
+        -0.0022,
+        0.0008
       ],
-      "fixtures": 511,
+      "fixtures": 519,
       "ll_diff_ci_fixture": [
         -0.0023,
-        0.001
+        0.0009
       ]
     },
     "축구 소수핸디캡": {
@@ -144,7 +144,7 @@
       ]
     }
   },
-  "fixtures": 1894,
+  "fixtures": 1902,
   "by_model_version": [
     {
       "source": "betman_corrector",
@@ -577,42 +577,62 @@
         260150,
         260151
       ],
-      "n": 384,
-      "ll_diff": 0.0002,
+      "n": 394,
+      "ll_diff": 0.0,
+      "ll_diff_ci": [
+        -0.0105,
+        0.0053
+      ],
+      "fixtures": 171,
+      "ll_diff_ci_fixture": [
+        -0.0049,
+        0.0058
+      ]
+    },
+    {
+      "source": "betman_markets",
+      "version": "betman_shin:2026-12-22T00:44:18+00:00",
+      "family": "betman_shin",
+      "trained_at": "2026-12-22T00:44:18+00:00",
+      "rounds": [
+        260151
+      ],
+      "n": 6,
+      "ll_diff": 0.0003,
       "ll_diff_ci": [
         -0.012,
-        0.0055
+        0.0125
       ],
-      "fixtures": 166,
+      "fixtures": 3,
       "ll_diff_ci_fixture": [
-        -0.0052,
-        0.0059
+        -0.0182,
+        0.0184
       ]
     }
   ],
   "calibration_metrics": {
-    "n": 5103,
-    "brier_ai": 0.528,
+    "n": 5119,
+    "brier_ai": 0.5279,
     "brier_market": 0.5281,
     "brier_diff": -0.0001,
     "brier_diff_ci": [
       -0.0011,
       0.0009
     ],
-    "ece_ai": 0.42,
+    "ece_ai": 0.4,
     "ece_market": 0.86
   },
   "calibration_by_game_type": {
     "농구 SUM": {
-      "n": 168,
-      "brier_ai": 0.5001,
+      "n": 176,
+      "brier_ai": 0.4999,
       "brier_market": 0.5,
-      "brier_diff": 0.0001,
+      "brier_diff": -0.0001,
       "brier_diff_ci": [
-        -0.0026,
-        0.0029
+        -0.0028,
+        0.0025
       ],
-      "ece_ai": 0.3,
+      "ece_ai": 0.2,
       "ece_market": 0.0
     },
     "농구 승패": {
@@ -628,16 +648,16 @@
       "ece_market": 3.14
     },
     "농구 언더오버": {
-      "n": 512,
-      "brier_ai": 0.4994,
+      "n": 520,
+      "brier_ai": 0.4993,
       "brier_market": 0.5,
-      "brier_diff": -0.0006,
+      "brier_diff": -0.0007,
       "brier_diff_ci": [
         -0.0023,
-        0.001
+        0.0009
       ],
-      "ece_ai": 1.0,
-      "ece_market": 0.68
+      "ece_ai": 1.1,
+      "ece_market": 0.76
     },
     "축구 소수핸디캡": {
       "n": 144,
@@ -776,13 +796,13 @@
       },
       {
         "range": "40~50%",
-        "n": 2708,
+        "n": 2724,
         "said_pct": 46.0,
-        "happened_pct": 46.3
+        "happened_pct": 46.2
       },
       {
         "range": "50~60%",
-        "n": 2638,
+        "n": 2654,
         "said_pct": 53.9,
         "happened_pct": 53.4
       },
@@ -838,13 +858,13 @@
       },
       {
         "range": "40~50%",
-        "n": 2610,
+        "n": 2617,
         "said_pct": 45.7,
         "happened_pct": 46.4
       },
       {
         "range": "50~60%",
-        "n": 3065,
+        "n": 3090,
         "said_pct": 53.3,
         "happened_pct": 53.5
       },
@@ -1720,10 +1740,10 @@
     },
     {
       "date": "2026-12-22",
-      "graded_matches": 5103,
-      "model_ll": 0.8273,
-      "market_ll": 0.8275,
-      "ll_diff": -0.0001,
+      "graded_matches": 5119,
+      "model_ll": 0.8269,
+      "market_ll": 0.827,
+      "ll_diff": -0.0002,
       "ll_diff_ci": [
         -0.0018,
         0.0016
