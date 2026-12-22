@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:34:39+00:00",
+  "updated_at": "2026-12-22T11:01:17+00:00",
   "rounds": [
     260126,
     260127,
@@ -28,36 +28,36 @@
     260150,
     260151
   ],
-  "matches": 5444,
+  "matches": 5450,
   "moved": 2252,
   "toward_ai": 1125,
   "away_from_ai": 1127,
   "toward_ai_pct": 50.0,
   "fav_toward_pct": 48.1,
   "mean_move_pp": {
-    "n": 5444,
-    "mean": -0.12402,
+    "n": 5450,
+    "mean": -0.12388,
     "ci": [
-      -0.20227,
-      -0.04906
+      -0.20573,
+      -0.05197
     ],
     "ci_iid": [
-      -0.19984,
-      -0.05119
+      -0.19971,
+      -0.05448
     ],
-    "clusters": 2013,
+    "clusters": 2016,
     "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
   },
   "by_game_type": {
     "농구 SUM": {
-      "matches": 185,
+      "matches": 186,
       "moved": 0,
       "toward_ai": 0,
       "away_from_ai": 0,
       "toward_ai_pct": null,
       "fav_toward_pct": null,
       "mean_move_pp": {
-        "n": 185,
+        "n": 186,
         "mean": 0.0,
         "ci": [
           0.0,
@@ -67,7 +67,7 @@
           0.0,
           0.0
         ],
-        "clusters": 185,
+        "clusters": 186,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
@@ -94,24 +94,68 @@
       }
     },
     "농구 언더오버": {
-      "matches": 539,
+      "matches": 540,
       "moved": 69,
       "toward_ai": 19,
       "away_from_ai": 50,
       "toward_ai_pct": 27.5,
       "fav_toward_pct": 30.4,
       "mean_move_pp": {
-        "n": 539,
-        "mean": -0.08719,
+        "n": 540,
+        "mean": -0.08702,
         "ci": [
-          -0.13094,
-          -0.04457
+          -0.12992,
+          -0.04499
         ],
         "ci_iid": [
-          -0.12881,
-          -0.0462
+          -0.12843,
+          -0.04574
         ],
-        "clusters": 538,
+        "clusters": 539,
+        "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
+      }
+    },
+    "배구 세트핸디캡": {
+      "matches": 2,
+      "moved": 0,
+      "toward_ai": 0,
+      "away_from_ai": 0,
+      "toward_ai_pct": null,
+      "fav_toward_pct": null,
+      "mean_move_pp": {
+        "n": 2,
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "ci_iid": [
+          0.0,
+          0.0
+        ],
+        "clusters": 2,
+        "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
+      }
+    },
+    "배구 언더오버": {
+      "matches": 2,
+      "moved": 0,
+      "toward_ai": 0,
+      "away_from_ai": 0,
+      "toward_ai_pct": null,
+      "fav_toward_pct": null,
+      "mean_move_pp": {
+        "n": 2,
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "ci_iid": [
+          0.0,
+          0.0
+        ],
+        "clusters": 2,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
