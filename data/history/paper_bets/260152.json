@@ -1,0 +1,253 @@
+{
+  "gm_ts": "260152",
+  "bets": [
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "19",
+          "key": "home_win",
+          "odds": 2.19,
+          "match_time": "26.12.23 (수) 18:30",
+          "home_team": "FC마치다 젤비아",
+          "away_team": "가시와 레이솔",
+          "league": "일본 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "FC마치다 젤비아 승"
+        }
+      ],
+      "combined_odds": 2.19,
+      "stake": 1000,
+      "bet_id": "E_market_fav:19h",
+      "created_at": "2026-12-22T23:05:08+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "23",
+          "key": "home_win",
+          "odds": 1.65,
+          "match_time": "26.12.23 (수) 18:30",
+          "home_team": "산프레체 히로시마",
+          "away_team": "감바 오사카",
+          "league": "일본 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "산프레체 히로시마 승"
+        }
+      ],
+      "combined_odds": 1.65,
+      "stake": 1000,
+      "bet_id": "E_market_fav:23h",
+      "created_at": "2026-12-22T23:05:08+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "27",
+          "key": "away_win",
+          "odds": 1.63,
+          "match_time": "26.12.23 (수) 19:00",
+          "home_team": "시미즈 에스펄스",
+          "away_team": "가시마 앤틀러스",
+          "league": "일본 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "가시마 앤틀러스 승"
+        }
+      ],
+      "combined_odds": 1.63,
+      "stake": 1000,
+      "bet_id": "E_market_fav:27a",
+      "created_at": "2026-12-22T23:05:08+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "31",
+          "key": "away_win",
+          "odds": 2.07,
+          "match_time": "26.12.23 (수) 19:00",
+          "home_team": "요코하마FC",
+          "away_team": "요코하마 F마리노스",
+          "league": "일본 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "요코하마 F마리노스 승"
+        }
+      ],
+      "combined_odds": 2.07,
+      "stake": 1000,
+      "bet_id": "E_market_fav:31a",
+      "created_at": "2026-12-22T23:05:08+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "23",
+          "key": "home_win",
+          "odds": 1.65,
+          "match_time": "26.12.23 (수) 18:30",
+          "home_team": "산프레체 히로시마",
+          "away_team": "감바 오사카",
+          "league": "일본 FA컵"
+        },
+        {
+          "seq": "27",
+          "key": "away_win",
+          "odds": 1.63,
+          "match_time": "26.12.23 (수) 19:00",
+          "home_team": "시미즈 에스펄스",
+          "away_team": "가시마 앤틀러스",
+          "league": "일본 FA컵"
+        }
+      ],
+      "combined_odds": 2.7,
+      "stake": 2300,
+      "ev_ai": -0.1081,
+      "p_ai": 0.3303,
+      "edge": 0.0717,
+      "stake_mult": 1.65,
+      "wallet_before": 272290,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:23h+27a",
+      "ai_note": "주력 · 이번 달 밑천 70,000원 · 잔고 272,290원 중 2,300원 · 경기당 AI 우위 +7.2% → 판돈 ×1.7 · AI 기대수익 -10.8% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "260152",
+      "created_at": "2026-12-22T23:05:08+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "31",
+          "key": "away_win",
+          "odds": 2.07,
+          "match_time": "26.12.23 (수) 19:00",
+          "home_team": "요코하마FC",
+          "away_team": "요코하마 F마리노스",
+          "league": "일본 FA컵"
+        },
+        {
+          "seq": "19",
+          "key": "home_win",
+          "odds": 2.19,
+          "match_time": "26.12.23 (수) 18:30",
+          "home_team": "FC마치다 젤비아",
+          "away_team": "가시와 레이솔",
+          "league": "일본 FA컵"
+        }
+      ],
+      "combined_odds": 4.6,
+      "stake": 500,
+      "ev_ai": -0.149,
+      "p_ai": 0.185,
+      "edge": 0.0403,
+      "stake_mult": 0.9,
+      "wallet_before": 272290,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:31a+19h",
+      "ai_note": "복권 · 이번 달 밑천 70,000원 · 잔고 272,290원 중 500원 · 경기당 AI 우위 +4.0% → 판돈 ×0.9 · AI 기대수익 -14.9% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "260152",
+      "created_at": "2026-12-22T23:05:08+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "23",
+          "key": "home_win",
+          "odds": 1.65,
+          "match_time": "26.12.23 (수) 18:30",
+          "home_team": "산프레체 히로시마",
+          "away_team": "감바 오사카",
+          "league": "일본 FA컵"
+        },
+        {
+          "seq": "27",
+          "key": "away_win",
+          "odds": 1.63,
+          "match_time": "26.12.23 (수) 19:00",
+          "home_team": "시미즈 에스펄스",
+          "away_team": "가시마 앤틀러스",
+          "league": "일본 FA컵"
+        }
+      ],
+      "combined_odds": 2.7,
+      "stake": 2300,
+      "ev_ai": -0.1081,
+      "p_ai": 0.3303,
+      "edge": 0.0717,
+      "stake_mult": 1.65,
+      "wallet_before": 267040,
+      "mode": "normal",
+      "bet_id": "G_instinct:23h+27a",
+      "ai_note": "주력 · 이번 달 밑천 70,000원 · 잔고 267,040원 중 2,300원 · 경기당 AI 우위 +7.2% → 판돈 ×1.7 · AI 기대수익 -10.8% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.0,
+      "instinct": "",
+      "gm_ts": "260152",
+      "created_at": "2026-12-22T23:05:08+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "31",
+          "key": "away_win",
+          "odds": 2.07,
+          "match_time": "26.12.23 (수) 19:00",
+          "home_team": "요코하마FC",
+          "away_team": "요코하마 F마리노스",
+          "league": "일본 FA컵"
+        },
+        {
+          "seq": "19",
+          "key": "home_win",
+          "odds": 2.19,
+          "match_time": "26.12.23 (수) 18:30",
+          "home_team": "FC마치다 젤비아",
+          "away_team": "가시와 레이솔",
+          "league": "일본 FA컵"
+        }
+      ],
+      "combined_odds": 4.6,
+      "stake": 500,
+      "ev_ai": -0.149,
+      "p_ai": 0.185,
+      "edge": 0.0403,
+      "stake_mult": 0.9,
+      "wallet_before": 267040,
+      "mode": "normal",
+      "bet_id": "G_instinct:31a+19h",
+      "ai_note": "복권 · 이번 달 밑천 70,000원 · 잔고 267,040원 중 500원 · 경기당 AI 우위 +4.0% → 판돈 ×0.9 · AI 기대수익 -14.9% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.0,
+      "instinct": "",
+      "gm_ts": "260152",
+      "created_at": "2026-12-22T23:05:08+00:00"
+    }
+  ],
+  "f_plan": {
+    "games": 4,
+    "candidates": 64,
+    "bets": 0,
+    "bankroll": 100000,
+    "staked": 0,
+    "at": "2026-12-22T23:05:08+00:00"
+  }
+}
