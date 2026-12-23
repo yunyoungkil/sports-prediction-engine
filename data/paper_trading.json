@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:05:04+00:00",
+  "updated_at": "2026-12-23T00:39:37+00:00",
   "stake_unit": 1000,
   "strategies": {
     "A_gem_single": {
@@ -304,7 +304,7 @@
       "label": "E. 배당 1순위 단일 (기준선)",
       "bets": 872,
       "hits": 480,
-      "pending": 5,
+      "pending": 9,
       "staked": 872000,
       "returned": 785220,
       "profit": -86780,
@@ -2077,14 +2077,14 @@
       "verdict": "판단 보류 (표본 부족)",
       "bankroll": 100000,
       "start_bankroll": 100000,
-      "rounds_planned": 23,
-      "rounds_skipped": 23
+      "rounds_planned": 24,
+      "rounds_skipped": 24
     },
     "G_ai_bettor": {
       "label": "G. 자율 AI 베터 (월 10만 원 · 주력 안정 + 소액 복권)",
       "bets": 46,
       "hits": 14,
-      "pending": 0,
+      "pending": 2,
       "staked": 90000,
       "returned": 62290,
       "profit": -27710,
@@ -2188,10 +2188,10 @@
         90000
       ],
       "verdict": "판단 보류 (표본 부족)",
-      "bankroll": 272290,
+      "bankroll": 269490,
       "total_deposited": 300000,
       "months_funded": 3,
-      "pending_stakes": 0,
+      "pending_stakes": 2800,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -2235,7 +2235,7 @@
       "label": "G-본능 (G와 같은 경기 · 이기면 판돈 키우고 지면 고배당, 비교용)",
       "bets": 46,
       "hits": 14,
-      "pending": 0,
+      "pending": 2,
       "staked": 106100,
       "returned": 73140,
       "profit": -32960,
@@ -2339,10 +2339,10 @@
         106100
       ],
       "verdict": "판단 보류 (표본 부족)",
-      "bankroll": 267040,
+      "bankroll": 264240,
       "total_deposited": 300000,
       "months_funded": 3,
-      "pending_stakes": 0,
+      "pending_stakes": 2800,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -2590,7 +2590,7 @@
       "key": "G_ai_bettor",
       "name": "프로그램 AI (G)",
       "bets": 46,
-      "pending": 0,
+      "pending": 2,
       "staked": 90000,
       "profit": -27710,
       "roi_pct": -30.79,
@@ -2598,8 +2598,8 @@
         -59.23,
         -2.88
       ],
-      "bankroll": 272290,
-      "pending_stakes": 0,
+      "bankroll": 269490,
+      "pending_stakes": 2800,
       "total_assets": 272290,
       "total_deposited": 300000,
       "ready": false,
@@ -2626,6 +2626,94 @@
     }
   ],
   "details": [
+    {
+      "gm_ts": "260152",
+      "strategy": "E_market_fav",
+      "legs": "가시마 앤틀러스 승(원정) 1.63",
+      "odds": 1.63,
+      "stake": 1000,
+      "kickoff": "2026-12-23T10:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260152",
+      "strategy": "E_market_fav",
+      "legs": "요코하마 F마리노스 승(원정) 2.07",
+      "odds": 2.07,
+      "stake": 1000,
+      "kickoff": "2026-12-23T10:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260152",
+      "strategy": "G_ai_bettor",
+      "legs": "산프레체 히로시마 승 1.65 × 가시마 앤틀러스 승(원정) 1.63",
+      "odds": 2.7,
+      "stake": 2300,
+      "kickoff": "2026-12-23T10:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260152",
+      "strategy": "G_ai_bettor",
+      "legs": "요코하마 F마리노스 승(원정) 2.07 × FC마치다 젤비아 승 2.19",
+      "odds": 4.6,
+      "stake": 500,
+      "kickoff": "2026-12-23T10:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260152",
+      "strategy": "G_instinct",
+      "legs": "산프레체 히로시마 승 1.65 × 가시마 앤틀러스 승(원정) 1.63",
+      "odds": 2.7,
+      "stake": 2300,
+      "kickoff": "2026-12-23T10:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260152",
+      "strategy": "G_instinct",
+      "legs": "요코하마 F마리노스 승(원정) 2.07 × FC마치다 젤비아 승 2.19",
+      "odds": 4.6,
+      "stake": 500,
+      "kickoff": "2026-12-23T10:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260152",
+      "strategy": "E_market_fav",
+      "legs": "FC마치다 젤비아 승 2.19",
+      "odds": 2.19,
+      "stake": 1000,
+      "kickoff": "2026-12-23T09:30:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "260152",
+      "strategy": "E_market_fav",
+      "legs": "산프레체 히로시마 승 1.65",
+      "odds": 1.65,
+      "stake": 1000,
+      "kickoff": "2026-12-23T09:30:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
     {
       "gm_ts": "260151",
       "strategy": "E_market_fav",
