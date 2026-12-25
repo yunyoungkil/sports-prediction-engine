@@ -20,7 +20,7 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "고양소노 스카이거너스",
     "away_team": "울산현대모비스 피버스",
@@ -251,7 +251,7 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "고양소노 스카이거너스",
     "away_team": "울산현대모비스 피버스",
@@ -482,7 +482,7 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "고양소노 스카이거너스",
     "away_team": "울산현대모비스 피버스",
@@ -700,20 +700,20 @@
     "league": "KBL",
     "game_type": "농구 언더오버",
     "category": "언더오버",
-    "category_label": "언더/오버 (기준 171.5)",
+    "category_label": "언더/오버 (기준 169.5)",
     "selection_labels": {
-      "home_win": "언더 (< 171.5)",
+      "home_win": "언더 (< 169.5)",
       "draw": "-",
-      "away_win": "오버 (> 171.5)"
+      "away_win": "오버 (> 169.5)"
     },
     "is_single": true,
-    "line": 171.5,
+    "line": 169.5,
     "match_time": "26.12.25 (금) 14:00",
     "close_time": 1798174800000,
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "고양소노 스카이거너스",
     "away_team": "울산현대모비스 피버스",
@@ -722,7 +722,23 @@
       "draw": 0.0,
       "away_win": 1.78
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 13:32:46",
+        "from": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "to": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "line_from": 171.5,
+        "line_to": 169.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
       "home_win": 1.78,
@@ -756,8 +772,8 @@
         "away_win": -0.1258
       },
       "best_selection": "home_win",
-      "best_selection_name": "[단통 ⚡] 언더 (< 171.5)",
-      "raw_selection_name": "언더 (< 171.5)",
+      "best_selection_name": "[단통 ⚡] 언더 (< 169.5)",
+      "raw_selection_name": "언더 (< 169.5)",
       "best_ev": -0.0942,
       "best_ev_pct": "-9.4%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
@@ -944,7 +960,7 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "고양소노 스카이거너스",
     "away_team": "울산현대모비스 피버스",
@@ -1175,7 +1191,7 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "창원LG 세이커스",
     "away_team": "대구한국가스공사 페가수스",
@@ -1406,7 +1422,7 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "창원LG 세이커스",
     "away_team": "대구한국가스공사 페가수스",
@@ -1637,7 +1653,7 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "창원LG 세이커스",
     "away_team": "대구한국가스공사 페가수스",
@@ -1868,7 +1884,7 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "창원LG 세이커스",
     "away_team": "대구한국가스공사 페가수스",
@@ -2099,7 +2115,7 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "창원LG 세이커스",
     "away_team": "대구한국가스공사 페가수스",
@@ -2330,52 +2346,68 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "OK저축은행 읏맨",
     "away_team": "대한항공 점보스",
     "betman_odds": {
-      "home_win": 2.73,
+      "home_win": 2.92,
       "draw": 0.0,
-      "away_win": 1.32
+      "away_win": 1.28
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 10:20:40",
+        "from": {
+          "home_win": 2.73,
+          "draw": 0.0,
+          "away_win": 1.32
+        },
+        "to": {
+          "home_win": 2.92,
+          "draw": 0.0,
+          "away_win": 1.28
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 2.73,
+      "home_win": 2.92,
       "draw": 0.0,
-      "away_win": 1.32
+      "away_win": 1.28
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.3259,
+      "home": 0.3048,
       "draw": 0.0,
-      "away": 0.6741
+      "away": 0.6952
     },
     "model_probabilities": {
-      "home_win": 0.3259,
+      "home_win": 0.3048,
       "draw": 0.0,
-      "away_win": 0.6741
+      "away_win": 0.6952
     },
     "blended_probabilities": {
-      "home_win": 0.3259,
+      "home_win": 0.3048,
       "draw": 0.0,
-      "away_win": 0.6741
+      "away_win": 0.6952
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1103,
+        "home_win": -0.11,
         "draw": -1.0,
-        "away_win": -0.1102
+        "away_win": -0.1101
       },
-      "best_selection": "away_win",
-      "best_selection_name": "[단통 ⚡] 대한항공 점보스 승",
-      "raw_selection_name": "대한항공 점보스 승",
-      "best_ev": -0.1102,
+      "best_selection": "home_win",
+      "best_selection_name": "[단통 ⚡] OK저축은행 읏맨 승",
+      "raw_selection_name": "OK저축은행 읏맨 승",
+      "best_ev": -0.11,
       "best_ev_pct": "-11.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -2572,53 +2604,69 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "OK저축은행 읏맨",
     "away_team": "대한항공 점보스",
     "betman_odds": {
-      "home_win": 1.79,
+      "home_win": 1.84,
       "draw": 0.0,
-      "away_win": 1.77
+      "away_win": 1.72
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 10:20:40",
+        "from": {
+          "home_win": 1.79,
+          "draw": 0.0,
+          "away_win": 1.77
+        },
+        "to": {
+          "home_win": 1.84,
+          "draw": 0.0,
+          "away_win": 1.72
+        },
+        "line_from": 1.5,
+        "line_to": 1.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.79,
+      "home_win": 1.84,
       "draw": 0.0,
-      "away_win": 1.77
+      "away_win": 1.72
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4972,
+      "home": 0.4831,
       "draw": 0.0,
-      "away": 0.5028
+      "away": 0.5169
     },
     "model_probabilities": {
-      "home_win": 0.4972,
+      "home_win": 0.4831,
       "draw": 0.0,
-      "away_win": 0.5028
+      "away_win": 0.5169
     },
     "blended_probabilities": {
-      "home_win": 0.4968,
+      "home_win": 0.4827,
       "draw": 0.0,
-      "away_win": 0.5032
+      "away_win": 0.5173
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1107,
+        "home_win": -0.1118,
         "draw": -1.0,
-        "away_win": -0.1093
+        "away_win": -0.1102
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] 대한항공 점보스 반대승",
       "raw_selection_name": "대한항공 점보스 반대승",
-      "best_ev": -0.1093,
-      "best_ev_pct": "-10.9%",
+      "best_ev": -0.1102,
+      "best_ev_pct": "-11.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -2814,53 +2862,69 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "OK저축은행 읏맨",
     "away_team": "대한항공 점보스",
     "betman_odds": {
-      "home_win": 1.78,
+      "home_win": 1.83,
       "draw": 0.0,
-      "away_win": 1.78
+      "away_win": 1.73
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 10:20:40",
+        "from": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "to": {
+          "home_win": 1.83,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "line_from": 182.5,
+        "line_to": 182.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.78,
+      "home_win": 1.83,
       "draw": 0.0,
-      "away_win": 1.78
+      "away_win": 1.73
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5,
+      "home": 0.486,
       "draw": 0.0,
-      "away": 0.5
+      "away": 0.514
     },
     "model_probabilities": {
-      "home_win": 0.5,
+      "home_win": 0.486,
       "draw": 0.0,
-      "away_win": 0.5
+      "away_win": 0.514
     },
     "blended_probabilities": {
-      "home_win": 0.501,
+      "home_win": 0.4869,
       "draw": 0.0,
-      "away_win": 0.499
+      "away_win": 0.5131
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1082,
+        "home_win": -0.109,
         "draw": -1.0,
-        "away_win": -0.1118
+        "away_win": -0.1123
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 언더 (< 182.5)",
       "raw_selection_name": "언더 (< 182.5)",
-      "best_ev": -0.1082,
-      "best_ev_pct": "-10.8%",
+      "best_ev": -0.109,
+      "best_ev_pct": "-10.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -3056,7 +3120,7 @@
     "kickoff_ts": 1798174800000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "0",
     "home_team": "OK저축은행 읏맨",
     "away_team": "대한항공 점보스",
@@ -4513,47 +4577,63 @@
     "home_team": "정관장 레드스파크스",
     "away_team": "GS칼텍스 서울Kixx",
     "betman_odds": {
-      "home_win": 2.26,
+      "home_win": 2.36,
       "draw": 0.0,
-      "away_win": 1.47
+      "away_win": 1.43
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 11:21:39",
+        "from": {
+          "home_win": 2.26,
+          "draw": 0.0,
+          "away_win": 1.47
+        },
+        "to": {
+          "home_win": 2.36,
+          "draw": 0.0,
+          "away_win": 1.43
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 2.26,
+      "home_win": 2.36,
       "draw": 0.0,
-      "away_win": 1.47
+      "away_win": 1.43
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.3941,
+      "home": 0.3773,
       "draw": 0.0,
-      "away": 0.6059
+      "away": 0.6227
     },
     "model_probabilities": {
-      "home_win": 0.3941,
+      "home_win": 0.3773,
       "draw": 0.0,
-      "away_win": 0.6059
+      "away_win": 0.6227
     },
     "blended_probabilities": {
-      "home_win": 0.3941,
+      "home_win": 0.3773,
       "draw": 0.0,
-      "away_win": 0.6059
+      "away_win": 0.6227
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1093,
+        "home_win": -0.1096,
         "draw": -1.0,
-        "away_win": -0.1093
+        "away_win": -0.1095
       },
-      "best_selection": "home_win",
-      "best_selection_name": "[단통 ⚡] 정관장 레드스파크스 승",
-      "raw_selection_name": "정관장 레드스파크스 승",
-      "best_ev": -0.1093,
+      "best_selection": "away_win",
+      "best_selection_name": "[단통 ⚡] GS칼텍스 서울Kixx 승",
+      "raw_selection_name": "GS칼텍스 서울Kixx 승",
+      "best_ev": -0.1095,
       "best_ev_pct": "-10.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -4744,48 +4824,64 @@
     "home_team": "정관장 레드스파크스",
     "away_team": "GS칼텍스 서울Kixx",
     "betman_odds": {
-      "home_win": 1.61,
+      "home_win": 1.66,
       "draw": 0.0,
-      "away_win": 1.99
+      "away_win": 1.92
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 11:21:39",
+        "from": {
+          "home_win": 1.61,
+          "draw": 0.0,
+          "away_win": 1.99
+        },
+        "to": {
+          "home_win": 1.66,
+          "draw": 0.0,
+          "away_win": 1.92
+        },
+        "line_from": 1.5,
+        "line_to": 1.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.61,
+      "home_win": 1.66,
       "draw": 0.0,
-      "away_win": 1.99
+      "away_win": 1.92
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5528,
+      "home": 0.5363,
       "draw": 0.0,
-      "away": 0.4472
+      "away": 0.4637
     },
     "model_probabilities": {
-      "home_win": 0.5528,
+      "home_win": 0.5363,
       "draw": 0.0,
-      "away_win": 0.4472
+      "away_win": 0.4637
     },
     "blended_probabilities": {
-      "home_win": 0.5527,
+      "home_win": 0.5361,
       "draw": 0.0,
-      "away_win": 0.4473
+      "away_win": 0.4639
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1102,
+        "home_win": -0.1101,
         "draw": -1.0,
-        "away_win": -0.1099
+        "away_win": -0.1093
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] GS칼텍스 서울Kixx 반대승",
       "raw_selection_name": "GS칼텍스 서울Kixx 반대승",
-      "best_ev": -0.1099,
-      "best_ev_pct": "-11.0%",
+      "best_ev": -0.1093,
+      "best_ev_pct": "-10.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -4975,48 +5071,64 @@
     "home_team": "정관장 레드스파크스",
     "away_team": "GS칼텍스 서울Kixx",
     "betman_odds": {
-      "home_win": 1.78,
+      "home_win": 1.83,
       "draw": 0.0,
-      "away_win": 1.78
+      "away_win": 1.73
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 11:21:39",
+        "from": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "to": {
+          "home_win": 1.83,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "line_from": 183.5,
+        "line_to": 183.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.78,
+      "home_win": 1.83,
       "draw": 0.0,
-      "away_win": 1.78
+      "away_win": 1.73
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5,
+      "home": 0.486,
       "draw": 0.0,
-      "away": 0.5
+      "away": 0.514
     },
     "model_probabilities": {
-      "home_win": 0.5,
+      "home_win": 0.486,
       "draw": 0.0,
-      "away_win": 0.5
+      "away_win": 0.514
     },
     "blended_probabilities": {
-      "home_win": 0.501,
+      "home_win": 0.4869,
       "draw": 0.0,
-      "away_win": 0.499
+      "away_win": 0.5131
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1082,
+        "home_win": -0.109,
         "draw": -1.0,
-        "away_win": -0.1118
+        "away_win": -0.1123
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 언더 (< 183.5)",
       "raw_selection_name": "언더 (< 183.5)",
-      "best_ev": -0.1082,
-      "best_ev_pct": "-10.8%",
+      "best_ev": -0.109,
+      "best_ev_pct": "-10.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -5431,53 +5543,69 @@
     "close_time": 1798183800000,
     "kickoff_ts": 1798183800000,
     "buy_reject": "0",
-    "game_reject": "0",
+    "game_reject": "2",
     "proto_status": "2",
     "match_state": "0",
     "home_team": "서울SK 나이츠",
     "away_team": "서울삼성 썬더스",
     "betman_odds": {
-      "home_win": 1.4,
+      "home_win": 1.26,
       "draw": 0.0,
-      "away_win": 2.44
+      "away_win": 3.03
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 15:01:12",
+        "from": {
+          "home_win": 1.4,
+          "draw": 0.0,
+          "away_win": 2.44
+        },
+        "to": {
+          "home_win": 1.26,
+          "draw": 0.0,
+          "away_win": 3.03
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.4,
+      "home_win": 1.26,
       "draw": 0.0,
-      "away_win": 2.44
+      "away_win": 3.03
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.6354,
+      "home": 0.7063,
       "draw": 0.0,
-      "away": 0.3646
+      "away": 0.2937
     },
     "model_probabilities": {
-      "home_win": 0.6354,
+      "home_win": 0.7063,
       "draw": 0.0,
-      "away_win": 0.3646
+      "away_win": 0.2937
     },
     "blended_probabilities": {
-      "home_win": 0.6354,
+      "home_win": 0.7063,
       "draw": 0.0,
-      "away_win": 0.3646
+      "away_win": 0.2937
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1104,
+        "home_win": -0.1101,
         "draw": -1.0,
-        "away_win": -0.1104
+        "away_win": -0.1101
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 서울SK 나이츠 승",
       "raw_selection_name": "서울SK 나이츠 승",
-      "best_ev": -0.1104,
+      "best_ev": -0.1101,
       "best_ev_pct": "-11.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -5651,53 +5779,69 @@
     "close_time": 1798183800000,
     "kickoff_ts": 1798183800000,
     "buy_reject": "0",
-    "game_reject": "0",
+    "game_reject": "2",
     "proto_status": "2",
     "match_state": "0",
     "home_team": "서울SK 나이츠",
     "away_team": "서울삼성 썬더스",
     "betman_odds": {
-      "home_win": 1.89,
-      "draw": 2.8,
-      "away_win": 4.0
+      "home_win": 1.64,
+      "draw": 2.9,
+      "away_win": 5.5
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 15:01:12",
+        "from": {
+          "home_win": 1.89,
+          "draw": 2.8,
+          "away_win": 4.0
+        },
+        "to": {
+          "home_win": 1.64,
+          "draw": 2.9,
+          "away_win": 5.5
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.89,
-      "draw": 2.8,
-      "away_win": 4.0
+      "home_win": 1.64,
+      "draw": 2.9,
+      "away_win": 5.5
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4657,
-      "draw": 0.3143,
-      "away": 0.22
+      "home": 0.5366,
+      "draw": 0.3034,
+      "away": 0.16
     },
     "model_probabilities": {
-      "home_win": 0.4657,
-      "draw": 0.3143,
-      "away_win": 0.22
+      "home_win": 0.5366,
+      "draw": 0.3034,
+      "away_win": 0.16
     },
     "blended_probabilities": {
-      "home_win": 0.4657,
-      "draw": 0.3143,
-      "away_win": 0.22
+      "home_win": 0.5366,
+      "draw": 0.3034,
+      "away_win": 0.16
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1198,
-        "draw": -0.12,
+        "home_win": -0.12,
+        "draw": -0.1201,
         "away_win": -0.12
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 서울SK 나이츠 승",
       "raw_selection_name": "서울SK 나이츠 승",
-      "best_ev": -0.1198,
+      "best_ev": -0.12,
       "best_ev_pct": "-12.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -5859,51 +6003,67 @@
     "league": "KBL",
     "game_type": "농구 핸디캡",
     "category": "핸디캡",
-    "category_label": "핸디캡 (-4.5)",
+    "category_label": "핸디캡 (-6.5)",
     "selection_labels": {
-      "home_win": "서울SK 나이츠 (-4.5) 승",
+      "home_win": "서울SK 나이츠 (-6.5) 승",
       "draw": "-",
       "away_win": "서울삼성 썬더스 반대승"
     },
     "is_single": true,
-    "line": -4.5,
+    "line": -6.5,
     "match_time": "26.12.25 (금) 16:30",
     "close_time": 1798183800000,
     "kickoff_ts": 1798183800000,
     "buy_reject": "0",
-    "game_reject": "0",
+    "game_reject": "2",
     "proto_status": "2",
     "match_state": "0",
     "home_team": "서울SK 나이츠",
     "away_team": "서울삼성 썬더스",
     "betman_odds": {
-      "home_win": 1.77,
+      "home_win": 1.78,
       "draw": 0.0,
-      "away_win": 1.79
+      "away_win": 1.78
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 15:01:12",
+        "from": {
+          "home_win": 1.77,
+          "draw": 0.0,
+          "away_win": 1.79
+        },
+        "to": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "line_from": -4.5,
+        "line_to": -6.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.77,
+      "home_win": 1.78,
       "draw": 0.0,
-      "away_win": 1.79
+      "away_win": 1.78
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5028,
+      "home": 0.5,
       "draw": 0.0,
-      "away": 0.4972
+      "away": 0.5
     },
     "model_probabilities": {
-      "home_win": 0.5028,
+      "home_win": 0.5,
       "draw": 0.0,
-      "away_win": 0.4972
+      "away_win": 0.5
     },
     "blended_probabilities": {
-      "home_win": 0.5028,
+      "home_win": 0.5,
       "draw": 0.0,
-      "away_win": 0.4972
+      "away_win": 0.5
     },
     "prob_source": "market",
     "sharp": null,
@@ -5915,8 +6075,8 @@
         "away_win": -0.11
       },
       "best_selection": "home_win",
-      "best_selection_name": "[단통 ⚡] 서울SK 나이츠 (-4.5) 승",
-      "raw_selection_name": "서울SK 나이츠 (-4.5) 승",
+      "best_selection_name": "[단통 ⚡] 서울SK 나이츠 (-6.5) 승",
+      "raw_selection_name": "서울SK 나이츠 (-6.5) 승",
       "best_ev": -0.11,
       "best_ev_pct": "-11.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
@@ -6079,14 +6239,14 @@
     "league": "KBL",
     "game_type": "농구 언더오버",
     "category": "언더오버",
-    "category_label": "언더/오버 (기준 163.5)",
+    "category_label": "언더/오버 (기준 160.5)",
     "selection_labels": {
-      "home_win": "언더 (< 163.5)",
+      "home_win": "언더 (< 160.5)",
       "draw": "-",
-      "away_win": "오버 (> 163.5)"
+      "away_win": "오버 (> 160.5)"
     },
     "is_single": true,
-    "line": 163.5,
+    "line": 160.5,
     "match_time": "26.12.25 (금) 16:30",
     "close_time": 1798183800000,
     "kickoff_ts": 1798183800000,
@@ -6101,7 +6261,23 @@
       "draw": 0.0,
       "away_win": 1.78
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 08:40:04",
+        "from": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "to": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "line_from": 163.5,
+        "line_to": 160.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
       "home_win": 1.78,
@@ -6135,8 +6311,8 @@
         "away_win": -0.1258
       },
       "best_selection": "home_win",
-      "best_selection_name": "[단통 ⚡] 언더 (< 163.5)",
-      "raw_selection_name": "언더 (< 163.5)",
+      "best_selection_name": "[단통 ⚡] 언더 (< 160.5)",
+      "raw_selection_name": "언더 (< 160.5)",
       "best_ev": -0.0942,
       "best_ev_pct": "-9.4%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
@@ -8161,48 +8337,79 @@
     "home_team": "LA 레이커스",
     "away_team": "필라델피아 76s",
     "betman_odds": {
-      "home_win": 1.53,
+      "home_win": 1.89,
       "draw": 0.0,
-      "away_win": 2.13
+      "away_win": 1.68
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 10:10:25",
+        "from": {
+          "home_win": 1.53,
+          "draw": 0.0,
+          "away_win": 2.13
+        },
+        "to": {
+          "home_win": 1.65,
+          "draw": 0.0,
+          "away_win": 1.93
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      },
+      {
+        "at": "2026-12-25 10:14:06",
+        "from": {
+          "home_win": 1.65,
+          "draw": 0.0,
+          "away_win": 1.93
+        },
+        "to": {
+          "home_win": 1.89,
+          "draw": 0.0,
+          "away_win": 1.68
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.53,
+      "home_win": 1.89,
       "draw": 0.0,
-      "away_win": 2.13
+      "away_win": 1.68
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.582,
+      "home": 0.4706,
       "draw": 0.0,
-      "away": 0.418
+      "away": 0.5294
     },
     "model_probabilities": {
-      "home_win": 0.582,
+      "home_win": 0.4706,
       "draw": 0.0,
-      "away_win": 0.418
+      "away_win": 0.5294
     },
     "blended_probabilities": {
-      "home_win": 0.582,
+      "home_win": 0.4706,
       "draw": 0.0,
-      "away_win": 0.418
+      "away_win": 0.5294
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1095,
+        "home_win": -0.1106,
         "draw": -1.0,
-        "away_win": -0.1097
+        "away_win": -0.1106
       },
       "best_selection": "home_win",
       "best_selection_name": "LA 레이커스 승",
       "raw_selection_name": "LA 레이커스 승",
-      "best_ev": -0.1095,
-      "best_ev_pct": "-10.9%",
+      "best_ev": -0.1106,
+      "best_ev_pct": "-11.1%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -8346,14 +8553,14 @@
     "league": "NBA",
     "game_type": "농구 핸디캡",
     "category": "핸디캡",
-    "category_label": "핸디캡 (-3.5)",
+    "category_label": "핸디캡 (+1.5)",
     "selection_labels": {
-      "home_win": "LA 레이커스 (-3.5) 승",
+      "home_win": "LA 레이커스 (+1.5) 승",
       "draw": "-",
       "away_win": "필라델피아 76s 반대승"
     },
     "is_single": false,
-    "line": -3.5,
+    "line": 1.5,
     "match_time": "26.12.26 (토) 07:00",
     "close_time": 1798207200000,
     "kickoff_ts": 1798236000000,
@@ -8364,48 +8571,79 @@
     "home_team": "LA 레이커스",
     "away_team": "필라델피아 76s",
     "betman_odds": {
-      "home_win": 1.84,
+      "home_win": 1.78,
       "draw": 0.0,
-      "away_win": 1.72
+      "away_win": 1.78
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 10:10:25",
+        "from": {
+          "home_win": 1.84,
+          "draw": 0.0,
+          "away_win": 1.72
+        },
+        "to": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "line_from": -3.5,
+        "line_to": -1.5
+      },
+      {
+        "at": "2026-12-25 10:14:06",
+        "from": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "to": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "line_from": -1.5,
+        "line_to": 1.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.84,
+      "home_win": 1.78,
       "draw": 0.0,
-      "away_win": 1.72
+      "away_win": 1.78
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4831,
+      "home": 0.5,
       "draw": 0.0,
-      "away": 0.5169
+      "away": 0.5
     },
     "model_probabilities": {
-      "home_win": 0.4831,
+      "home_win": 0.5,
       "draw": 0.0,
-      "away_win": 0.5169
+      "away_win": 0.5
     },
     "blended_probabilities": {
-      "home_win": 0.4831,
+      "home_win": 0.5,
       "draw": 0.0,
-      "away_win": 0.5169
+      "away_win": 0.5
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1111,
+        "home_win": -0.11,
         "draw": -1.0,
-        "away_win": -0.1109
+        "away_win": -0.11
       },
-      "best_selection": "away_win",
-      "best_selection_name": "필라델피아 76s 반대승",
-      "raw_selection_name": "필라델피아 76s 반대승",
-      "best_ev": -0.1109,
-      "best_ev_pct": "-11.1%",
+      "best_selection": "home_win",
+      "best_selection_name": "LA 레이커스 (+1.5) 승",
+      "raw_selection_name": "LA 레이커스 (+1.5) 승",
+      "best_ev": -0.11,
+      "best_ev_pct": "-11.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -8549,14 +8787,14 @@
     "league": "NBA",
     "game_type": "농구 언더오버",
     "category": "언더오버",
-    "category_label": "언더/오버 (기준 224.5)",
+    "category_label": "언더/오버 (기준 221.5)",
     "selection_labels": {
-      "home_win": "언더 (< 224.5)",
+      "home_win": "언더 (< 221.5)",
       "draw": "-",
-      "away_win": "오버 (> 224.5)"
+      "away_win": "오버 (> 221.5)"
     },
     "is_single": false,
-    "line": 224.5,
+    "line": 221.5,
     "match_time": "26.12.26 (토) 07:00",
     "close_time": 1798207200000,
     "kickoff_ts": 1798236000000,
@@ -8567,48 +8805,64 @@
     "home_team": "LA 레이커스",
     "away_team": "필라델피아 76s",
     "betman_odds": {
-      "home_win": 1.76,
+      "home_win": 1.75,
       "draw": 0.0,
-      "away_win": 1.8
+      "away_win": 1.81
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 10:14:06",
+        "from": {
+          "home_win": 1.76,
+          "draw": 0.0,
+          "away_win": 1.8
+        },
+        "to": {
+          "home_win": 1.75,
+          "draw": 0.0,
+          "away_win": 1.81
+        },
+        "line_from": 224.5,
+        "line_to": 221.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.76,
+      "home_win": 1.75,
       "draw": 0.0,
-      "away_win": 1.8
+      "away_win": 1.81
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5056,
+      "home": 0.5084,
       "draw": 0.0,
-      "away": 0.4944
+      "away": 0.4916
     },
     "model_probabilities": {
-      "home_win": 0.5056,
+      "home_win": 0.5084,
       "draw": 0.0,
-      "away_win": 0.4944
+      "away_win": 0.4916
     },
     "blended_probabilities": {
-      "home_win": 0.5145,
+      "home_win": 0.5173,
       "draw": 0.0,
-      "away_win": 0.4855
+      "away_win": 0.4827
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.0945,
+        "home_win": -0.0947,
         "draw": -1.0,
-        "away_win": -0.1261
+        "away_win": -0.1263
       },
       "best_selection": "home_win",
-      "best_selection_name": "언더 (< 224.5)",
-      "raw_selection_name": "언더 (< 224.5)",
-      "best_ev": -0.0945,
-      "best_ev_pct": "-9.4%",
+      "best_selection_name": "언더 (< 221.5)",
+      "raw_selection_name": "언더 (< 221.5)",
+      "best_ev": -0.0947,
+      "best_ev_pct": "-9.5%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -10297,14 +10551,14 @@
     "league": "NBA",
     "game_type": "농구 언더오버",
     "category": "언더오버",
-    "category_label": "언더/오버 (기준 236.5)",
+    "category_label": "언더/오버 (기준 234.5)",
     "selection_labels": {
-      "home_win": "언더 (< 236.5)",
+      "home_win": "언더 (< 234.5)",
       "draw": "-",
-      "away_win": "오버 (> 236.5)"
+      "away_win": "오버 (> 234.5)"
     },
     "is_single": true,
-    "line": 236.5,
+    "line": 234.5,
     "match_time": "26.12.26 (토) 12:30",
     "close_time": 1798255800000,
     "kickoff_ts": 1798255800000,
@@ -10319,7 +10573,23 @@
       "draw": 0.0,
       "away_win": 1.77
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-25 14:01:41",
+        "from": {
+          "home_win": 1.79,
+          "draw": 0.0,
+          "away_win": 1.77
+        },
+        "to": {
+          "home_win": 1.79,
+          "draw": 0.0,
+          "away_win": 1.77
+        },
+        "line_from": 236.5,
+        "line_to": 234.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
       "home_win": 1.79,
@@ -10353,8 +10623,8 @@
         "away_win": -0.126
       },
       "best_selection": "home_win",
-      "best_selection_name": "[단통 ⚡] 언더 (< 236.5)",
-      "raw_selection_name": "언더 (< 236.5)",
+      "best_selection_name": "[단통 ⚡] 언더 (< 234.5)",
+      "raw_selection_name": "언더 (< 234.5)",
       "best_ev": -0.0939,
       "best_ev_pct": "-9.4%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
