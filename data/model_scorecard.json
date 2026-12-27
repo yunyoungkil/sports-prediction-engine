@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T09:39:25+00:00",
-  "graded_matches": 5356,
+  "updated_at": "2026-12-27T11:01:06+00:00",
+  "graded_matches": 5360,
   "rounds": [
     260126,
     260127,
@@ -32,7 +32,7 @@
     260153
   ],
   "ci_method": "회차 단위 부트스트랩",
-  "model_ll": 0.8251,
+  "model_ll": 0.825,
   "market_ll": 0.8252,
   "ll_diff": -0.0001,
   "ll_diff_ci": [
@@ -51,20 +51,20 @@
   "gem_roi_ci_high": -100.0,
   "prob_sources": {
     "betman_corrector": 1382,
-    "betman_markets": 3974
+    "betman_markets": 3978
   },
   "by_game_type": {
     "농구 SUM": {
-      "n": 232,
-      "ll_diff": -0.0004,
+      "n": 233,
+      "ll_diff": -0.0003,
       "ll_diff_ci": [
-        -0.0027,
-        0.0022
+        -0.0028,
+        0.0023
       ],
-      "fixtures": 232,
+      "fixtures": 233,
       "ll_diff_ci_fixture": [
-        -0.0027,
-        0.002
+        -0.0028,
+        0.0021
       ]
     },
     "농구 승패": {
@@ -81,42 +81,42 @@
       ]
     },
     "농구 언더오버": {
-      "n": 576,
-      "ll_diff": -0.0007,
+      "n": 577,
+      "ll_diff": -0.0008,
       "ll_diff_ci": [
-        -0.0022,
-        0.0008
+        -0.0023,
+        0.0007
       ],
-      "fixtures": 575,
+      "fixtures": 576,
       "ll_diff_ci_fixture": [
         -0.0023,
-        0.0008
+        0.0007
       ]
     },
     "배구 세트핸디캡": {
-      "n": 11,
-      "ll_diff": -0.0002,
+      "n": 12,
+      "ll_diff": -0.0001,
       "ll_diff_ci": [
         -0.0008,
-        0.0002
+        0.0004
       ],
-      "fixtures": 11,
+      "fixtures": 12,
       "ll_diff_ci_fixture": [
-        -0.0006,
-        0.0002
+        -0.0005,
+        0.0004
       ]
     },
     "배구 언더오버": {
-      "n": 11,
-      "ll_diff": -0.0002,
+      "n": 12,
+      "ll_diff": -0.0,
       "ll_diff_ci": [
-        -0.0013,
-        0.0009
+        -0.001,
+        0.001
       ],
-      "fixtures": 11,
+      "fixtures": 12,
       "ll_diff_ci_fixture": [
-        -0.0013,
-        0.0009
+        -0.001,
+        0.001
       ]
     },
     "축구 소수핸디캡": {
@@ -172,7 +172,7 @@
       ]
     }
   },
-  "fixtures": 2001,
+  "fixtures": 2003,
   "by_model_version": [
     {
       "source": "betman_corrector",
@@ -649,21 +649,21 @@
         260152,
         260153
       ],
-      "n": 211,
+      "n": 215,
       "ll_diff": -0.0019,
       "ll_diff_ci": [
         -0.0061,
-        0.0026
+        0.0023
       ],
-      "fixtures": 102,
+      "fixtures": 104,
       "ll_diff_ci_fixture": [
         -0.0062,
-        0.0028
+        0.0027
       ]
     }
   ],
   "calibration_metrics": {
-    "n": 5356,
+    "n": 5360,
     "brier_ai": 0.528,
     "brier_market": 0.5281,
     "brier_diff": -0.0001,
@@ -676,15 +676,15 @@
   },
   "calibration_by_game_type": {
     "농구 SUM": {
-      "n": 232,
-      "brier_ai": 0.4996,
+      "n": 233,
+      "brier_ai": 0.4997,
       "brier_market": 0.5,
-      "brier_diff": -0.0004,
+      "brier_diff": -0.0003,
       "brier_diff_ci": [
-        -0.0027,
-        0.002
+        -0.0028,
+        0.0021
       ],
-      "ece_ai": 0.8,
+      "ece_ai": 0.6,
       "ece_market": 0.0
     },
     "농구 승패": {
@@ -700,16 +700,16 @@
       "ece_market": 3.14
     },
     "농구 언더오버": {
-      "n": 576,
-      "brier_ai": 0.4992,
+      "n": 577,
+      "brier_ai": 0.4991,
       "brier_market": 0.4999,
-      "brier_diff": -0.0007,
+      "brier_diff": -0.0008,
       "brier_diff_ci": [
         -0.0023,
-        0.0008
+        0.0007
       ],
-      "ece_ai": 1.1,
-      "ece_market": 0.38
+      "ece_ai": 1.2,
+      "ece_market": 0.34
     },
     "축구 소수핸디캡": {
       "n": 144,
@@ -848,13 +848,13 @@
       },
       {
         "range": "40~50%",
-        "n": 2912,
+        "n": 2916,
         "said_pct": 46.1,
         "happened_pct": 46.3
       },
       {
         "range": "50~60%",
-        "n": 2839,
+        "n": 2843,
         "said_pct": 53.8,
         "happened_pct": 53.4
       },
@@ -910,13 +910,13 @@
       },
       {
         "range": "40~50%",
-        "n": 2734,
+        "n": 2736,
         "said_pct": 45.8,
         "happened_pct": 46.4
       },
       {
         "range": "50~60%",
-        "n": 3353,
+        "n": 3359,
         "said_pct": 53.2,
         "happened_pct": 53.4
       },
@@ -1862,8 +1862,8 @@
     },
     {
       "date": "2026-12-27",
-      "graded_matches": 5356,
-      "model_ll": 0.8251,
+      "graded_matches": 5360,
+      "model_ll": 0.825,
       "market_ll": 0.8252,
       "ll_diff": -0.0001,
       "ll_diff_ci": [
