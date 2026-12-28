@@ -1,9 +1,14 @@
 {
-  "checked_at": "2026-12-28T02:14:17+00:00",
-  "source": "results",
-  "ok": true,
-  "warnings": [],
-  "matches": 317,
-  "round": "260153",
+  "checked_at": "2026-12-28T02:27:53+00:00",
+  "source": "pipeline",
+  "ok": false,
+  "warnings": [
+    {
+      "code": "contract_violation",
+      "message": "결과 파일: 260154회차 결과가 하나도 없어요 (예측 로그에 끝났을 경기 5건)"
+    }
+  ],
+  "matches": 111,
+  "round": "260154",
   "graded": 5393
 }
