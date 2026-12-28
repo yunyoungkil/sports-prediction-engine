@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:01:59+00:00",
+  "updated_at": "2026-12-28T02:11:52+00:00",
   "graded_matches": 5381,
   "rounds": [
     260126,
@@ -942,7 +942,7 @@
   },
   "verdict": "AI가 시장보다 약간 정확하지만 확실하지 않음 (CI가 0 포함)",
   "model": {
-    "trained_at": "2026-12-22T00:36:38+00:00",
+    "trained_at": "2026-12-28T01:04:45+00:00",
     "trained_on": [
       2223,
       2324,
@@ -966,13 +966,13 @@
       "roi_ci_high": 18.65
     },
     "backtest_betman": {
-      "samples": 2027,
-      "model_ll": 0.9604,
-      "market_ll": 0.9618,
-      "ll_diff": -0.0014,
+      "samples": 2064,
+      "model_ll": 0.9629,
+      "market_ll": 0.9642,
+      "ll_diff": -0.0013,
       "ll_diff_ci": [
-        -0.0041,
-        0.0012
+        -0.0037,
+        0.0014
       ],
       "bets": 1,
       "roi_pct": -100.0,
@@ -1862,6 +1862,20 @@
     },
     {
       "date": "2026-12-27",
+      "graded_matches": 5381,
+      "model_ll": 0.8252,
+      "market_ll": 0.8253,
+      "ll_diff": -0.0001,
+      "ll_diff_ci": [
+        -0.0017,
+        0.0015
+      ],
+      "roi_pct": -100.0,
+      "gem_bets": 5,
+      "gem_roi_pct": -100.0
+    },
+    {
+      "date": "2026-12-28",
       "graded_matches": 5381,
       "model_ll": 0.8252,
       "market_ll": 0.8253,
