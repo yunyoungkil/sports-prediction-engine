@@ -8062,97 +8062,75 @@
     "kickoff_ts": 1798620000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "브리즈번 로어",
     "away_team": "퍼스 글로리",
     "betman_odds": {
-      "home_win": 1.78,
-      "draw": 3.55,
-      "away_win": 3.4
+      "home_win": 1.82,
+      "draw": 3.65,
+      "away_win": 3.2
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-30 17:39:06",
+        "from": {
+          "home_win": 1.78,
+          "draw": 3.55,
+          "away_win": 3.4
+        },
+        "to": {
+          "home_win": 1.82,
+          "draw": 3.65,
+          "away_win": 3.2
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": {
       "prop_mkt": {
-        "home_win": 0.448,
-        "draw": 0.2881,
-        "away_win": 0.2639
+        "home_win": 0.4367,
+        "draw": 0.279,
+        "away_win": 0.2842
       }
     },
     "prediction_odds": {
-      "home_win": 1.78,
-      "draw": 3.55,
-      "away_win": 3.4
+      "home_win": 1.82,
+      "draw": 3.65,
+      "away_win": 3.2
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4938,
-      "draw": 0.2476,
-      "away": 0.2585
+      "home": 0.4837,
+      "draw": 0.2412,
+      "away": 0.2751
     },
     "model_probabilities": {
-      "home_win": 0.4938,
-      "draw": 0.2476,
-      "away_win": 0.2585
+      "home_win": 0.4837,
+      "draw": 0.2412,
+      "away_win": 0.2751
     },
     "blended_probabilities": {
-      "home_win": 0.4443,
-      "draw": 0.2886,
-      "away_win": 0.2671
+      "home_win": 0.4333,
+      "draw": 0.2795,
+      "away_win": 0.2872
     },
     "prob_source": "betman_corrector",
-    "sharp": {
-      "event_id": "29b8f0d387bbc9a8a20de52dabbb890a",
-      "home_team": "Brisbane Roar",
-      "away_team": "Perth Glory",
-      "commence_time": "2026-12-30T08:40:00Z",
-      "sharp_bookmaker": "pinnacle",
-      "sharp_odds": {
-        "home_win": 1.87,
-        "draw": 3.91,
-        "away_win": 4.14
-      },
-      "sharp_probs": {
-        "home_win": 0.5181,
-        "draw": 0.2478,
-        "away_win": 0.234
-      },
-      "consensus_probs": {
-        "home_win": 0.5143125,
-        "draw": 0.2530375,
-        "away_win": 0.2326375
-      },
-      "n_bookmakers": 8,
-      "match_method": "time_single",
-      "prob_distance": 0.049,
-      "sport_key": "soccer_australia_aleague",
-      "betman_odds": {
-        "home_win": 1.78,
-        "draw": 3.55,
-        "away_win": 3.4
-      },
-      "betman_home": "브리즈번 로어",
-      "betman_away": "퍼스 글로리",
-      "match_time": "26.12.30 (수) 17:40",
-      "betman_ev_vs_sharp": {
-        "home_win": -0.0778,
-        "draw": -0.1203,
-        "away_win": -0.2044
-      }
-    },
+    "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.2091,
-        "draw": 0.0245,
-        "away_win": -0.0919
+        "home_win": -0.2114,
+        "draw": 0.0202,
+        "away_win": -0.081
       },
       "best_selection": "draw",
       "best_selection_name": "[단통 ⚡] 무승부",
       "raw_selection_name": "무승부",
-      "best_ev": 0.0245,
-      "best_ev_pct": "+2.5%",
+      "best_ev": 0.0202,
+      "best_ev_pct": "+2.0%",
       "grade": "PASS (기대가치 기준 미달 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -8400,53 +8378,99 @@
     "kickoff_ts": 1798620000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "브리즈번 로어",
     "away_team": "퍼스 글로리",
     "betman_odds": {
-      "home_win": 3.25,
-      "draw": 3.5,
-      "away_win": 1.84
+      "home_win": 3.9,
+      "draw": 3.4,
+      "away_win": 1.71
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-30 17:09:19",
+        "from": {
+          "home_win": 3.25,
+          "draw": 3.5,
+          "away_win": 1.84
+        },
+        "to": {
+          "home_win": 3.35,
+          "draw": 3.4,
+          "away_win": 1.84
+        },
+        "line_from": -1.0,
+        "line_to": -1.0
+      },
+      {
+        "at": "2026-12-30 17:11:59",
+        "from": {
+          "home_win": 3.35,
+          "draw": 3.4,
+          "away_win": 1.84
+        },
+        "to": {
+          "home_win": 3.6,
+          "draw": 3.4,
+          "away_win": 1.77
+        },
+        "line_from": -1.0,
+        "line_to": -1.0
+      },
+      {
+        "at": "2026-12-30 17:26:18",
+        "from": {
+          "home_win": 3.6,
+          "draw": 3.4,
+          "away_win": 1.77
+        },
+        "to": {
+          "home_win": 3.9,
+          "draw": 3.4,
+          "away_win": 1.71
+        },
+        "line_from": -1.0,
+        "line_to": -1.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 3.25,
-      "draw": 3.5,
-      "away_win": 1.84
+      "home_win": 3.9,
+      "draw": 3.4,
+      "away_win": 1.71
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.2706,
-      "draw": 0.2513,
-      "away": 0.478
+      "home": 0.2258,
+      "draw": 0.2591,
+      "away": 0.5151
     },
     "model_probabilities": {
-      "home_win": 0.2706,
-      "draw": 0.2513,
-      "away_win": 0.478
+      "home_win": 0.2258,
+      "draw": 0.2591,
+      "away_win": 0.5151
     },
     "blended_probabilities": {
-      "home_win": 0.2484,
-      "draw": 0.2502,
-      "away_win": 0.5014
+      "home_win": 0.1993,
+      "draw": 0.2574,
+      "away_win": 0.5433
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1927,
-        "draw": -0.1243,
-        "away_win": -0.0774
+        "home_win": -0.2227,
+        "draw": -0.1248,
+        "away_win": -0.071
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] 퍼스 글로리 반대승",
       "raw_selection_name": "퍼스 글로리 반대승",
-      "best_ev": -0.0774,
-      "best_ev_pct": "-7.7%",
+      "best_ev": -0.071,
+      "best_ev_pct": "-7.1%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -8694,7 +8718,7 @@
     "kickoff_ts": 1798620000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "브리즈번 로어",
     "away_team": "퍼스 글로리",
@@ -8988,7 +9012,7 @@
     "kickoff_ts": 1798620000000,
     "buy_reject": "0",
     "game_reject": "0",
-    "proto_status": "2",
+    "proto_status": "3",
     "match_state": "2",
     "home_team": "브리즈번 로어",
     "away_team": "퍼스 글로리",
@@ -11279,48 +11303,64 @@
     "home_team": "BNK 썸",
     "away_team": "신한은행 에스버드",
     "betman_odds": {
-      "home_win": 1.79,
+      "home_win": 1.74,
       "draw": 0.0,
-      "away_win": 1.77
+      "away_win": 1.82
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-30 18:05:15",
+        "from": {
+          "home_win": 1.79,
+          "draw": 0.0,
+          "away_win": 1.77
+        },
+        "to": {
+          "home_win": 1.74,
+          "draw": 0.0,
+          "away_win": 1.82
+        },
+        "line_from": 135.5,
+        "line_to": 135.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.79,
+      "home_win": 1.74,
       "draw": 0.0,
-      "away_win": 1.77
+      "away_win": 1.82
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4972,
+      "home": 0.5112,
       "draw": 0.0,
-      "away": 0.5028
+      "away": 0.4888
     },
     "model_probabilities": {
-      "home_win": 0.4972,
+      "home_win": 0.5112,
       "draw": 0.0,
-      "away_win": 0.5028
+      "away_win": 0.4888
     },
     "blended_probabilities": {
-      "home_win": 0.5062,
+      "home_win": 0.5201,
       "draw": 0.0,
-      "away_win": 0.4938
+      "away_win": 0.4799
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.0939,
+        "home_win": -0.095,
         "draw": -1.0,
-        "away_win": -0.126
+        "away_win": -0.1266
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 언더 (< 135.5)",
       "raw_selection_name": "언더 (< 135.5)",
-      "best_ev": -0.0939,
-      "best_ev_pct": "-9.4%",
+      "best_ev": -0.095,
+      "best_ev_pct": "-9.5%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -11994,47 +12034,78 @@
     "home_team": "한국전력 빅스톰",
     "away_team": "OK저축은행 읏맨",
     "betman_odds": {
-      "home_win": 1.65,
+      "home_win": 1.55,
       "draw": 0.0,
-      "away_win": 1.93
+      "away_win": 2.09
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-30 16:19:07",
+        "from": {
+          "home_win": 1.65,
+          "draw": 0.0,
+          "away_win": 1.93
+        },
+        "to": {
+          "home_win": 1.6,
+          "draw": 0.0,
+          "away_win": 2.01
+        },
+        "line_from": -1.5,
+        "line_to": -1.5
+      },
+      {
+        "at": "2026-12-30 18:03:15",
+        "from": {
+          "home_win": 1.6,
+          "draw": 0.0,
+          "away_win": 2.01
+        },
+        "to": {
+          "home_win": 1.55,
+          "draw": 0.0,
+          "away_win": 2.09
+        },
+        "line_from": -1.5,
+        "line_to": -1.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.65,
+      "home_win": 1.55,
       "draw": 0.0,
-      "away_win": 1.93
+      "away_win": 2.09
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5391,
+      "home": 0.5742,
       "draw": 0.0,
-      "away": 0.4609
+      "away": 0.4258
     },
     "model_probabilities": {
-      "home_win": 0.5391,
+      "home_win": 0.5742,
       "draw": 0.0,
-      "away_win": 0.4609
+      "away_win": 0.4258
     },
     "blended_probabilities": {
-      "home_win": 0.5389,
+      "home_win": 0.5742,
       "draw": 0.0,
-      "away_win": 0.4611
+      "away_win": 0.4258
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1108,
+        "home_win": -0.11,
         "draw": -1.0,
         "away_win": -0.1101
       },
-      "best_selection": "away_win",
-      "best_selection_name": "[단통 ⚡] OK저축은행 읏맨 반대승",
-      "raw_selection_name": "OK저축은행 읏맨 반대승",
-      "best_ev": -0.1101,
+      "best_selection": "home_win",
+      "best_selection_name": "[단통 ⚡] 한국전력 빅스톰 (-1.5) 승",
+      "raw_selection_name": "한국전력 빅스톰 (-1.5) 승",
+      "best_ev": -0.11,
       "best_ev_pct": "-11.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -12225,48 +12296,64 @@
     "home_team": "한국전력 빅스톰",
     "away_team": "OK저축은행 읏맨",
     "betman_odds": {
-      "home_win": 1.78,
+      "home_win": 1.83,
       "draw": 0.0,
-      "away_win": 1.78
+      "away_win": 1.73
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-30 17:05:03",
+        "from": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "to": {
+          "home_win": 1.83,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "line_from": 184.5,
+        "line_to": 184.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.78,
+      "home_win": 1.83,
       "draw": 0.0,
-      "away_win": 1.78
+      "away_win": 1.73
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5,
+      "home": 0.486,
       "draw": 0.0,
-      "away": 0.5
+      "away": 0.514
     },
     "model_probabilities": {
-      "home_win": 0.5,
+      "home_win": 0.486,
       "draw": 0.0,
-      "away_win": 0.5
+      "away_win": 0.514
     },
     "blended_probabilities": {
-      "home_win": 0.501,
+      "home_win": 0.4869,
       "draw": 0.0,
-      "away_win": 0.499
+      "away_win": 0.5131
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1082,
+        "home_win": -0.109,
         "draw": -1.0,
-        "away_win": -0.1118
+        "away_win": -0.1123
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 언더 (< 184.5)",
       "raw_selection_name": "언더 (< 184.5)",
-      "best_ev": -0.1082,
-      "best_ev_pct": "-10.8%",
+      "best_ev": -0.109,
+      "best_ev_pct": "-10.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -12929,48 +13016,64 @@
     "home_team": "IBK기업은행 알토스",
     "away_team": "정관장 레드스파크스",
     "betman_odds": {
-      "home_win": 1.72,
+      "home_win": 1.67,
       "draw": 0.0,
-      "away_win": 1.84
+      "away_win": 1.91
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-30 18:03:49",
+        "from": {
+          "home_win": 1.72,
+          "draw": 0.0,
+          "away_win": 1.84
+        },
+        "to": {
+          "home_win": 1.67,
+          "draw": 0.0,
+          "away_win": 1.91
+        },
+        "line_from": -1.5,
+        "line_to": -1.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.72,
+      "home_win": 1.67,
       "draw": 0.0,
-      "away_win": 1.84
+      "away_win": 1.91
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5169,
+      "home": 0.5335,
       "draw": 0.0,
-      "away": 0.4831
+      "away": 0.4665
     },
     "model_probabilities": {
-      "home_win": 0.5169,
+      "home_win": 0.5335,
       "draw": 0.0,
-      "away_win": 0.4831
+      "away_win": 0.4665
     },
     "blended_probabilities": {
-      "home_win": 0.5166,
+      "home_win": 0.5333,
       "draw": 0.0,
-      "away_win": 0.4834
+      "away_win": 0.4667
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1114,
+        "home_win": -0.1094,
         "draw": -1.0,
-        "away_win": -0.1105
+        "away_win": -0.1086
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] 정관장 레드스파크스 반대승",
       "raw_selection_name": "정관장 레드스파크스 반대승",
-      "best_ev": -0.1105,
-      "best_ev_pct": "-11.1%",
+      "best_ev": -0.1086,
+      "best_ev_pct": "-10.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -13171,48 +13274,79 @@
     "home_team": "IBK기업은행 알토스",
     "away_team": "정관장 레드스파크스",
     "betman_odds": {
-      "home_win": 1.78,
+      "home_win": 1.89,
       "draw": 0.0,
-      "away_win": 1.78
+      "away_win": 1.68
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-30 16:19:19",
+        "from": {
+          "home_win": 1.78,
+          "draw": 0.0,
+          "away_win": 1.78
+        },
+        "to": {
+          "home_win": 1.83,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "line_from": 181.5,
+        "line_to": 181.5
+      },
+      {
+        "at": "2026-12-30 18:03:49",
+        "from": {
+          "home_win": 1.83,
+          "draw": 0.0,
+          "away_win": 1.73
+        },
+        "to": {
+          "home_win": 1.89,
+          "draw": 0.0,
+          "away_win": 1.68
+        },
+        "line_from": 181.5,
+        "line_to": 181.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.78,
+      "home_win": 1.89,
       "draw": 0.0,
-      "away_win": 1.78
+      "away_win": 1.68
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.5,
+      "home": 0.4706,
       "draw": 0.0,
-      "away": 0.5
+      "away": 0.5294
     },
     "model_probabilities": {
-      "home_win": 0.5,
+      "home_win": 0.4706,
       "draw": 0.0,
-      "away_win": 0.5
+      "away_win": 0.5294
     },
     "blended_probabilities": {
-      "home_win": 0.501,
+      "home_win": 0.4716,
       "draw": 0.0,
-      "away_win": 0.499
+      "away_win": 0.5284
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1082,
+        "home_win": -0.1087,
         "draw": -1.0,
-        "away_win": -0.1118
+        "away_win": -0.1123
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 언더 (< 181.5)",
       "raw_selection_name": "언더 (< 181.5)",
-      "best_ev": -0.1082,
-      "best_ev_pct": "-10.8%",
+      "best_ev": -0.1087,
+      "best_ev_pct": "-10.9%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -21641,48 +21775,64 @@
     "home_team": "애스턴 빌라",
     "away_team": "리버풀",
     "betman_odds": {
-      "home_win": 1.63,
+      "home_win": 1.73,
       "draw": 0.0,
-      "away_win": 1.96
+      "away_win": 1.83
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-30 18:26:53",
+        "from": {
+          "home_win": 1.63,
+          "draw": 0.0,
+          "away_win": 1.96
+        },
+        "to": {
+          "home_win": 1.73,
+          "draw": 0.0,
+          "away_win": 1.83
+        },
+        "line_from": 3.5,
+        "line_to": 3.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.63,
+      "home_win": 1.73,
       "draw": 0.0,
-      "away_win": 1.96
+      "away_win": 1.83
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.546,
+      "home": 0.514,
       "draw": 0.0,
-      "away": 0.454
+      "away": 0.486
     },
     "model_probabilities": {
-      "home_win": 0.546,
+      "home_win": 0.514,
       "draw": 0.0,
-      "away_win": 0.454
+      "away_win": 0.486
     },
     "blended_probabilities": {
-      "home_win": 0.5535,
+      "home_win": 0.5177,
       "draw": 0.0,
-      "away_win": 0.4465
+      "away_win": 0.4823
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.0978,
+        "home_win": -0.1044,
         "draw": -1.0,
-        "away_win": -0.1249
+        "away_win": -0.1174
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 언더 (< 3.5)",
       "raw_selection_name": "언더 (< 3.5)",
-      "best_ev": -0.0978,
-      "best_ev_pct": "-9.8%",
+      "best_ev": -0.1044,
+      "best_ev_pct": "-10.4%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -23046,9 +23196,9 @@
     "home_team": "입스위치 타운",
     "away_team": "첼시",
     "betman_odds": {
-      "home_win": 2.09,
+      "home_win": 1.99,
       "draw": 0.0,
-      "away_win": 1.55
+      "away_win": 1.61
     },
     "odds_changes": [
       {
@@ -23065,45 +23215,60 @@
         },
         "line_from": 2.5,
         "line_to": 2.5
+      },
+      {
+        "at": "2026-12-30 17:40:33",
+        "from": {
+          "home_win": 2.09,
+          "draw": 0.0,
+          "away_win": 1.55
+        },
+        "to": {
+          "home_win": 1.99,
+          "draw": 0.0,
+          "away_win": 1.61
+        },
+        "line_from": 2.5,
+        "line_to": 2.5
       }
     ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 2.09,
+      "home_win": 1.99,
       "draw": 0.0,
-      "away_win": 1.55
+      "away_win": 1.61
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4258,
+      "home": 0.4472,
       "draw": 0.0,
-      "away": 0.5742
+      "away": 0.5528
     },
     "model_probabilities": {
-      "home_win": 0.4258,
+      "home_win": 0.4472,
       "draw": 0.0,
-      "away_win": 0.5742
+      "away_win": 0.5528
     },
     "blended_probabilities": {
-      "home_win": 0.4186,
+      "home_win": 0.4426,
       "draw": 0.0,
-      "away_win": 0.5814
+      "away_win": 0.5574
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1251,
+        "home_win": -0.1192,
         "draw": -1.0,
-        "away_win": -0.0988
+        "away_win": -0.1026
       },
       "best_selection": "away_win",
       "best_selection_name": "[단통 ⚡] 오버 (> 2.5)",
       "raw_selection_name": "오버 (> 2.5)",
-      "best_ev": -0.0988,
-      "best_ev_pct": "-9.9%",
+      "best_ev": -0.1026,
+      "best_ev_pct": "-10.3%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
       "recommend_locked": true,
@@ -23573,54 +23738,70 @@
     "match_time": "26.12.31 (목) 09:00",
     "close_time": 1798675200000,
     "kickoff_ts": 1798675200000,
-    "buy_reject": "4",
+    "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
     "match_state": "2",
     "home_team": "디트로이트 피스톤스",
     "away_team": "뉴올리언스 펠리컨스",
     "betman_odds": {
-      "home_win": 1.12,
+      "home_win": 1.15,
       "draw": 0.0,
-      "away_win": 4.33
+      "away_win": 3.94
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-30 16:10:06",
+        "from": {
+          "home_win": 1.12,
+          "draw": 0.0,
+          "away_win": 4.33
+        },
+        "to": {
+          "home_win": 1.15,
+          "draw": 0.0,
+          "away_win": 3.94
+        },
+        "line_from": 0.0,
+        "line_to": 0.0
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.12,
+      "home_win": 1.15,
       "draw": 0.0,
-      "away_win": 4.33
+      "away_win": 3.94
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.7945,
+      "home": 0.7741,
       "draw": 0.0,
-      "away": 0.2055
+      "away": 0.2259
     },
     "model_probabilities": {
-      "home_win": 0.7945,
+      "home_win": 0.7741,
       "draw": 0.0,
-      "away_win": 0.2055
+      "away_win": 0.2259
     },
     "blended_probabilities": {
-      "home_win": 0.7945,
+      "home_win": 0.7741,
       "draw": 0.0,
-      "away_win": 0.2055
+      "away_win": 0.2259
     },
     "prob_source": "market",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.1102,
+        "home_win": -0.1098,
         "draw": -1.0,
-        "away_win": -0.1102
+        "away_win": -0.11
       },
       "best_selection": "home_win",
       "best_selection_name": "디트로이트 피스톤스 승",
       "raw_selection_name": "디트로이트 피스톤스 승",
-      "best_ev": -0.1102,
+      "best_ev": -0.1098,
       "best_ev_pct": "-11.0%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
@@ -27597,54 +27778,70 @@
     "match_time": "26.12.31 (목) 11:00",
     "close_time": 1798682400000,
     "kickoff_ts": 1798682400000,
-    "buy_reject": "1",
+    "buy_reject": "0",
     "game_reject": "0",
     "proto_status": "2",
     "match_state": "2",
     "home_team": "유타 재즈",
     "away_team": "뉴욕 닉스",
     "betman_odds": {
-      "home_win": 1.81,
+      "home_win": 1.76,
       "draw": 0.0,
-      "away_win": 1.75
+      "away_win": 1.8
     },
-    "odds_changes": [],
+    "odds_changes": [
+      {
+        "at": "2026-12-30 16:11:09",
+        "from": {
+          "home_win": 1.81,
+          "draw": 0.0,
+          "away_win": 1.75
+        },
+        "to": {
+          "home_win": 1.76,
+          "draw": 0.0,
+          "away_win": 1.8
+        },
+        "line_from": 227.5,
+        "line_to": 227.5
+      }
+    ],
     "shadow_probs": null,
     "prediction_odds": {
-      "home_win": 1.81,
+      "home_win": 1.76,
       "draw": 0.0,
-      "away_win": 1.75
+      "away_win": 1.8
     },
     "closing_odds": null,
     "clv_pct": null,
     "market_implied_probs": {
-      "home": 0.4916,
+      "home": 0.5056,
       "draw": 0.0,
-      "away": 0.5084
+      "away": 0.4944
     },
     "model_probabilities": {
-      "home_win": 0.4916,
+      "home_win": 0.5056,
       "draw": 0.0,
-      "away_win": 0.5084
+      "away_win": 0.4944
     },
     "blended_probabilities": {
-      "home_win": 0.5006,
+      "home_win": 0.5145,
       "draw": 0.0,
-      "away_win": 0.4994
+      "away_win": 0.4855
     },
     "prob_source": "betman_markets",
     "sharp": null,
     "top_scores": [],
     "evaluation": {
       "expected_values": {
-        "home_win": -0.0939,
+        "home_win": -0.0945,
         "draw": -1.0,
-        "away_win": -0.126
+        "away_win": -0.1261
       },
       "best_selection": "home_win",
       "best_selection_name": "[단통 ⚡] 언더 (< 227.5)",
       "raw_selection_name": "언더 (< 227.5)",
-      "best_ev": -0.0939,
+      "best_ev": -0.0945,
       "best_ev_pct": "-9.4%",
       "grade": "PASS (기대가치 마이너스 - 패스 권장)",
       "is_recommended": false,
