@@ -1,0 +1,648 @@
+{
+  "gm_ts": "260155",
+  "bets": [
+    {
+      "strategy": "A_gem_single",
+      "legs": [
+        {
+          "seq": "608",
+          "key": "draw",
+          "odds": 3.55,
+          "match_time": "26.12.30 (수) 17:40",
+          "home_team": "브리즈번 로어",
+          "away_team": "퍼스 글로리",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "무승부"
+        }
+      ],
+      "ev_ai": 0.0245,
+      "combined_odds": 3.55,
+      "stake": 1000,
+      "bet_id": "A_gem_single:608d",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "C_finder_top",
+      "legs": [
+        {
+          "seq": "608",
+          "key": "draw",
+          "odds": 3.55,
+          "match_time": "26.12.30 (수) 17:40",
+          "home_team": "브리즈번 로어",
+          "away_team": "퍼스 글로리",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "무승부"
+        },
+        {
+          "seq": "644",
+          "key": "away_win",
+          "odds": 1.44,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "풀럼",
+          "away_team": "아스널",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "아스널 승"
+        }
+      ],
+      "ev_ai": -0.0286,
+      "combined_odds": 5.2,
+      "stake": 1000,
+      "bet_id": "C_finder_top:608d+644a",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "644",
+          "key": "away_win",
+          "odds": 1.44,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "풀럼",
+          "away_team": "아스널",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "아스널 승"
+        },
+        {
+          "seq": "649",
+          "key": "home_win",
+          "odds": 1.5,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "맨체스터 유나이티드",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 유나이티드 승"
+        },
+        {
+          "seq": "659",
+          "key": "home_win",
+          "odds": 2.35,
+          "match_time": "26.12.31 (목) 05:15",
+          "home_team": "애스턴 빌라",
+          "away_team": "리버풀",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "애스턴 빌라 승"
+        }
+      ],
+      "combined_odds": 5.1,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:644a+649h+659h",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "644",
+          "key": "away_win",
+          "odds": 1.44,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "풀럼",
+          "away_team": "아스널",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "아스널 승"
+        },
+        {
+          "seq": "649",
+          "key": "home_win",
+          "odds": 1.5,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "맨체스터 유나이티드",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 유나이티드 승"
+        },
+        {
+          "seq": "659",
+          "key": "draw",
+          "odds": 3.7,
+          "match_time": "26.12.31 (목) 05:15",
+          "home_team": "애스턴 빌라",
+          "away_team": "리버풀",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "무승부"
+        }
+      ],
+      "combined_odds": 8.0,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:644a+649h+659d",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "D_banker_cover",
+      "legs": [
+        {
+          "seq": "644",
+          "key": "away_win",
+          "odds": 1.44,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "풀럼",
+          "away_team": "아스널",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "아스널 승"
+        },
+        {
+          "seq": "649",
+          "key": "home_win",
+          "odds": 1.5,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "맨체스터 유나이티드",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 유나이티드 승"
+        },
+        {
+          "seq": "659",
+          "key": "away_win",
+          "odds": 2.27,
+          "match_time": "26.12.31 (목) 05:15",
+          "home_team": "애스턴 빌라",
+          "away_team": "리버풀",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "리버풀 승"
+        }
+      ],
+      "combined_odds": 4.9,
+      "stake": 1000,
+      "bet_id": "D_banker_cover:644a+649h+659a",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "608",
+          "key": "home_win",
+          "odds": 1.78,
+          "match_time": "26.12.30 (수) 17:40",
+          "home_team": "브리즈번 로어",
+          "away_team": "퍼스 글로리",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "브리즈번 로어 승"
+        }
+      ],
+      "combined_odds": 1.78,
+      "stake": 1000,
+      "bet_id": "E_market_fav:608h",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "634",
+          "key": "away_win",
+          "odds": 1.65,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "코번트리 시티",
+          "away_team": "브렌트퍼드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "브렌트퍼드 승"
+        }
+      ],
+      "combined_odds": 1.65,
+      "stake": 1000,
+      "bet_id": "E_market_fav:634a",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "639",
+          "key": "away_win",
+          "odds": 1.86,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "크리스털 팰리스",
+          "away_team": "AFC본머스",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "AFC본머스 승"
+        }
+      ],
+      "combined_odds": 1.86,
+      "stake": 1000,
+      "bet_id": "E_market_fav:639a",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "644",
+          "key": "away_win",
+          "odds": 1.44,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "풀럼",
+          "away_team": "아스널",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "아스널 승"
+        }
+      ],
+      "combined_odds": 1.44,
+      "stake": 1000,
+      "bet_id": "E_market_fav:644a",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "649",
+          "key": "home_win",
+          "odds": 1.5,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "맨체스터 유나이티드",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 유나이티드 승"
+        }
+      ],
+      "combined_odds": 1.5,
+      "stake": 1000,
+      "bet_id": "E_market_fav:649h",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "654",
+          "key": "home_win",
+          "odds": 1.94,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "뉴캐슬 유나이티드",
+          "away_team": "노팅엄 포리스트",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "뉴캐슬 유나이티드 승"
+        }
+      ],
+      "combined_odds": 1.94,
+      "stake": 1000,
+      "bet_id": "E_market_fav:654h",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "659",
+          "key": "away_win",
+          "odds": 2.27,
+          "match_time": "26.12.31 (목) 05:15",
+          "home_team": "애스턴 빌라",
+          "away_team": "리버풀",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "리버풀 승"
+        }
+      ],
+      "combined_odds": 2.27,
+      "stake": 1000,
+      "bet_id": "E_market_fav:659a",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "664",
+          "key": "away_win",
+          "odds": 1.53,
+          "match_time": "26.12.31 (목) 05:15",
+          "home_team": "입스위치 타운",
+          "away_team": "첼시",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "첼시 승"
+        }
+      ],
+      "combined_odds": 1.53,
+      "stake": 1000,
+      "bet_id": "E_market_fav:664a",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "693",
+          "key": "away_win",
+          "odds": 1.58,
+          "match_time": "26.12.31 (목) 17:00",
+          "home_team": "센트럴코스트 매리너스",
+          "away_team": "멜버른 시티",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "멜버른 시티 승"
+        }
+      ],
+      "combined_odds": 1.58,
+      "stake": 1000,
+      "bet_id": "E_market_fav:693a",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "I_least_loss",
+      "legs": [
+        {
+          "seq": "644",
+          "key": "away_win",
+          "odds": 1.44,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "풀럼",
+          "away_team": "아스널",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "아스널 승"
+        }
+      ],
+      "rule_version": "v1",
+      "combined_odds": 1.44,
+      "stake": 1000,
+      "bet_id": "I_least_loss:644a",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "I_least_loss",
+      "legs": [
+        {
+          "seq": "649",
+          "key": "home_win",
+          "odds": 1.5,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "맨체스터 유나이티드",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 유나이티드 승"
+        }
+      ],
+      "rule_version": "v1",
+      "combined_odds": 1.5,
+      "stake": 1000,
+      "bet_id": "I_least_loss:649h",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "F_portfolio_kelly",
+      "legs": [
+        {
+          "seq": "608",
+          "key": "draw",
+          "odds": 3.55,
+          "match_time": "26.12.30 (수) 17:40",
+          "home_team": "브리즈번 로어",
+          "away_team": "퍼스 글로리",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "무승부"
+        }
+      ],
+      "combined_odds": 3.55,
+      "stake": 200,
+      "ev_ai": 0.0245,
+      "bet_id": "F_portfolio_kelly:608d",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "644",
+          "key": "away_win",
+          "odds": 1.44,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "풀럼",
+          "away_team": "아스널",
+          "league": "잉글랜드 프리미어리그"
+        },
+        {
+          "seq": "649",
+          "key": "home_win",
+          "odds": 1.5,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "맨체스터 유나이티드",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그"
+        }
+      ],
+      "combined_odds": 2.2,
+      "stake": 1300,
+      "ev_ai": -0.1355,
+      "p_ai": 0.393,
+      "edge": 0.0467,
+      "stake_mult": 0.97,
+      "wallet_before": 263990,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:644a+649h",
+      "ai_note": "주력 · 이번 달 밑천 70,000원 · 잔고 263,990원 중 1,300원 · 경기당 AI 우위 +4.7% → 판돈 ×1.0 · AI 기대수익 -13.5% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "260155",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "608",
+          "key": "draw",
+          "odds": 3.55,
+          "match_time": "26.12.30 (수) 17:40",
+          "home_team": "브리즈번 로어",
+          "away_team": "퍼스 글로리",
+          "league": "호주 A리그"
+        },
+        {
+          "seq": "639",
+          "key": "draw",
+          "odds": 3.55,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "크리스털 팰리스",
+          "away_team": "AFC본머스",
+          "league": "잉글랜드 프리미어리그"
+        }
+      ],
+      "combined_odds": 12.6,
+      "stake": 1400,
+      "ev_ai": -0.0476,
+      "p_ai": 0.0756,
+      "edge": 0.1099,
+      "stake_mult": 2.5,
+      "wallet_before": 263990,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:608d+639d",
+      "ai_note": "복권 · 이번 달 밑천 70,000원 · 잔고 263,990원 중 1,400원 · 경기당 AI 우위 +11.0% → 판돈 ×2.5 · AI 기대수익 -4.8% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "260155",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "644",
+          "key": "away_win",
+          "odds": 1.44,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "풀럼",
+          "away_team": "아스널",
+          "league": "잉글랜드 프리미어리그"
+        },
+        {
+          "seq": "649",
+          "key": "home_win",
+          "odds": 1.5,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "맨체스터 유나이티드",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그"
+        }
+      ],
+      "combined_odds": 2.2,
+      "stake": 1300,
+      "ev_ai": -0.1355,
+      "p_ai": 0.393,
+      "edge": 0.0467,
+      "stake_mult": 0.97,
+      "wallet_before": 258740,
+      "mode": "normal",
+      "bet_id": "G_instinct:644a+649h",
+      "ai_note": "본능: 지난 회차를 져서 고배당 복권 · 주력 · 이번 달 밑천 70,000원 · 잔고 258,740원 중 1,300원 · 경기당 AI 우위 +4.7% → 판돈 ×1.0 · AI 기대수익 -13.5% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.0,
+      "instinct": "chase",
+      "gm_ts": "260155",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "608",
+          "key": "draw",
+          "odds": 3.55,
+          "match_time": "26.12.30 (수) 17:40",
+          "home_team": "브리즈번 로어",
+          "away_team": "퍼스 글로리",
+          "league": "호주 A리그"
+        },
+        {
+          "seq": "639",
+          "key": "draw",
+          "odds": 3.55,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "크리스털 팰리스",
+          "away_team": "AFC본머스",
+          "league": "잉글랜드 프리미어리그"
+        },
+        {
+          "seq": "654",
+          "key": "draw",
+          "odds": 3.4,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "뉴캐슬 유나이티드",
+          "away_team": "노팅엄 포리스트",
+          "league": "잉글랜드 프리미어리그"
+        }
+      ],
+      "combined_odds": 42.9,
+      "stake": 1100,
+      "ev_ai": -0.1239,
+      "p_ai": 0.0204,
+      "edge": 0.0878,
+      "stake_mult": 2.13,
+      "wallet_before": 258740,
+      "mode": "normal",
+      "bet_id": "G_instinct:608d+639d+654d",
+      "ai_note": "본능: 지난 회차를 져서 고배당 복권 · 복권 · 이번 달 밑천 70,000원 · 잔고 258,740원 중 1,100원 · 경기당 AI 우위 +8.8% → 판돈 ×2.1 · AI 기대수익 -12.4% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.0,
+      "instinct": "chase",
+      "gm_ts": "260155",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    },
+    {
+      "strategy": "J_gemini",
+      "legs": [
+        {
+          "seq": "649",
+          "key": "home_win",
+          "odds": 1.5,
+          "match_time": "26.12.31 (목) 04:30",
+          "home_team": "맨체스터 유나이티드",
+          "away_team": "선덜랜드",
+          "league": "잉글랜드 프리미어리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "맨체스터 유나이티드 승"
+        }
+      ],
+      "combined_odds": 1.5,
+      "stake": 2000,
+      "rule_version": "j2",
+      "note": "j2: 맨체스터 유나이티드 홈승 (배당 1.50, Gemini확률 65.0%, Edge +3.3%p)",
+      "bet_id": "J_gemini:649h:0",
+      "gm_ts": "260155",
+      "created_at": "2026-12-30T01:33:22+00:00"
+    }
+  ],
+  "f_plan": {
+    "games": 5,
+    "candidates": 130,
+    "bets": 1,
+    "bankroll": 99700,
+    "staked": 200,
+    "at": "2026-12-30T01:33:22+00:00"
+  }
+}
