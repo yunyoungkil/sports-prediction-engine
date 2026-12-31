@@ -1,0 +1,256 @@
+{
+  "gm_ts": "270001",
+  "bets": [
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "751",
+          "key": "home_win",
+          "odds": 1.9,
+          "match_time": "27.01.01 (금) 13:00",
+          "home_team": "오클랜드FC",
+          "away_team": "애들레이드 유나이티드",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "오클랜드FC 승"
+        }
+      ],
+      "combined_odds": 1.9,
+      "stake": 1000,
+      "bet_id": "E_market_fav:751h",
+      "created_at": "2026-12-31T11:04:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "755",
+          "key": "home_win",
+          "odds": 2.02,
+          "match_time": "27.01.01 (금) 13:45",
+          "home_team": "가시마 앤틀러스",
+          "away_team": "감바 오사카",
+          "league": "일본 FA컵",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "가시마 앤틀러스 승"
+        }
+      ],
+      "combined_odds": 2.02,
+      "stake": 1000,
+      "bet_id": "E_market_fav:755h",
+      "created_at": "2026-12-31T11:04:33+00:00"
+    },
+    {
+      "strategy": "E_market_fav",
+      "legs": [
+        {
+          "seq": "782",
+          "key": "home_win",
+          "odds": 1.51,
+          "match_time": "27.01.01 (금) 17:00",
+          "home_team": "웨스턴시드니 원더러스",
+          "away_team": "맥아서FC",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "웨스턴시드니 원더러스 승"
+        }
+      ],
+      "combined_odds": 1.51,
+      "stake": 1000,
+      "bet_id": "E_market_fav:782h",
+      "created_at": "2026-12-31T11:04:33+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "755",
+          "key": "home_win",
+          "odds": 2.02,
+          "match_time": "27.01.01 (금) 13:45",
+          "home_team": "가시마 앤틀러스",
+          "away_team": "감바 오사카",
+          "league": "일본 FA컵"
+        },
+        {
+          "seq": "782",
+          "key": "home_win",
+          "odds": 1.51,
+          "match_time": "27.01.01 (금) 17:00",
+          "home_team": "웨스턴시드니 원더러스",
+          "away_team": "맥아서FC",
+          "league": "호주 A리그"
+        }
+      ],
+      "combined_odds": 3.1,
+      "stake": 700,
+      "ev_ai": -0.2035,
+      "p_ai": 0.2569,
+      "edge": 0.0056,
+      "stake_mult": 0.56,
+      "wallet_before": 264150,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:755h+782h",
+      "ai_note": "주력 · 이번 달 밑천 70,000원 · 잔고 264,150원 중 700원 · 경기당 AI 우위 +0.6% → 판돈 ×0.6 · AI 기대수익 -20.3% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "270001",
+      "created_at": "2026-12-31T11:04:33+00:00"
+    },
+    {
+      "strategy": "G_ai_bettor",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "751",
+          "key": "draw",
+          "odds": 3.7,
+          "match_time": "27.01.01 (금) 13:00",
+          "home_team": "오클랜드FC",
+          "away_team": "애들레이드 유나이티드",
+          "league": "호주 A리그"
+        },
+        {
+          "seq": "786",
+          "key": "draw",
+          "odds": 3.4,
+          "match_time": "27.01.01 (금) 21:30",
+          "home_team": "밀월",
+          "away_team": "울버햄튼 원더러스",
+          "league": "잉글랜드 챔피언십"
+        }
+      ],
+      "combined_odds": 12.6,
+      "stake": 1400,
+      "ev_ai": -0.0529,
+      "p_ai": 0.0752,
+      "edge": 0.104,
+      "stake_mult": 2.5,
+      "wallet_before": 264150,
+      "mode": "normal",
+      "bet_id": "G_ai_bettor:751d+786d",
+      "ai_note": "복권 · 이번 달 밑천 70,000원 · 잔고 264,150원 중 1,400원 · 경기당 AI 우위 +10.4% → 판돈 ×2.5 · AI 기대수익 -5.3% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "gm_ts": "270001",
+      "created_at": "2026-12-31T11:04:33+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "main",
+      "legs": [
+        {
+          "seq": "755",
+          "key": "home_win",
+          "odds": 2.02,
+          "match_time": "27.01.01 (금) 13:45",
+          "home_team": "가시마 앤틀러스",
+          "away_team": "감바 오사카",
+          "league": "일본 FA컵"
+        },
+        {
+          "seq": "782",
+          "key": "home_win",
+          "odds": 1.51,
+          "match_time": "27.01.01 (금) 17:00",
+          "home_team": "웨스턴시드니 원더러스",
+          "away_team": "맥아서FC",
+          "league": "호주 A리그"
+        }
+      ],
+      "combined_odds": 3.1,
+      "stake": 1000,
+      "ev_ai": -0.2035,
+      "p_ai": 0.2569,
+      "edge": 0.0056,
+      "stake_mult": 0.56,
+      "wallet_before": 259200,
+      "mode": "normal",
+      "bet_id": "G_instinct:755h+782h",
+      "ai_note": "본능: 지난 회차를 이겨서 판돈 ×1.4 · 주력 · 이번 달 밑천 70,000원 · 잔고 259,200원 중 1,000원 · 경기당 AI 우위 +0.6% → 판돈 ×0.6 · AI 기대수익 -20.3% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.4,
+      "instinct": "win_boost",
+      "gm_ts": "270001",
+      "created_at": "2026-12-31T11:04:33+00:00"
+    },
+    {
+      "strategy": "G_instinct",
+      "slip": "lottery",
+      "legs": [
+        {
+          "seq": "751",
+          "key": "draw",
+          "odds": 3.7,
+          "match_time": "27.01.01 (금) 13:00",
+          "home_team": "오클랜드FC",
+          "away_team": "애들레이드 유나이티드",
+          "league": "호주 A리그"
+        },
+        {
+          "seq": "786",
+          "key": "draw",
+          "odds": 3.4,
+          "match_time": "27.01.01 (금) 21:30",
+          "home_team": "밀월",
+          "away_team": "울버햄튼 원더러스",
+          "league": "잉글랜드 챔피언십"
+        }
+      ],
+      "combined_odds": 12.6,
+      "stake": 1900,
+      "ev_ai": -0.0529,
+      "p_ai": 0.0752,
+      "edge": 0.104,
+      "stake_mult": 2.5,
+      "wallet_before": 259200,
+      "mode": "normal",
+      "bet_id": "G_instinct:751d+786d",
+      "ai_note": "본능: 지난 회차를 이겨서 판돈 ×1.4 · 복권 · 이번 달 밑천 70,000원 · 잔고 259,200원 중 1,900원 · 경기당 AI 우위 +10.4% → 판돈 ×2.5 · AI 기대수익 -5.3% (정상 모드)",
+      "stake_basis": "month",
+      "month_capital": 70000,
+      "boost": 1.4,
+      "instinct": "win_boost",
+      "gm_ts": "270001",
+      "created_at": "2026-12-31T11:04:33+00:00"
+    },
+    {
+      "strategy": "J_gemini",
+      "legs": [
+        {
+          "seq": "782",
+          "key": "home_win",
+          "odds": 1.51,
+          "match_time": "27.01.01 (금) 17:00",
+          "home_team": "웨스턴시드니 원더러스",
+          "away_team": "맥아서FC",
+          "league": "호주 A리그",
+          "game_type": "축구 승무패",
+          "line": 0.0,
+          "label": "웨스턴시드니 원더러스 승"
+        }
+      ],
+      "combined_odds": 1.51,
+      "stake": 2000,
+      "rule_version": "j2",
+      "note": "j2: 웨스턴시드니 원더러스 홈승 (배당 1.51, Gemini확률 64.6%, Edge +3.4%p)",
+      "bet_id": "J_gemini:782h:0",
+      "gm_ts": "270001",
+      "created_at": "2026-12-31T11:04:33+00:00"
+    }
+  ],
+  "f_plan": {
+    "games": 4,
+    "candidates": 62,
+    "bets": 0,
+    "bankroll": 99500,
+    "staked": 0,
+    "at": "2026-12-31T11:04:33+00:00"
+  }
+}
