@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:04:30+00:00",
+  "updated_at": "2026-12-31T13:02:39+00:00",
   "stake_unit": 1000,
   "strategies": {
     "A_gem_single": {
@@ -336,7 +336,7 @@
       "label": "E. 배당 1순위 단일 (기준선)",
       "bets": 924,
       "hits": 502,
-      "pending": 1,
+      "pending": 4,
       "staked": 924000,
       "returned": 823680,
       "profit": -100320,
@@ -2221,14 +2221,14 @@
       "verdict": "판단 보류 (표본 부족)",
       "bankroll": 99500,
       "start_bankroll": 100000,
-      "rounds_planned": 27,
-      "rounds_skipped": 24
+      "rounds_planned": 28,
+      "rounds_skipped": 25
     },
     "G_ai_bettor": {
       "label": "G. 자율 AI 베터 (월 10만 원 · 주력 안정 + 소액 복권)",
       "bets": 54,
       "hits": 15,
-      "pending": 0,
+      "pending": 2,
       "staked": 101000,
       "returned": 65150,
       "profit": -35850,
@@ -2348,10 +2348,10 @@
         101000
       ],
       "verdict": "판단 보류 (표본 부족)",
-      "bankroll": 264150,
+      "bankroll": 262050,
       "total_deposited": 300000,
       "months_funded": 3,
-      "pending_stakes": 0,
+      "pending_stakes": 2100,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -2395,7 +2395,7 @@
       "label": "G-본능 (G와 같은 경기 · 이기면 판돈 키우고 지면 고배당, 비교용)",
       "bets": 54,
       "hits": 15,
-      "pending": 0,
+      "pending": 2,
       "staked": 116800,
       "returned": 76000,
       "profit": -40800,
@@ -2515,10 +2515,10 @@
         116800
       ],
       "verdict": "판단 보류 (표본 부족)",
-      "bankroll": 259200,
+      "bankroll": 256300,
       "total_deposited": 300000,
       "months_funded": 3,
-      "pending_stakes": 0,
+      "pending_stakes": 2900,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -2558,7 +2558,7 @@
         "verdict": "판단 보류 (표본 부족)"
       },
       "instinct_rounds": {
-        "win_boost": 11,
+        "win_boost": 12,
         "chase": 12
       }
     },
@@ -2691,7 +2691,7 @@
       "label": "J. Gemini (다른 PC의 Gemini가 규칙을 넣음 · 월 10만 원)",
       "bets": 22,
       "hits": 16,
-      "pending": 0,
+      "pending": 1,
       "staked": 61000,
       "returned": 57620,
       "profit": -3380,
@@ -2747,10 +2747,10 @@
         61000
       ],
       "verdict": "판단 보류 (표본 부족)",
-      "bankroll": 196620,
+      "bankroll": 194620,
       "total_deposited": 200000,
       "months_funded": 2,
-      "pending_stakes": 0,
+      "pending_stakes": 2000,
       "is_broke": false,
       "can_bet": true,
       "mode": "normal",
@@ -2782,7 +2782,7 @@
       "key": "G_ai_bettor",
       "name": "프로그램 AI (G)",
       "bets": 54,
-      "pending": 0,
+      "pending": 2,
       "staked": 101000,
       "profit": -35850,
       "roi_pct": -35.5,
@@ -2790,8 +2790,8 @@
         -61.18,
         -8.01
       ],
-      "bankroll": 264150,
-      "pending_stakes": 0,
+      "bankroll": 262050,
+      "pending_stakes": 2100,
       "total_assets": 264150,
       "total_deposited": 300000,
       "ready": false,
@@ -2801,7 +2801,7 @@
       "key": "J_gemini",
       "name": "Gemini (J)",
       "bets": 22,
-      "pending": 0,
+      "pending": 1,
       "staked": 61000,
       "profit": -3380,
       "roi_pct": -5.54,
@@ -2809,8 +2809,8 @@
         -29.74,
         15.68
       ],
-      "bankroll": 196620,
-      "pending_stakes": 0,
+      "bankroll": 194620,
+      "pending_stakes": 2000,
       "total_assets": 196620,
       "total_deposited": 200000,
       "ready": false,
@@ -2818,6 +2818,94 @@
     }
   ],
   "details": [
+    {
+      "gm_ts": "270001",
+      "strategy": "G_ai_bettor",
+      "legs": "오클랜드FC vs 애들레이드 유나이티드 무 3.70 × 밀월 vs 울버햄튼 원더러스 무 3.40",
+      "odds": 12.6,
+      "stake": 1400,
+      "kickoff": "2027-01-01T12:30:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "270001",
+      "strategy": "G_instinct",
+      "legs": "오클랜드FC vs 애들레이드 유나이티드 무 3.70 × 밀월 vs 울버햄튼 원더러스 무 3.40",
+      "odds": 12.6,
+      "stake": 1900,
+      "kickoff": "2027-01-01T12:30:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "270001",
+      "strategy": "E_market_fav",
+      "legs": "웨스턴시드니 원더러스 승 1.51",
+      "odds": 1.51,
+      "stake": 1000,
+      "kickoff": "2027-01-01T08:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "270001",
+      "strategy": "G_ai_bettor",
+      "legs": "가시마 앤틀러스 승 2.02 × 웨스턴시드니 원더러스 승 1.51",
+      "odds": 3.1,
+      "stake": 700,
+      "kickoff": "2027-01-01T08:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "270001",
+      "strategy": "G_instinct",
+      "legs": "가시마 앤틀러스 승 2.02 × 웨스턴시드니 원더러스 승 1.51",
+      "odds": 3.1,
+      "stake": 1000,
+      "kickoff": "2027-01-01T08:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "270001",
+      "strategy": "J_gemini",
+      "legs": "웨스턴시드니 원더러스 승 1.51",
+      "odds": 1.51,
+      "stake": 2000,
+      "kickoff": "2027-01-01T08:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "270001",
+      "strategy": "E_market_fav",
+      "legs": "가시마 앤틀러스 승 2.02",
+      "odds": 2.02,
+      "stake": 1000,
+      "kickoff": "2027-01-01T04:45:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
+    {
+      "gm_ts": "270001",
+      "strategy": "E_market_fav",
+      "legs": "오클랜드FC 승 1.90",
+      "odds": 1.9,
+      "stake": 1000,
+      "kickoff": "2027-01-01T04:00:00+00:00",
+      "status": "대기",
+      "payout": null,
+      "profit": null
+    },
     {
       "gm_ts": "260155",
       "strategy": "E_market_fav",
