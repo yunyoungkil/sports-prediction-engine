@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:01:05+00:00",
+  "updated_at": "2027-01-01T07:33:27+00:00",
   "rounds": [
     260126,
     260127,
@@ -34,36 +34,36 @@
     270001,
     270002
   ],
-  "matches": 5967,
-  "moved": 2379,
-  "toward_ai": 1178,
+  "matches": 5969,
+  "moved": 2380,
+  "toward_ai": 1179,
   "away_from_ai": 1201,
   "toward_ai_pct": 49.5,
   "fav_toward_pct": 47.9,
   "mean_move_pp": {
-    "n": 5967,
-    "mean": -0.13135,
+    "n": 5969,
+    "mean": -0.13107,
     "ci": [
-      -0.20594,
-      -0.06181
+      -0.20383,
+      -0.05826
     ],
     "ci_iid": [
-      -0.20308,
-      -0.06238
+      -0.20192,
+      -0.06245
     ],
-    "clusters": 2226,
+    "clusters": 2227,
     "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
   },
   "by_game_type": {
     "농구 SUM": {
-      "matches": 308,
+      "matches": 309,
       "moved": 0,
       "toward_ai": 0,
       "away_from_ai": 0,
       "toward_ai_pct": null,
       "fav_toward_pct": null,
       "mean_move_pp": {
-        "n": 308,
+        "n": 309,
         "mean": 0.0,
         "ci": [
           0.0,
@@ -73,7 +73,7 @@
           0.0,
           0.0
         ],
-        "clusters": 308,
+        "clusters": 309,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
@@ -100,24 +100,24 @@
       }
     },
     "농구 언더오버": {
-      "matches": 662,
-      "moved": 87,
-      "toward_ai": 25,
+      "matches": 663,
+      "moved": 88,
+      "toward_ai": 26,
       "away_from_ai": 62,
-      "toward_ai_pct": 28.7,
-      "fav_toward_pct": 33.3,
+      "toward_ai_pct": 29.5,
+      "fav_toward_pct": 33.0,
       "mean_move_pp": {
-        "n": 662,
-        "mean": -0.08539,
+        "n": 663,
+        "mean": -0.08315,
         "ci": [
-          -0.12362,
-          -0.04669
+          -0.12156,
+          -0.04346
         ],
         "ci_iid": [
-          -0.12275,
-          -0.04669
+          -0.12079,
+          -0.04346
         ],
-        "clusters": 661,
+        "clusters": 662,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
