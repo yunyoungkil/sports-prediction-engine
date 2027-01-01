@@ -1,8 +1,13 @@
 {
-  "checked_at": "2027-01-01T17:54:50+00:00",
-  "source": "pipeline",
-  "ok": true,
-  "warnings": [],
+  "checked_at": "2027-01-01T19:01:09+00:00",
+  "source": "results",
+  "ok": false,
+  "warnings": [
+    {
+      "code": "results_missing",
+      "message": "시작한 지 4시간이 넘었는데 결과가 없는 경기가 42개예요 (회차 270002) — 베트맨 결과 조회가 실패하고 있을 수 있어요"
+    }
+  ],
   "matches": 311,
   "round": "270002",
   "graded": 5643
