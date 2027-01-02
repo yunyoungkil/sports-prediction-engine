@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:01:49+00:00",
+  "updated_at": "2027-01-02T16:32:49+00:00",
   "stake_unit": 1000,
   "strategies": {
     "A_gem_single": {
@@ -336,15 +336,15 @@
     },
     "E_market_fav": {
       "label": "E. 배당 1순위 단일 (기준선)",
-      "bets": 934,
-      "hits": 506,
-      "pending": 29,
-      "staked": 934000,
-      "returned": 830880,
-      "profit": -103120,
-      "roi_pct": -11.04,
-      "roi_ci_low": -18.26,
-      "roi_ci_high": -4.38,
+      "bets": 936,
+      "hits": 508,
+      "pending": 27,
+      "staked": 936000,
+      "returned": 834180,
+      "profit": -101820,
+      "roi_pct": -10.88,
+      "roi_ci_low": -17.89,
+      "roi_ci_high": -4.36,
       "cum_profit": [
         550,
         770,
@@ -1279,7 +1279,9 @@
         -102590,
         -103590,
         -104590,
-        -103120
+        -103120,
+        -102420,
+        -101820
       ],
       "cum_staked": [
         1000,
@@ -2215,7 +2217,9 @@
         931000,
         932000,
         933000,
-        934000
+        934000,
+        935000,
+        936000
       ],
       "verdict": "수익 미입증"
     },
@@ -3257,9 +3261,9 @@
       "odds": 1.6,
       "stake": 1000,
       "kickoff": "2027-01-02T13:00:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1600,
+      "profit": 600
     },
     {
       "gm_ts": "270002",
@@ -3268,9 +3272,9 @@
       "odds": 1.7,
       "stake": 1000,
       "kickoff": "2027-01-02T12:30:00+00:00",
-      "status": "대기",
-      "payout": null,
-      "profit": null
+      "status": "적중",
+      "payout": 1700,
+      "profit": 700
     },
     {
       "gm_ts": "270002",
