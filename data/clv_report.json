@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:01:03+00:00",
+  "updated_at": "2027-01-02T03:01:15+00:00",
   "rounds": [
     260126,
     260127,
@@ -34,36 +34,36 @@
     270001,
     270002
   ],
-  "matches": 6028,
+  "matches": 6032,
   "moved": 2409,
   "toward_ai": 1194,
   "away_from_ai": 1215,
   "toward_ai_pct": 49.6,
   "fav_toward_pct": 47.8,
   "mean_move_pp": {
-    "n": 6028,
-    "mean": -0.13016,
+    "n": 6032,
+    "mean": -0.13008,
     "ci": [
-      -0.20357,
-      -0.0574
+      -0.20652,
+      -0.05891
     ],
     "ci_iid": [
-      -0.19985,
-      -0.05923
+      -0.20652,
+      -0.05891
     ],
-    "clusters": 2247,
+    "clusters": 2249,
     "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
   },
   "by_game_type": {
     "농구 SUM": {
-      "matches": 313,
+      "matches": 315,
       "moved": 0,
       "toward_ai": 0,
       "away_from_ai": 0,
       "toward_ai_pct": null,
       "fav_toward_pct": null,
       "mean_move_pp": {
-        "n": 313,
+        "n": 315,
         "mean": 0.0,
         "ci": [
           0.0,
@@ -73,7 +73,7 @@
           0.0,
           0.0
         ],
-        "clusters": 313,
+        "clusters": 315,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
@@ -100,24 +100,24 @@
       }
     },
     "농구 언더오버": {
-      "matches": 667,
+      "matches": 669,
       "moved": 88,
       "toward_ai": 26,
       "away_from_ai": 62,
       "toward_ai_pct": 29.5,
       "fav_toward_pct": 33.0,
       "mean_move_pp": {
-        "n": 667,
-        "mean": -0.08265,
+        "n": 669,
+        "mean": -0.0824,
         "ci": [
-          -0.12238,
-          -0.04468
+          -0.12169,
+          -0.04332
         ],
         "ci_iid": [
-          -0.12098,
-          -0.04468
+          -0.12117,
+          -0.04567
         ],
-        "clusters": 666,
+        "clusters": 668,
         "ci_method": "대진 단위 부트스트랩 (넓은 쪽)"
       }
     },
